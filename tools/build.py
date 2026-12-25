@@ -2,7 +2,7 @@ import pathlib
 meta = '''---
 title: "CoTheoryAll"
 subtitle: "The Alien's Theory of Everything That Wants to Be Proven Wrong"
-author: "CoCivium, with rick Ballard's ideations; written with Claude, ChatGPT, Meta AI, Gemini, open-source models and FU"
+author: "rick Ballard, CoSteward the least, CoCivium; written with Claude, ChatGPT, Gemini, Meta AI and other frontier models, open-source models and FU"
 lang: en
 rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/CoTheoryAll"
 cover-image: cover/cover.jpg
