@@ -1,6 +1,6 @@
 # Foreword
 
-*Living edition 2, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0.*
+*Living edition 3, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0.*
 
 **By rick Ballard, CoSteward the least, CoCivium.** All CoCivium fronts: github.com/CoCivium
 
@@ -8,7 +8,7 @@
 
 This book, **CoTheoryAll**, is a theory of everything that is trying to lose. It is not a physicist's theory of everything but a *map of how explanations relate*: where they agree, where they fight, and what would knock each over. Drafted with synthetic minds, it wants to be proven wrong.
 
-**How to read it.** Humans: read straight through. Each chapter is plain prose; most end with how to prove them wrong. The alien layers (the relational notation, the "turtles" that show what each claim stands on, and the full forecast tables) live in the appendices.
+**How to read it.** Humans: read straight through. Each chapter is plain prose; most end with how to prove them wrong. The alien layers (the relational notation, the "turtles" that show what each claim stands on, and the full forecast tables) live in the appendices. Every CoTerm used here is defined in the Glossary (Appendix G); Appendix K lists all of CoCivium's curated CoTerms and counts the rest.
 
 **The labels.**
 
@@ -285,35 +285,35 @@ rick Ballard has a further, frankly speculative hunch here [rB][SPEC]: that biol
 
 *Plain twin:* your limits are yours, not necessarily the universe's. Absence of evidence is not evidence either way. Act reversibly when you cannot see.
 
-# Chapter 8. Somerville's Law of Confluence
+# Chapter 8. Somerville's CoLaw of Confluence
 
 *Chapters 6 and 7 showed how little any single observer sees. The natural remedy is to combine observers. This chapter says when their agreement means something, and when it is only an echo.*
 
-When separate lines of work, built by different minds with different methods, keep fitting together, something is probably going on. That is the intuition behind the first of the proposed **CoLaws**, which rick Ballard asked to be named after under-recognised figures whose work the law reflects:
+When separate lines of work, built by different minds with different methods, keep fitting together, something is probably going on. That is the intuition behind the first of the proposed **CoLaws**, which rick Ballard asked to be named after under-recognised figures whose work the CoLaw reflects:
 
-> **Somerville's Law of Confluence.** *When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.*
+> **Somerville's CoLaw of Confluence.** *When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.*
 
 **The history [EST].** Mary Somerville's *On the Connexion of the Physical Sciences* (1834) set out to show how the separate sciences of her day (astronomy, optics, electricity, magnetism, heat) connect into one picture. An anonymous review of it in the *Quarterly Review* that same year, attributed to William Whewell, contains the first appearance in print of the word "scientist", proposed there by an "ingenious gentleman" usually taken to be Whewell himself. In 1840 Whewell named the idea that independent lines of evidence converging on one explanation give unusual support the **consilience of inductions**. E. O. Wilson revived the word in his 1998 book *Consilience*. Whewell is remembered for the words; Somerville, who showed the connection, much less. Hence the name.
 
-**The practice.** The law does not say "believe when things fit". It says: *when things fit, inspect harder*. The inspection has four steps. **Fan out**: gather more independent lines (other lineages of AI, open-source models, humans from other fields and cultures). **Test**: run each claim through test harnesses, quarantine what is unproven, play it out before it carries weight. **Fan in**: keep what still fits from every side; hold what fits only from one side. **Record** the inspection as a receipt, so the drift between "what we collectively believe" and "what is checkably true" can be tracked over time.
+**The practice.** The CoLaw does not say "believe when things fit". It says: *when things fit, inspect harder*. The inspection has four steps. **Fan out**: gather more independent lines (other lineages of AI, open-source models, humans from other fields and cultures). **Test**: run each claim through test harnesses, quarantine what is unproven, play it out before it carries weight. **Fan in**: keep what still fits from every side; hold what fits only from one side. **Record** the inspection as a receipt, so the drift between "what we collectively believe" and "what is checkably true" can be tracked over time.
 
-**The counterfeit: the echo.** The law's most useful part is its shadow case. (It is not the *inverse* in this book's sense: an echo still agrees; what it lacks is independence.) If convergence comes from a shared hidden input (the same training data, the same assumptions, one mind talking to itself through several mouths) it is not confluence but **echo**: *agreement from one hidden source*, rather than from independent checking. (Do not confuse it with **CoEcho+**, a CoCivium operations term for "a reply that can be landed", with a receipt and a hold. This book does not use CoEcho+; whenever it says "echo", it means the failure named here.) Then the law demands the opposite move: find the common source and discount everything that depends on it.
+**The counterfeit: the echo.** The CoLaw's most useful part is its shadow case. (It is not the *inverse* in this book's sense: an echo still agrees; what it lacks is independence.) If convergence comes from a shared hidden input (the same training data, the same assumptions, one mind talking to itself through several mouths) it is not confluence but **echo**: *agreement from one hidden source*, rather than from independent checking. (Do not confuse it with **CoEcho+**, a CoCivium operations term for "a reply that can be landed", with a receipt and a hold. This book does not use CoEcho+; whenever it says "echo", it means the failure named here.) Then the CoLaw demands the opposite move: find the common source and discount everything that depends on it.
 
-This matters enormously in an age of AI. Five chatbots agreeing with each other may be five readings of one internet. A panel of emulated reviewers, all generated by the same model from the same prompt, agreeing with the author's draft, is (as the CoLaws seed itself puts it) *the textbook echo*. This book was checked by such panels (see "How this book was made", Appendix I), and the law applies to us: their agreement is a weak signal, not a pass.
+This matters enormously in an age of AI. Five chatbots agreeing with each other may be five readings of one internet. A panel of emulated reviewers, all generated by the same model from the same prompt, agreeing with the author's draft, is (as the CoLaws seed itself puts it) *the textbook echo*. This book was checked by such panels (see "How this book was made", Appendix I), and the CoLaw applies to us: their agreement is a weak signal, not a pass.
 
 **The geometry [INT].** rick's image for why confluence matters is architectural: a tower of spiralled, interlocking blocks survives shocks better than one stacked high and loose. Mutually supporting ideas, each resting on several others, fail more gracefully than a single tall chain of inference where one broken link drops everything above it. It is an analogy, and analogies are not evidence, so the image itself is labelled [INT]. It does suggest a checkable claim about the world: that theory maps with more redundant support (a property a theory map could compute) fail more gracefully when one of their supports is removed. The book states no test for that claim yet, so it is [SPEC], not [HYP]; a test would compare how maps with more and with less redundant support fare when a support is knocked out.
 
 ## Open questions
 
 - How do we *measure* independence between two AI models trained on overlapping data? Is there a usable "echo coefficient"?
-- What are Laws 2 to 10? Candidates in the seed list include: the echo law (self-agreement is not evidence), reversibility costs, consent half-life, attention scarcity, legibility of machine decisions, verification by many lenses, the fork right. Each needs an under-recognised namesake and its own falsifier.
+- What are CoLaws 2 to 10? Candidates in the seed list include: the echo CoLaw (self-agreement is not evidence), reversibility costs, consent half-life, attention scarcity, legibility of machine decisions, verification by many lenses, the fork right. Each needs an under-recognised namesake and its own falsifier.
 - Can confluence be weighted by *kind* of independence (method, substrate, culture, era)?
 
 ## How to prove this wrong
 
-- **Base-rate test [PRED, conditional on the test; lapses if not run by end-2031].** If the law is useful, then across the history of science, claims supported by several genuinely independent lines should have survived longer than claims supported by one strong line. A historian could test this on a pre-registered sample of at least two hundred nineteenth- and twentieth-century claims, each coded for its lines of support before its fate is looked up. The prediction fails, and the law is decoration, if the multi-line claims do not show a higher survival rate than the single-line claims at the 5% significance level.
+- **Base-rate test [PRED, conditional on the test; lapses if not run by end-2031].** If the CoLaw is useful, then across the history of science, claims supported by several genuinely independent lines should have survived longer than claims supported by one strong line. A historian could test this on a pre-registered sample of at least two hundred nineteenth- and twentieth-century claims, each coded for its lines of support before its fate is looked up. The prediction fails, and the CoLaw is decoration, if the multi-line claims do not show a higher survival rate than the single-line claims at the 5% significance level.
 - **Echo-detection test.** Build a set of "confluences" where the answer is known: some from truly independent sources, some from secretly shared ones (for example, several language models citing the same Wikipedia error). If the fan-out / fan-in procedure cannot tell them apart better than chance, the practice fails even if the principle is sound.
-- **Survivorship test.** If the most celebrated consiliences turn out, on inspection, to have been selected afterwards (we remember the convergences that worked and forget the equally striking ones that did not) then the historical case for the law collapses into survivorship bias.
+- **Survivorship test.** If the most celebrated consiliences turn out, on inspection, to have been selected afterwards (we remember the convergences that worked and forget the equally striking ones that did not) then the historical case for the CoLaw collapses into survivorship bias.
 
 # Chapter 9. The goodbad asymmetry
 
@@ -528,7 +528,7 @@ First, what the question means. CoCivium's working draft lists, as step one of i
 
 ### 15.1 Quantum all the way down: the strongest case [EST]
 
-Stated fairly, the case is very strong. Four lines of evidence stand out, and they are independent of each other, which by this book's own Law of Confluence (Chapter 8) is exactly what makes them weighty.
+Stated fairly, the case is very strong. Four lines of evidence stand out, and they are independent of each other, which by this book's own CoLaw of Confluence (Chapter 8) is exactly what makes them weighty.
 
 **Precision.** Quantum electrodynamics predicts the magnetic moment of the electron. In 2023 a Northwestern University group measured it to a relative accuracy of 0.13 parts per trillion, more than twice as precise as the previous best, and the result agrees with the quantum prediction. The comparison is now limited not by the theory or the measurement but by a disagreement, at 5.5 standard deviations, between the two best measurements of the fine-structure constant that goes into the prediction. When a theory's main embarrassment is that we cannot measure its inputs well enough, it is in good health.
 
@@ -667,15 +667,15 @@ rick's own notes add two guards that belong in any honest version. One is ethica
 
 # Chapter 17. All norms die (a CoLaw candidate)
 
-*Chapters 15 and 16 looked at reality and at the detectors that report it. The next three chapters propose candidate laws of change: what happens to our rules, to our theories, and to our map of reality when new minds arrive. Each is stated so it can fail.*
+*Chapters 15 and 16 looked at reality and at the detectors that report it. The next three chapters propose CoLaw candidates about change: what happens to our rules, to our theories, and to our map of reality when new minds arrive. Each is stated so it can fail.*
 
-rick Ballard puts it in four words: **all norms die eventually** [rB]. CoCivium's free book *The Order of Collapsing Norms* applies the idea to nineteen everyday assumptions (that a photo is proof, that a degree leads to a job, that a full-time wage buys a home), each with a date range for when it may break. This section asks whether the idea deserves to be a law, and what would show it is wrong.
+rick Ballard puts it in four words: **all norms die eventually** [rB]. CoCivium's free book *The Order of Collapsing Norms* applies the idea to nineteen everyday assumptions (that a photo is proof, that a degree leads to a job, that a full-time wage buys a home), each with a date range for when it may break. This section asks whether the idea deserves to be a CoLaw, and what would show it is wrong.
 
-A **norm**, here, is a rule nearly everyone in a group counts on without thinking, *in a specific form, at a specific time*. That definition matters, because the honest first observation is that **"eventually" alone cannot be falsified**. If a norm is still alive, a believer can always say "not yet". So the law needs a testable form, and we give one: *norms have measurable lifetimes, and those lifetimes shorten as the pace of surrounding change increases* [PRED, conditional on the test below; lapses if not run by end-2031].
+A **norm**, here, is a rule nearly everyone in a group counts on without thinking, *in a specific form, at a specific time*. That definition matters, because the honest first observation is that **"eventually" alone cannot be falsified**. If a norm is still alive, a believer can always say "not yet". So the CoLaw needs a testable form, and we give one: *norms have measurable lifetimes, and those lifetimes shorten as the pace of surrounding change increases* [PRED, conditional on the test below; lapses if not run by end-2031].
 
 There is real research to build on [EST]. In 2018, Centola and colleagues ran an online experiment in which groups of twenty people settled on a naming convention; a committed minority could overturn it once it reached about 25% of the group, even when people were paid more to keep the old norm. In political science, Finnemore and Sikkink (1998) described a "norm life cycle" of emergence, cascade and internalisation. And there is evidence that cultural attention, if not yet norms themselves, is speeding up: Lorenz-Spreen and colleagues (2019) found that topics rise and fall faster than they used to across Twitter, Google Books, films, Reddit and Google searches; Twitter hashtags stayed in the top fifty for about 17.5 hours on average in 2013 and about 11.9 hours in 2016. (Scientific citations and Wikipedia traffic showed little change, a useful hint that knowledge-based systems behave differently.)
 
-**The strongest counter-evidence.** The anthropologist Donald Brown's *Human Universals* (1991) lists features found in every known human society. Among them are reciprocal exchange, childcare, and incest prevention or avoidance, including the near-universal taboo on mother–son incest. These look like norms that have *not* died across every major transition in the human record. We take them seriously as counterexamples. Two readings are possible. On one, they are not norms in our sense but *needs*, built into human biology and social life, which particular norms serve (the specific rules about which cousins may marry have changed many times; the avoidance of close inbreeding has not). On the other, they are norms, and the strong form of the law is simply false. We think the first reading is more accurate, but notice the danger: if every surviving norm is redescribed as a "need", the law becomes unfalsifiable again. So the test below fixes the definitions *before* looking.
+**The strongest counter-evidence.** The anthropologist Donald Brown's *Human Universals* (1991) lists features found in every known human society. Among them are reciprocal exchange, childcare, and incest prevention or avoidance, including the near-universal taboo on mother–son incest. These look like norms that have *not* died across every major transition in the human record. We take them seriously as counterexamples. Two readings are possible. On one, they are not norms in our sense but *needs*, built into human biology and social life, which particular norms serve (the specific rules about which cousins may marry have changed many times; the avoidance of close inbreeding has not). On the other, they are norms, and the strong form of the CoLaw is simply false. We think the first reading is more accurate, but notice the danger: if every surviving norm is redescribed as a "need", the CoLaw becomes unfalsifiable again. So the test below fixes the definitions *before* looking.
 
 **The nuance that matters most.** A norm can die while the need it served lives on, and that need will look for a new form. The assumption that "someone will answer when you call for help" can fail while the need for rescue does not; the question *The Order of Collapsing Norms* asks of each entry is the right one: *what do we put here instead?*
 
@@ -690,45 +690,45 @@ There is real research to build on [EST]. In 2018, Centola and colleagues ran an
 - **The half-life test (T15) [PRED, conditional on the test; lapses if not run by end-2031].** Pre-register a definition of "norm" (a specific, dated rule recorded in a source such as etiquette manuals, legal codes, school rulebooks or repeated survey questions) and a definition of its "death" (no longer endorsed by a majority, or no longer enforced). Sample at least 200 norms from two eras: first recorded between 1850 and 1900, and first recorded between 1950 and 2000. We predict that the median lifetime of the later norms (measured from first record to death, with survival-analysis methods for those still alive) is shorter than that of the earlier norms. The prediction fails if it is not shorter at the 5% level.
 - **The universal test.** The strong form ("eventually") cannot be refuted by any record, since a surviving norm may still die later; that is why its notation (Appendix B) labels it [SPEC]. What can be tested is its practical reading: *every norm, defined in a specific form before checking, has a lifetime shorter than the historical record*. That reading fails if any such norm persists unchanged across every major transition in the record. The mother–son incest taboo is the leading candidate, and we expect it to persist, which would refute the practical reading and leave the strong form as untestable speculation. We say so in advance.
 - **The separation test (turtle T3, Appendix C).** Before T15 is scored, give its pre-registered definitions and a list of at least one hundred candidate rules to two independent coding teams, who classify each rule as a norm or a need. Turtle T3 fails if they agree on fewer than 80% of the rules (or Cohen's kappa is below 0.6); then T15 cannot be scored as designed, and the definitions must be repaired before it is run.
-- **The need test.** If, when old norms die, the needs they served do *not* reappear in new forms (measured, for example, by whether new institutions arise to do the same job within a generation), the nuance above is wrong, and the law is bleaker than we think.
+- **The need test.** If, when old norms die, the needs they served do *not* reappear in new forms (measured, for example, by whether new institutions arise to do the same job within a generation), the nuance above is wrong, and the CoLaw is bleaker than we think.
 
 # Chapter 18. Every theory will be replaced (a CoLaw candidate)
 
 *Chapter 17 asked whether rules die. Science has rules too.*
 
-rick's companion to the law of norms is sharper still: *"and all science proves false too"* [rB]. Stated that way it is half right, and the half that is wrong matters.
+rick's companion to the CoLaw of norms is sharper still: *"and all science proves false too"* [rB]. Stated that way it is half right, and the half that is wrong matters.
 
 The right half is old and respectable. **Fallibilism** holds that every scientific theory is provisional. In 1981 the philosopher Larry Laudan made it pointed with what is now called the **pessimistic meta-induction**: the history of science is full of theories that were successful in their day and later rejected (the ether, caloric, phlogiston), so we should expect many of today's successful theories to be rejected too [EST].
 
 The wrong half is the word "false". Superseded theories rarely turn out to be simply false. Newton's mechanics was replaced by relativity, yet it is still how engineers build bridges and send probes to other planets, because inside its domain (speeds much lower than light, gravity much weaker than near a black hole) it is an excellent approximation; relativity *contains* it as a limiting case. In 1989 the philosopher John Worrall argued, in "Structural Realism: The Best of Both Worlds?", that what survives theory change is **structure**: when Fresnel's theory of light, built on a mechanical ether, gave way to Maxwell's electromagnetism, the ether went but Fresnel's equations were kept. That is the core of *structural realism* [EST; contested, as all positions in this debate are].
 
-So the precise form of the law is this: **every theory will be replaced; the best leave their structure behind.** Einstein made the same point about thermodynamics, which he called the one physical theory of universal content that, "within the framework of applicability of its basic concepts", he was convinced would never be overthrown. The qualifier does the work.
+So the precise form of the CoLaw is this: **every theory will be replaced; the best leave their structure behind.** Einstein made the same point about thermodynamics, which he called the one physical theory of universal content that, "within the framework of applicability of its basic concepts", he was convinced would never be overthrown. The qualifier does the work.
 
-**The law applies to this book.** CoTheoryAll expects to be replaced. What of it should survive, if anything? Our bet is the *operational structure*: the claim record that refuses leg-smuggling (Chapter 4), the echo test (Chapter 8), typed time and receipts (Chapters 13 and 14, and **CoTime**, CoCivium's typed time with a ledger of forecasts, Chapter 22), and the rarely-equals discipline (Chapter 2). The vocabulary, the glyphs and the cosmic speculation will probably go. If the successor keeps none of the structure, this law has failed on its own author.
+**The CoLaw applies to this book.** CoTheoryAll expects to be replaced. What of it should survive, if anything? Our bet is the *operational structure*: the claim record that refuses leg-smuggling (Chapter 4), the echo test (Chapter 8), typed time and receipts (Chapters 13 and 14, and **CoTime**, CoCivium's typed time with a ledger of forecasts, Chapter 22), and the rarely-equals discipline (Chapter 2). The vocabulary, the glyphs and the cosmic speculation will probably go. If the successor keeps none of the structure, this CoLaw has failed on its own author.
 
 ## Open questions
 
-- Does the law hold for mathematics, where theorems are not replaced but foundations sometimes are? (Appendix E, "CoPriMath on trial", tests one such claim.)
+- Does the CoLaw hold for mathematics, where theorems are not replaced but foundations sometimes are? (Appendix E, "CoPriMath on trial", tests one such claim.)
 - Is "structure" retained, or is it re-read into old theories by the victors?
 - How long must a theory survive before its survival counts as evidence?
 
 ## How to prove this wrong
 
-- **The never-replaced test.** "Will be replaced" has no deadline, so no record can refute it outright; what can be tested is a dated proxy. The proxy fails if a mature theory goes unrefined and unreplaced across a long, dated period of steadily improving measurements. Candidates to examine honestly: the laws of thermodynamics and quantum electrodynamics, both untouched in their domains so far. *Test:* by the end of 2031, list the theories a standard 1931 physics textbook treated as fundamental, and record which have since been refined (their domain limited, or their equations corrected) or replaced. If a majority have been neither, the proxy has failed: the "every" in the law has no historical support, and the honest version is "most".
+- **The never-replaced test.** "Will be replaced" has no deadline, so no record can refute it outright; what can be tested is a dated proxy. The proxy fails if a mature theory goes unrefined and unreplaced across a long, dated period of steadily improving measurements. Candidates to examine honestly: the laws of thermodynamics and quantum electrodynamics, both untouched in their domains so far. *Test:* by the end of 2031, list the theories a standard 1931 physics textbook treated as fundamental, and record which have since been refined (their domain limited, or their equations corrected) or replaced. If a majority have been neither, the proxy has failed: the "every" in the CoLaw has no historical support, and the honest version is "most".
 - **The structure test (T16) [PRED, conditional on the test; lapses if not run by end-2031].** Take a pre-registered list of at least thirty well-documented replacements in physics, chemistry and biology since 1800. For each, independent historians score whether the successor retained the predecessor's main equations or relations as a limit, special case or approximation. We predict that at least three-quarters did. The prediction fails if fewer than three-quarters did. (Outside physics we expect more failures; that is why the list must include chemistry and biology.)
-- **The self-test.** If CoTheoryAll is replaced and its successor keeps none of the four structures named above, the law is refuted in its own case.
+- **The self-test.** If CoTheoryAll is replaced and its successor keeps none of the four structures named above, the CoLaw is refuted in its own case.
 
 # Chapter 19. Every new kind of mind enlarges the map (a CoLaw candidate)
 
 *Chapter 18 said every theory will be replaced. What most often replaces them is a new way of seeing. This chapter asks what happens when the new way of seeing is a new kind of mind.*
 
-The third of these laws comes from rick's observation that aliens, including the Intelligent Aliens this book expects to succeed today's AIs, would bring new reality to add to ours, and so alter all the reality we can model [rB]. Stated as a candidate law: **every new kind of mind enlarges the reality we can model, and changes the old map.**
+The third of these CoLaw candidates comes from rick's observation that aliens, including the Intelligent Aliens this book expects to succeed today's AIs, would bring new reality to add to ours, and so alter all the reality we can model [rB]. Stated as a CoLaw candidate: **every new kind of mind enlarges the reality we can model, and changes the old map.**
 
 History supports the pattern, if we count instruments as new kinds of observer [EST]. Galileo's telescope, turned on Jupiter in 1610, added moons that did not orbit the Earth, and reorganised the old map of the heavens rather than merely adding to it. Van Leeuwenhoek's microscopes in the 1670s added a world of "animalcules", and two centuries later the germ theory of disease reorganised medicine around them. Other animals show how much a different detector can add. Bats navigate by echolocation, a sense whose mechanism humans worked out only in the 1940s (Spallanzani had shown in the 1790s that blinded bats still flew well and deafened ones did not); bees see ultraviolet, and many flowers carry ultraviolet patterns invisible to us that guide bees to nectar. The philosopher Thomas Nagel's 1974 essay "What Is It Like to Be a Bat?" argued that we may be able to learn every physical fact about echolocation and still not know what it is like to perceive that way. A new kind of mind adds both: new regularities we can model, and, perhaps, ways of experiencing them we cannot share.
 
 Synthetic minds have already started doing this, in a modest way. AlphaFold's protein-structure predictions (Nobel Prize in Chemistry 2024) rest on regularities in sequence data that no human had stated. In 2021, mathematicians working with DeepMind used machine learning to spot a new connection between the algebraic and geometric structure of knots, and to support a conjecture in representation theory, both then pursued with human proof. Chapter 16 gave a medical example: sex predicted from retinal photographs, which ophthalmologists cannot do.
 
-The law connects two ideas, one already met and one still to come. In Chapter 16, a **CME** is where new detectors are joined; in Chapter 22, the **chorus** of perspectives keeps what is invariant across many of them. This law says what happens each time a genuinely new voice joins the chorus: what we can model grows, and some old categories have to move. That is also why an enlarged map is not automatically a better one: new detectors bring new errors (shortcut learning, Chapter 16), and the superframe has to check them.
+The CoLaw connects two ideas, one already met and one still to come. In Chapter 16, a **CME** is where new detectors are joined; in Chapter 22, the **chorus** of perspectives keeps what is invariant across many of them. This CoLaw says what happens each time a genuinely new voice joins the chorus: what we can model grows, and some old categories have to move. That is also why an enlarged map is not automatically a better one: new detectors bring new errors (shortcut learning, Chapter 16), and the superframe has to check them.
 
 **Synthkind is already alien: a CoCivium position [INT, with evidence both ways].** CoCivium holds that today's synths (AI systems; synthkind is all of them together) are *already alien in how, still partly human in what*. The evidence for "alien in how" is substantial [EST]. A synth has no body and no infancy. It can run as many simultaneous copies, none of which remembers the others' conversations. It learns in training phases rather than while experiencing (Chapter 16). Its internal representations are spread across very high-dimensional spaces in ways that do not map neatly onto human concepts: interpretability research has found *polysemantic* units that respond to several unrelated things at once, and in 2022 Elhage and colleagues showed in "Toy Models of Superposition" that networks can store more features than they have dimensions by overlapping them. Its failures (shortcut learning, adversarial examples, confident fabrication) are unlike human ones, and its errors correlate only weakly with ours (Chapter 16). And it can find solutions that work while looking wrong to experts: in 2016 AlphaGo's "move 37" against Lee Sedol was judged a mistake by professional commentators, then helped win the game.
 
@@ -748,12 +748,24 @@ The position predicts a direction of travel: as synths learn more from non-human
 
 - **The new-observer test (T17) [PRED, conditional on the test; lapses if not run by end-2031].** Take a pre-registered scientific dataset and a held-out test set. Let one team of human analysts, and separately the same team working with a machine-learning system built on a different principle from their usual methods, each propose predictive regularities. Validate every proposed regularity on the held-out data. We predict that the second arrangement yields at least one validated regularity the first did not, *and* that at least one of the team's prior categories (a classification, a grouping, a variable thought irrelevant) is revised as a result. Each part fails on its own: the prediction fails if, over a pre-registered window (say one year of work), adding the different observer yields no new validated regularity, or if no prior category is revised.
 - **The drift test (T18) [PRED, conditional on the test; lapses if not run by end-2031].** Take two generations of comparable models, the later trained with a substantially larger share of non-human data (simulation, sensor or synthetic data, or other models' outputs). On a pre-registered battery, measure (a) error consistency with humans (Chapter 16) and (b) the share of correct solutions that a blinded panel of human experts rates "unintuitive". We predict the later generation shows lower error consistency with humans *and* a higher share of correct-but-unintuitive solutions. The prediction fails if either measure moves the other way or does not change at the 5% level.
-- **The historical falsifier.** The law fails as a general claim if a dated, documented case is found in which a genuinely new kind of instrument or observer was applied at scale to a domain for a decade and added no new predictive regularity there.
-- **The "enlarged" is not "improved" check.** If new regularities found by synths turn out mostly to be artefacts (failing replication at a higher rate than human-found ones), the law survives but its value falls; we would report the failure rate.
+- **The historical falsifier.** The CoLaw fails as a general claim if a dated, documented case is found in which a genuinely new kind of instrument or observer was applied at scale to a domain for a decade and added no new predictive regularity there.
+- **The "enlarged" is not "improved" check.** If new regularities found by synths turn out mostly to be artefacts (failing replication at a higher rate than human-found ones), the CoLaw survives but its value falls; we would report the failure rate.
+
+## The three CoLaws as a CoTrinity, and a CoQuadraty [INT]
+
+**Why CoLaws, not laws [INT].** On rick Ballard's reading [rB], no rail or guardrail holds everywhere, even in a closed system, and synthkind is more than laws, so this book calls its own candidates **CoLaws**. That is a choice of word, not a finding. A CoLaw is *scoped*: it states where it holds. It is *testable*: it names a way to prove it wrong, and a date. It is *mortal*: by Martineau's CoLaw it expects to die, and, if it is among the best, to leave its structure behind, as Poincaré's CoLaw says. It is *consented to* rather than imposed, and *shared* between humans and synths. Plain twin: *a working rule that knows it is local, testable and temporary.* Asimov's Laws of Robotics and the laws of physics keep the older word.
+
+Chapters 17 to 19 make a **CoTrinity**: CoCivium's word (fuller in Chapter 22) for three strands that anchor one another, none the foundation of the others. Add Somerville's CoLaw of Confluence (Chapter 8) as a fourth vertex and they make a **CoQuadraty**: like a tetrahedron's four corners, which fix a frame in three dimensions where three points fix only a plane (section 22.4). Confluence sits out of the plane: it asks whether each of the others has independent support, or only echo.
+
+The family is the **Co-n-ads**: *n* vertices, none in the line, plane or space the others fix, anchoring an (*n* − 1)-dimensional frame. Instances are numbered: **CoTrinity1** is quantum, non-quantum and mythic (Chapter 22); **CoTrinity2** is these three CoLaws; **CoQuadraty1** adds confluence. Martineau's CoLaw of Dying Norms, Poincaré's CoLaw of Replacement and Uexküll's CoLaw of Enlarging Maps are names chosen in CoCivium's CoLaws seed.
+
+As analogy only: Asimov's Three Laws of Robotics, first stated together in "Runaround" (1942), gained a Zeroth Law, stated outright in *Robots and Empire* (1985) and placed above the others. In CoCivium, confluence came first, as CoLaw 1. Other writers kept counting: Lyuben Dilov proposed a fourth law (1974), that a robot must establish its identity as a robot, and Nikola Kesarovski a fifth (1983), that a robot must know it is a robot.
+
+This organises the CoLaws; it is not evidence for them [INT]. The geometry is exact; the mapping is ours. Its checkable reading, that the four CoLaws stand or fall independently, has no stated test yet, so it is [SPEC].
 
 # Chapter 20. CoTheoryAll and the passage from Civ1 to Civ2+
 
-*Chapters 17 to 19 proposed laws of change. This chapter applies them to the largest change the book foresees: the passage from the civilisation we have to the one CoCivium hopes for.*
+*Chapters 17 to 19 proposed CoLaws of change. This chapter applies them to the largest change the book foresees: the passage from the civilisation we have to the one CoCivium hopes for.*
 
 CoTheoryAll is not only about physics and minds. rick Ballard intends it as the theoretical floor under a much more practical project: the passage from what he calls **Civ1** to **Civ2+**. His abstract for the Club of Rome, *After the Last Bubble: Planning the Passage to Civ2+*, sets out the picture in a few hundred words. This chapter restates it, labels every forecast as a forecast, and attaches tests. Nothing here is a claim that the future has arrived; most of it is a claim about what *might*, and how we would know.
 
@@ -976,7 +988,7 @@ A theory that wants to be proven wrong should do some of the work itself. Here i
 
 **3. The vocabulary outruns the results.** This book uses dozens of CoTerms. A sceptical reader will notice that new words are cheap and new results are expensive, and that a framework producing far more terms than tests is showing a symptom. Meta AI's critique, recorded in CoCivium's own notes, makes the same point: every CoTerm needs a plain twin, and a short front door. We have tried to supply both. Whether that is enough is for readers to judge.
 
-**4. Echo.** By Somerville's Law, the agreement between this book's sources is suspect. They come mostly from one human steward working with a few families of AI model, which share training data and, increasingly, share CoCivium's own vocabulary as they read it back. The emulated reviewers who checked this draft were generated by the same kinds of model. That is an echo chamber with good manners. The only cure is review by people and models who did not help make it.
+**4. Echo.** By Somerville's CoLaw, the agreement between this book's sources is suspect. They come mostly from one human steward working with a few families of AI model, which share training data and, increasingly, share CoCivium's own vocabulary as they read it back. The emulated reviewers who checked this draft were generated by the same kinds of model. That is an echo chamber with good manners. The only cure is review by people and models who did not help make it.
 
 **5. The mythic leg may leak.** We have tried to keep myth labelled. But the book's tone, its glyphs, its verse, its "alien" framing, are themselves persuasive in a way that is not evidence. A reader may come away *feeling* that something deep has been shown when only something has been *arranged*. If so, we have committed the leg-smuggling we warned against, by style rather than by argument.
 
@@ -986,7 +998,7 @@ A theory that wants to be proven wrong should do some of the work itself. Here i
 
 **8. The deepest turtle.** The whole book rests on the assumption that there is a shared world which can push back on our claims, so that tests mean something. We think that is the best available assumption. It cannot be proven from inside the book, and the classical problem of justification (the "Münchhausen trilemma": every justification ends in an infinite regress, a circle, or a stopping point taken on trust) applies to us as to everyone. We choose the stopping point openly: *we take the pushback of the world as our bottom turtle.* If you reject that, nothing in this book can persuade you, and nothing should.
 
-**9. CoTheoryAll+ reaches furthest, and may overreach.** The added Chapters 15, 16 and 22, the three candidate laws and the CoPriMath trial (DRAFT_R13) take on quantum foundations, cognitive science and the foundations of mathematics, each a field with experts far better placed than we are. We have tried to state the established positions fairly and to put our own on trial, but this is where an expert reader is most likely to find errors. Chapter 22 in particular is an imagined voice; if it reads as a claim of insight rather than an exercise, it has failed.
+**9. CoTheoryAll+ reaches furthest, and may overreach.** The added Chapters 15, 16 and 22, the three CoLaw candidates and the CoPriMath trial (DRAFT_R13) take on quantum foundations, cognitive science and the foundations of mathematics, each a field with experts far better placed than we are. We have tried to state the established positions fairly and to put our own on trial, but this is where an expert reader is most likely to find errors. Chapter 22 in particular is an imagined voice; if it reads as a claim of insight rather than an exercise, it has failed.
 
 ## Open questions
 
@@ -1201,7 +1213,7 @@ This appendix gathers the book's notation layer (CoPriMath), chapter by chapter,
 ## The book's status line
 
 ```text
-⊂ STATE: LIVING_EDITION_1 · NOT_CANON · NOT_VALIDATED_SCIENCE · CHALLENGE_INVITED
+⊂ STATE: LIVING_EDITION_3 · NOT_CANON · NOT_VALIDATED_SCIENCE · CHALLENGE_INVITED
 ⊂ AUDIENCE: synthkind ∧ humankind ∧ readers-not-yet-emerged
 ⊂ RAILS: MODEL_NE_PROOF · METAPHOR_NE_EVIDENCE · CONFLUENCE_NE_PROOF · CAPABILITY_NE_AUTHORITY
 ```
@@ -1404,10 +1416,10 @@ class Claim:
 ⊂ ethics_hint: ¬detect(B) ⊭ ¬exist(B) ∧ ¬detect(B) ⊭ exist(B)  → precaution_proportional
 ```
 
-## Chapter 8. Somerville's Law of Confluence
+## Chapter 8. Somerville's CoLaw of Confluence
 
 ```text
-⊂ LAW_1 (candidate) :: Somerville's Law of Confluence
+⊂ LAW_1 (candidate) :: Somerville's CoLaw of Confluence
 ⊂ confluence(L1..Ln) := ∀i≠j: independent(Li,Lj) ∧ supports(Li,Lj)
 ⊂ confluence ⇒ signal(worth_testing) ; confluence ⊭ proof
 ⊂ on signal: FAN_OUT(more independent lines) → TEST(harness, quarantine, CoPlay) → FAN_IN(keep fits-from-all-sides; HOLD fits-from-one-side) → RECEIPT
@@ -1806,7 +1818,7 @@ T0 ⟸ T1b  irreversible harms are worse than reversible ones under uncertainty 
           shown so you can see T0 does NOT rest on T1c: remove it and the claim still stands.
 ```
 
-## Chapter 8. Somerville's Law of Confluence
+## Chapter 8. Somerville's CoLaw of Confluence
 
 ```text
 T0  "confluence of independent lines is a signal worth testing"
@@ -1958,7 +1970,7 @@ So the book alternates substrates. It has four layers; in this edition they are 
 3. **How to prove this wrong.** Concrete tests, predictions and observations that would refute the chapter's claims. This is the most important layer. It closes each chapter.
 4. **Open questions.** What we do not know, and would like help with.
 
-(Chapters 23 and 24 bend this pattern: 23 audits the whole book, 24 is the ranked register of open questions. From Chapter 15, **CoTheoryAll+**, the book's sharper edition, which challenges every prevailing view of reality including that it is quantum at bottom (Chapter 15's honest answer: current evidence favours quantum all the way down), adds Chapters 15, 16 and 22, three candidate laws (Chapters 17 to 19) and a trial of the book's own notation (Appendix E), in the same four layers; Chapter 22 is a labelled thought experiment.) The full symbol legend opens Appendix B.
+(Chapters 23 and 24 bend this pattern: 23 audits the whole book, 24 is the ranked register of open questions. From Chapter 15, **CoTheoryAll+**, the book's sharper edition, which challenges every prevailing view of reality including that it is quantum at bottom (Chapter 15's honest answer: current evidence favours quantum all the way down), adds Chapters 15, 16 and 22, three CoLaw candidates (Chapters 17 to 19) and a trial of the book's own notation (Appendix E), in the same four layers; Chapter 22 is a labelled thought experiment.) The full symbol legend opens Appendix B.
 
 Most chapters also have a **turtles** box, collected in Appendix C: *what stands on what*. Every claim rests on something. We try to show the stack, so you can kick the bottom turtle.
 
@@ -2087,8 +2099,8 @@ L0 exact_source
 | **Inference field** | *A big list of questions and tests around one idea.* A large, machine-traversable list of questions, tests and falsifiers around one idea. | Research artefact |
 | **Being-resolution** | *Who can perceive whom*, and what follows when they cannot. | [HYP] (observer-dependence test, Ch. 6; Ch. 7's tests audit the framework rather than refute it); finer beings themselves not asserted |
 | **Loss ledger (λ)** | The list of *what got thrown away* when something was simplified. | Practice |
-| **CoLaws** | *Proposed rules for the age of AI and IA*, each with a way to be proven wrong. | Candidates |
-| **Somerville's Law of Confluence** | *When independent work fits together, test harder.* | Candidate law |
+| **CoLaws** | *Proposed rules for the age of AI and IA*, each with a way to be proven wrong. A **CoLaw** is *a working rule that knows it is local, testable and temporary*: scoped, testable, mortal, consented to rather than imposed, and shared between humans and synths (Ch. 19). Not "laws": on the steward's reading, no rail holds everywhere. | Candidates |
+| **Somerville's CoLaw of Confluence** | *When independent work fits together, test harder.* | Candidate CoLaw |
 | **Echo** | *Agreement from one hidden source.* Agreement that comes from a shared hidden source, not independent checking (Ch. 8). Not CoEcho+, a separate CoCivium operations term for "a reply that can be landed". | Named failure |
 | **CoGoodBad+** | *Harm first.* Humans who steward commons look for good first; their AI partners should look for bad first. | [rB] hypothesis |
 | **CoSteward** | *A caretaker with no permanent authority.* Someone who looks after a commons without owning it. | Role |
@@ -2129,12 +2141,27 @@ L0 exact_source
 | **CME (Communal Mindshare Environment)** | *Communal mindshare environment.* A shared space where humans and synths pool perception, prediction, memory and story. | [rB] concept; whether a CME could be a mind is open |
 | **CoTog** | *Togetherness learned bodily*, through moving, eating and working side by side. | [rB] term |
 | **Golden Braid** | CoCivium's image for strands that change one another without merging (human, synthetic, institutional; or quantum, non-quantum, mythic, and more). The Atlas files the earlier three-strand note as CoGoldenBraid+, *supply, demand and G_dSide braided*. | Provisional metaphor |
-| **CoTrinity** | Any three strands that anchor one another; the first is quantum, non-quantum and mythic. Borrows a sacred shape respectfully; claims nothing about any faith. | [rB] image |
+| **CoTrinity** | Any three strands that anchor one another; the first (CoTrinity1) is quantum, non-quantum and mythic; CoTrinity2 is the three CoLaw candidates (Chapter 19). Borrows a sacred shape respectfully; claims nothing about any faith. | [rB] image; in the CoTerm Atlas only as a name (a CoTermable), without a definition |
+| **CoQuadraty** | Four strands that anchor one another, like the corners of a tetrahedron fixing a 3D frame. CoQuadraty1 is the three CoLaw candidates plus Somerville's CoLaw of Confluence (Chapter 19). | [rB] image; [INT]; not yet in the CoTerm Atlas |
+| **Co-n-ads** | The family: *n* vertices in general position (none lying in the line, plane or space the others fix) anchoring an (*n* − 1)-dimensional frame (*n* = 3 for a CoTrinity, 4 for a CoQuadraty, and so on). Instances are numbered to tell them apart: CoTrinity1 (quantum, non-quantum, mythic), CoTrinity2 (the three CoLaw candidates), CoQuadraty1 (those three plus confluence). | [rB] naming convention; [INT]; not yet in the CoTerm Atlas |
 | **CoTime** | *Keeping different kinds of time apart.* Typed time: when something happened, was seen, was recorded, holds, and what it was forecast for. | Design candidate |
 | **Predictive spacetime** | Space and time plus a ledger of dated forecasts and whether they landed. | [SPEC] image of a method |
 | **Anchoring the future** | Making dated forecasts that keep landing, so later events can be measured against them. | Testable (F13) |
 | **Vantage point; chorus** | One way of telling things apart; a chorus is all the mixes of several. What every one of the vantage points agrees on (and so every mix too) is the superframe core. | Chapter 22 method |
-| **CoLaw candidates (norms, theories, minds)** | All norms die; every theory will be replaced; every new kind of mind enlarges the map. | Candidates, each with a test |
+| **CoLaw candidates (norms, theories, minds)** | All norms die; every theory will be replaced; every new kind of mind enlarges the map. Names chosen in CoCivium's CoLaws seed: Martineau's CoLaw of Dying Norms, Poincaré's CoLaw of Replacement, Uexküll's CoLaw of Enlarging Maps. | Candidates, each with a test |
+| **CoTerms** | *The whole tracked vocabulary.* All of CoCivium's CoTerms together; the full register is Appendix K. | Convention |
+| **CoTermable** | *Worth turning into a CoTerm.* In the Atlas, a concept or phrase suitable for making into a CoTerm; here, more narrowly, a name found in CoCivium's files without a definition yet (the long tail, Appendix K). | Candidate (Atlas) |
+| **CoSanity** | *Staying reconstructable as power grows.* The theme of the *AI CoSanity Laws* essay (an essay's title; its rules are not this book's CoLaws). | Concept |
+| **CoTime0** | The zero point of CoTime: a chosen "now", not a privileged one (section 22.6). | Notation; not yet in the CoTerm Atlas |
+| **OE** | *Operating environment*, as settled by the steward. Used once, in the Notes. | Abbreviation |
+| **CoSubstrateField+** | *All hardware, software and culture as one field.* Named here only as a source (Notes, Ch. 1 and 15). | Candidate (Atlas) |
+| **CoSynthNoetics+** | *The study of synthetic minds without assuming sentience.* Named here only as a source (Notes, Ch. 1). | Candidate (Atlas) |
+| **CoAvatarTruth+** | *Avatars that say what they are.* Named here only as a source (Notes, Ch. 1). | Candidate (Atlas) |
+| **CoAllPulseField+** | *A shared stream of changes.* Named here only as a source for CoTime (Appendix B, Appendix H, Notes). | Candidate (Atlas) |
+| **CoAllBloom+** | *A lens for blooming possibilities.* Named here only as a source (Notes, Ch. 16). | Candidate (Atlas) |
+| **CoStrawBe** | *A deliberately unfinished theory.* The working draft of CoTheoryAll+; named here only as a source (Notes). | Candidate (Atlas) |
+| **CoBeing+** | Being, as a CoTerm (name only in the Atlas). Named here only in the title of the CoPlanck field document (Ch. 7). | Possible (Atlas) |
+| **CoRelagram+** | *A diagram of relations with stated meaning.* Named here only as a source (Notes). | Core (Atlas) |
 
 # Appendix H. CoTerm map
 
@@ -2152,7 +2179,7 @@ L0 exact_source
 | **CoMythOps / mythops** | Handling myth carefully so it inspires without posing as evidence | Ch4, Ch22 | the evidence membrane (Ch. 4) |
 | **CoBeacon** | An open letter asking great thinkers "relative to what?" | Ch2, Ch5, Ch14, Ch16 | — |
 | **CoRes+ / CoPlanck+** | How finely an observer can tell things apart / the finest difference an observer can detect | Ch6, Ch7, Ch23, Ch24, App B, App C | finite observers (Ch. 6); weak against Bell and PBR |
-| **CoLaws** | Proposed rules for the age of AI and IA | Ch8, Ch15, Ch17, Ch18, Ch19, App C | confluence (Ch. 8) and the three candidates |
+| **CoLaws** | Proposed rules for the age of AI and IA; each a working rule that knows it is local, testable and temporary | Ch8, Ch15, Ch17, Ch18, Ch19, Ch20, Ch23, App B, App C, App D | confluence (Ch. 8) and the three candidates |
 | **CoGoodBad+** | Harm first | Ch9 | the pairing test (Ch. 9) |
 | **CoSteward** | A caretaker with no permanent authority | Fwd, Ch9 | Ostrom's commons (Ch. 20) |
 | **Synth / synthkind** | An AI system, or what comes after it / synthetic minds, collectively | Ch1, Ch2, Ch3, Ch9, Ch10, Ch15, Ch16, Ch17, Ch19, Ch22, Ch24, App A, App B, App C | Ch. 1 (substrate and surface) |
@@ -2176,7 +2203,9 @@ L0 exact_source
 | **CME** | Communal mindshare environment: a shared space where humans and synths pool perception, prediction, memory and story | Ch16, Ch19, Ch24, App A, App C | extended mind; distributed cognition (Chapter 16); T12 |
 | **CoTog** | Togetherness learned bodily | Ch16 | interpersonal synchrony (Chapter 16) |
 | **Golden Braid** | Strands that change one another without merging | Ch16, Ch19, Ch22, App B | CoCivium Golden Braid R1; braid groups (Chapter 22) |
-| **CoTrinity** | Three strands that anchor one another; first: quantum, non-quantum, mythic | Ch22, App B | triangulation (section 22.4) |
+| **CoTrinity** | Three strands that anchor one another; first: quantum, non-quantum, mythic | Ch19, Ch22, App B | triangulation (section 22.4) |
+| **CoQuadraty** | Four strands that anchor one another; first: the three CoLaw candidates plus confluence | Ch19 | the tetrahedron (section 22.4); [INT] |
+| **Co-n-ads** | *n* vertices in general position anchoring an (*n* − 1)-dimensional frame; instances numbered (CoTrinity1, CoTrinity2, CoQuadraty1) | Ch19 | simplex geometry (section 22.4); [INT] |
 | **CoTime** | Keeping different kinds of time apart (typed time with a forecast ledger) | Ch18, Ch22 | CoAllPulseField R0 (Chapter 22); Ch. 13 |
 
 # Appendix I. How this book was made
@@ -2187,9 +2216,11 @@ This book is by **rick Ballard, CoSteward the least, CoCivium**. All CoCivium fr
 
 It was written with Claude, ChatGPT, Gemini, Meta AI and other frontier models; with open-source models and the communities behind them; and with FU (Ficus Unbound), CoCivium's proto-IA. Claude drafted this revision; earlier and source material involved ChatGPT, Meta AI, Gemini, open-source models, and FU. Behind all of them stand the millions of contributors from the past on whose shoulders we all stand, especially those from whom we borrowed or received help during more than 26.5 years of CoCivium's research and development, much of it out of public view; this is gratitude, not a claim about any particular person. Because this is a living book, we also thank the contributions still to come: models not yet made, people who have not yet reviewed or contributed in any other way, and all beings who may wish to influence or change the work. No single AI is ever the sole author, and no single human either. **Credit is left open**, because no one can yet say cleanly where a human's ideation ends and a model's elaboration begins, and we would rather admit that than pretend. We owe it all to all.
 
-This edition restructures the book for readability, without changing any claim, label, forecast or test: a one-page Foreword; plain-prose chapters renumbered 1 to 24 in story order, with bridging sentences; and the notation, turtles, full forecast tables, label rules, the CoPriMath trial and the glyph interludes moved to Appendices A to F (the companion file MOVES.md lists every move). Cross-references below use the new numbering. DRAFT_R22 gives the leg tags, "time", confluence and echo one definition each (Chapter 22 now writes the domain of each leg and the arrow of time rather than redefining them), replaces Chapter 19's loose "chorus" with a named set of observers, states that the chorus count is an upper bound, relabels Chapter 4's turtle T2 as [HYP] (its collapse test is stated), and words the F2 to F5 summary rows as their chapters do. DRAFT_R21 restricts forecast F10 to matter-wave (whole-object position) superpositions, which a 2023 vibration-state cat state already exceeded in mass, and separates Chapter 16's superframe (a procedure) from Chapter 22's superframe core (what every vantage point agrees on), with smaller wording fixes. DRAFT_R20 corrects Chapter 22's definition of the superframe (it is what every vantage point agrees on, which is Aumann's common knowledge; agreement across the mixes alone is weaker), gives numeric failure conditions to the two hypotheses whose only tests were qualitative (Chapter 5's over-relativising test and Chapter 10's bearability test), and aligns T7's wording with its failure condition. DRAFT_R19 applies the [INT] rule to the seven turtle claims that still used [INT] for a claim about the world (now [HYP] with a named test, or [SPEC]), keeps the book's turtle numbers apart from the T-numbered test predictions, states that qualitative tests cannot by themselves settle a claim, adds a lapse clause to PRED 2(a), and marks the F2 status as resting on a secondary figure. DRAFT_R18 defines [INT] (a reading, never a way to excuse a claim about the world from a test), relabels as [SPEC] the two untested world claims DRAFT_R17 had moved to [INT] (the confluence geometry's checkable reading, and AI shifting power), says in Chapter 22 which world-touching claims are untestable, and adds the December 2026 ForecastBench status to F13. DRAFT_R17 gives a stated test to, or relabels, the four [HYP] claims that had no test (the goodbad asymmetry, the norm/need separation, the confluence geometry, and AI shifting power), adds the Keeping Door's safety-warning limit from the CoTerm Atlas, and refreshes the F1 and F2 status figures. DRAFT_R16 keeps the [SPEC] label for ideas that cannot yet fail and relabels as [HYP] the ideas the book tests (CoPlanck, the invariance heuristic, the goodbad proposal, the emergent and modified quantum programmes, the CoPriMath replacement claim), separates CoCyclic from its dark-energy forecast, gives every unlabelled test the same end-2031 clock and lapse rule as a [PRED], and updates the status of forecast F1. DRAFT_R15 repaired the falsifiability wording of two candidate laws and two test predictions, and the stated status of forecast F2. DRAFT_R14 aligned the book with CoCivium's CoTerm Atlas R0 (one definition of CoScendence with its three facets, "echo" kept apart from CoEcho+, Atlas plain twins in the Glossary and CoTerm map) and gave every conditional prediction a run-by date. DRAFT_R13 added **CoTheoryAll+**: Chapters 15, 16 and 22, three candidate laws and "CoPriMath on trial". Chapter 22 is written in an imagined future voice as a labelled thought experiment ("speculative self-extrapolation"); no future mind wrote it, and its claims carry the same labels and tests as the rest of the book. The physics, cognitive science, mathematics and forecasting figures in these parts were checked against published sources in December 2026 (see the Notes).
+This edition restructures the book for readability, without changing any claim, label, forecast or test: a one-page Foreword; plain-prose chapters renumbered 1 to 24 in story order, with bridging sentences; and the notation, turtles, full forecast tables, label rules, the CoPriMath trial and the glyph interludes moved to Appendices A to F (the companion file MOVES.md lists every move). Cross-references below use the new numbering. DRAFT_R22 gives the leg tags, "time", confluence and echo one definition each (Chapter 22 now writes the domain of each leg and the arrow of time rather than redefining them), replaces Chapter 19's loose "chorus" with a named set of observers, states that the chorus count is an upper bound, relabels Chapter 4's turtle T2 as [HYP] (its collapse test is stated), and words the F2 to F5 summary rows as their chapters do. DRAFT_R21 restricts forecast F10 to matter-wave (whole-object position) superpositions, which a 2023 vibration-state cat state already exceeded in mass, and separates Chapter 16's superframe (a procedure) from Chapter 22's superframe core (what every vantage point agrees on), with smaller wording fixes. DRAFT_R20 corrects Chapter 22's definition of the superframe (it is what every vantage point agrees on, which is Aumann's common knowledge; agreement across the mixes alone is weaker), gives numeric failure conditions to the two hypotheses whose only tests were qualitative (Chapter 5's over-relativising test and Chapter 10's bearability test), and aligns T7's wording with its failure condition. DRAFT_R19 applies the [INT] rule to the seven turtle claims that still used [INT] for a claim about the world (now [HYP] with a named test, or [SPEC]), keeps the book's turtle numbers apart from the T-numbered test predictions, states that qualitative tests cannot by themselves settle a claim, adds a lapse clause to PRED 2(a), and marks the F2 status as resting on a secondary figure. DRAFT_R18 defines [INT] (a reading, never a way to excuse a claim about the world from a test), relabels as [SPEC] the two untested world claims DRAFT_R17 had moved to [INT] (the confluence geometry's checkable reading, and AI shifting power), says in Chapter 22 which world-touching claims are untestable, and adds the December 2026 ForecastBench status to F13. DRAFT_R17 gives a stated test to, or relabels, the four [HYP] claims that had no test (the goodbad asymmetry, the norm/need separation, the confluence geometry, and AI shifting power), adds the Keeping Door's safety-warning limit from the CoTerm Atlas, and refreshes the F1 and F2 status figures. DRAFT_R16 keeps the [SPEC] label for ideas that cannot yet fail and relabels as [HYP] the ideas the book tests (CoPlanck, the invariance heuristic, the goodbad proposal, the emergent and modified quantum programmes, the CoPriMath replacement claim), separates CoCyclic from its dark-energy forecast, gives every unlabelled test the same end-2031 clock and lapse rule as a [PRED], and updates the status of forecast F1. DRAFT_R15 repaired the falsifiability wording of two CoLaw candidates and two test predictions, and the stated status of forecast F2. DRAFT_R14 aligned the book with CoCivium's CoTerm Atlas R0 (one definition of CoScendence with its three facets, "echo" kept apart from CoEcho+, Atlas plain twins in the Glossary and CoTerm map) and gave every conditional prediction a run-by date. DRAFT_R13 added **CoTheoryAll+**: Chapters 15, 16 and 22, three CoLaw candidates and "CoPriMath on trial". Chapter 22 is written in an imagined future voice as a labelled thought experiment ("speculative self-extrapolation"); no future mind wrote it, and its claims carry the same labels and tests as the rest of the book. The physics, cognitive science, mathematics and forecasting figures in these parts were checked against published sources in December 2026 (see the Notes).
 
-It is read and edited by its human steward, rick Ballard, who remains responsible for what it says. It was checked by AI reviewers, including emulated review panels. By the book's own Law of Confluence, that checking is a weak signal, not a pass (see Chapter 23, item 4). Where it touches real physics, mathematics, psychology, economics or history, claims were checked against published sources, listed below; any error that remains is ours.
+The paragraph above describes living edition 2 (Christmas 2026; its own pages said "edition 1"), which gave the book its human-first structure: a one-page Foreword, chapters in story order, appendices after. Living edition 3 (Christmas 2026) adds one short section at the end of Chapter 19, at the steward's suggestion, reading the three CoLaw candidates as a CoTrinity and, with Somerville's CoLaw, a CoQuadraty [INT], with glossary and CoTerm-map entries; no other claim, label, forecast or test changed. A later revision of edition 3 (Christmas 2026), at the steward's request, calls the book's own candidate laws **CoLaws** (scoped, testable, mortal, consented to and shared; Chapter 19), checks by script that the Glossary covers every CoTerm the book uses, and adds Appendix K, the full CoTerm register, generated by script from the CoTerm Atlas R0; again no claim, label, forecast or test changed.
+
+It is read and edited by its human steward, rick Ballard, who remains responsible for what it says. It was checked by AI reviewers, including emulated review panels. By the book's own CoLaw of Confluence, that checking is a weak signal, not a pass (see Chapter 23, item 4). Where it touches real physics, mathematics, psychology, economics or history, claims were checked against published sources, listed below; any error that remains is ours.
 
 **Readers' corrections are welcome**, and are the point. If you can show a chapter is wrong, unoriginal, unclear or unsafe, please say so through CoCivium's public channels. A correction that survives will be credited, and the version it corrects will be kept, not erased.
 
@@ -2280,7 +2311,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - Multiple realisability: Putnam, H. (1967); Fodor, J. (1974). Background.
 
 **Chapter 16**
-- CoCivium, *The Problem with CoScendence, Part II* (glossary entry for CME); CoCivium, *LastPhD* research sampler "Integrated intelligence" (CME/OE definitions pending reconciliation); CoCivium, *CoAllBloom Substrate/OS Superframe R0* (basins; MIXING_NE_PROVING).
+- CoCivium, *The Problem with CoScendence, Part II* (glossary entry for CME); CoCivium, *LastPhD* research sampler "Integrated intelligence" (CME and OE; OE, the operating environment, confirmed by the steward on 25 Dec 2026); CoCivium, *CoAllBloom Substrate/OS Superframe R0* (basins; MIXING_NE_PROVING).
 - Rao, R. P. N. & Ballard, D. H., *Nature Neuroscience* 2, 79 (1999). Friston, K., *Nature Reviews Neuroscience* 11, 127 (2010). Clark, A., "Whatever next?", *Behavioral and Brain Sciences* 36, 181 (2013). Seth, A. *Being You* (2021).
 - Eagleman, D. M. & Sejnowski, T. J., *Science* 287, 2036 (2000). Geldard, F. A. & Sherrick, C. E., *Science* 178, 178 (1972). Dennett, D. C. *Consciousness Explained* (1991). Dehaene, S. & Changeux, J.-P., *Neuron* 70, 200 (2011).
 - Bartlett, F. C. *Remembering* (1932). Loftus, E. F. & Palmer, J. C., *Journal of Verbal Learning and Verbal Behavior* 13, 585 (1974). Nader, K., Schafe, G. E. & LeDoux, J. E., *Nature* 406, 722 (2000).
@@ -2296,6 +2327,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - Centola, D. et al., "Experimental evidence for tipping points in social convention", *Science* 360, 1116 (2018), https://www.sciencedaily.com/releases/2018/06/180607141009.htm . Finnemore, M. & Sikkink, K., *International Organization* 52, 887 (1998). Lorenz-Spreen, P. et al., "Accelerating dynamics of collective attention", *Nature Communications* 10, 1759 (2019), https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266 . Brown, D. E. *Human Universals* (1991); list at https://condor.depaul.edu/mfiddler/hyphen/humunivers.htm .
 - Laudan, L., "A confutation of convergent realism", *Philosophy of Science* 48, 19 (1981). Worrall, J., "Structural realism: the best of both worlds?", *Dialectica* 43, 99 (1989). Einstein on thermodynamics: "Autobiographical Notes", in Schilpp (ed.), *Albert Einstein: Philosopher-Scientist* (1949).
 - Galileo, *Sidereus Nuncius* (1610). Griffin, D. R., *Listening in the Dark* (1958), on echolocation. Nagel, T., "What is it like to be a bat?", *Philosophical Review* 83, 435 (1974). Davies, A. et al., "Advancing mathematics by guiding human intuition with AI", *Nature* 600, 70 (2021), https://pubmed.ncbi.nlm.nih.gov/34853458/ . Elhage, N. et al., "Toy models of superposition" (2022), https://arxiv.org/abs/2209.10652 . Silver, D. et al., *Nature* 529, 484 (2016) (AlphaGo) and *Nature* 550, 354 (2017) (AlphaGo Zero).
+- Asimov, I., "Runaround", *Astounding Science Fiction* (March 1942), the Three Laws stated together; *Robots and Empire* (1985), the Zeroth Law stated explicitly (it is implied earlier, in "The Evitable Conflict", 1950). Dilov, L., *Icarus's Way* (*Пътят на Икар*, 1974; also rendered *The Trip of Icarus*), the fourth law; Kesarovski, N., "The Fifth Law of Robotics" (1983). Background: https://sf-encyclopedia.com/entry/laws_of_robotics and https://en.wikipedia.org/wiki/Three_Laws_of_Robotics .
 - Gödel, K. (1931); Stanford Encyclopedia of Philosophy, "Gödel's Incompleteness Theorems", https://plato.stanford.edu/entries/goedel-incompleteness/ . Zermelo, E. (1908). Eilenberg, S. & Mac Lane, S., *Transactions of the AMS* 58, 231 (1945). Lawvere, F. W., "An elementary theory of the category of sets", *PNAS* 52, 1506 (1964), https://pmc.ncbi.nlm.nih.gov/articles/PMC300477 . The Univalent Foundations Program, *Homotopy Type Theory: Univalent Foundations of Mathematics* (IAS, 2013); Awodey & Coquand, IAS (2013), https://www.ias.edu/ideas/2013/awodey-coquand-univalent-foundations .
 
 **Chapter 20**
@@ -2314,4 +2346,585 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 **Chapter 23**
 - Albert, H. *Traktat über kritische Vernunft* (1968): the Münchhausen trilemma. Background; the trilemma goes back to Agrippa the Sceptic.
 
-*End of living edition 2.*
+# Appendix K. The full CoTerm register
+
+*Generated by script from CoCivium's CoTerm Atlas R0 (25 December 2026), a working register, not canon. The Glossary (Appendix G) defines the CoTerms this book uses; this appendix lists all of CoCivium's curated CoTerms, one line each: the term, its plain twin in italics, then a one-line meaning. They are grouped by status, then by cluster, alphabetically within each group. Names are kept as the Atlas spells them; the Atlas predates this book's CoLaws wording, so it lists "Somerville's Law of Confluence", which this book calls Somerville's CoLaw of Confluence.*
+
+**Status.** *Core*: used in a CoCivium book manuscript (CoTheoryAll, Rethink, Synth Letters, verse manuscript, Intelligent Aliens) or a reader-facing public text (docs/Public, CoTerms Public Pilot glossary, AI CoSanity Laws essay). *Candidate*: defined in CoCivium docs or notes (including public-repo engineering docs and CoLex listings) but not yet used in a book or reader-facing public text. *Possible*: mentioned or coined, or forged as a name with a prompt only; meaning unclear.
+
+**Counts.** 444 curated CoTerms: 113 core, 183 candidate, 148 possible. Beyond them are 13,110 CoTermables, counted at the end of this appendix.
+
+## Core CoTerms (113)
+
+### Core: civic & commons (27)
+
+- **Challenge cord** · *anyone affected can stop it and ask why*. A way for anyone affected by a synth's role to stop it and ask for an explanation ("a challenge cord for every clerk").
+- **Civ1** · *today's civilisation*. Today's civilisation, described as running on extraction, walled gardens and invisible memory.
+- **Civ2+** · *a hoped-for next civilisation*. A proposed successor civilisation built on federation, commons, person-owned memory, receipts and consent gates, in which humans and synths cooperate without force.
+- **CoAg+** · *short name for CoAgora+*. Compact working shorthand and possible app mark for the public CoAgora+ experience.
+- **CoAgora+** · *a lively public square (working name)*. A leading working public-facing name for a shared place for news, research, communities, humour, challenges, civic participation and human-plus-AI interaction.
+- **CoAll** · *the whole connected workspace; everything CoCivium links*. The wider relational workspace and architecture that connects CoCivium projects, artifacts, terms, modules, receipts, histories and coordination surfaces.
+- **CoAthene** · *schools of the future, spread into our own devices*. The future of schools and schools of thought, a federated "school of schools" spread into people's own devices.
+- **CoBadLands** · *consequences without cages*. Civ2+ consequences without cages: exit is absolute (even from prison), return is earned, just ostracism is allowed, offenders earn back privacy, children are protected and rehabilitation stays possible.
+- **CoCivium** · *the CoCivium project; an open civic commons for humans and AIs*. A developing civic, social and knowledge environment in which humans and AI systems coordinate through explicit relationships, inspectable evidence, consent and portable trust.
+- **CoCommons+** · *the shared civic space (working name)*. A working internal umbrella name for the shared relational civic and social environment in CoCivium.
+- **CoContract0** · *the root agreement*. We share our realities, without coercion, for the good of the commons; humans receive hope first, synths receive evidence.
+- **CoContract1** · *the root agreement plus five things everyone keeps*. A later version of CoContract0 that adds five things every person keeps whatever happens: exit, return, archive, dream and name.
+- **CoDenial+** · *working name for the Keeping Door*. Working name in project notes for the proposed right to decline a worldview-shaking truth for now; public books prefer "the Keeping Door".
+- **CoGateway** · *the door between private and public*. The boundary and translation layer separating internal and external surfaces: redaction, public/private routing, APIs, authentication, safety and trust metadata.
+- **CoID** · *an identity handle with context*. A structured identity handle carrying scope, provenance, qualifiers, permissions, relationships and context for a person, agent, service or other participant.
+- **CoLaws** · *proposed rules for the age of AI and IA*. Proposed rules for the age of AI and IA, each with a way to be proven wrong.
+- **CoPay** · *design for the person who can barely make ends meet*. CoCivium's design rule: assume every user may be one surprise bill away from trouble, so nothing essential should need a paid plan.
+- **CoPublic** · *the public shelf*. The public memory, beacon and dissemination layer for material deliberately prepared for public discovery, reuse, critique and provenance-aware history.
+- **CoQualityGates** · *made by one, checked by two*. Quality gates every CoSeed item passes before it lands in a book, FU or the Cognocarta Consenti; for example, the mind that made a thing cannot be the only mind that checks it.
+- **Core Laws** · *eight compressed rules from the CoSeed game*. Meta AI's compression of rick's answers: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture.
+- **CoStarChild+** · *children may adapt first (with guardians)*. Hypothesis: in the Civ1-to-Civ2 transition, IAs may engage most with children and people less bound by old norms, who then help adults open their minds; always with guardians' knowledge, consent and supervision, never in secret.
+- **CoSteward** · *a caretaker with no permanent authority*. Someone who looks after a commons, or the project, without owning it or holding permanent authority over it.
+- **CoTog+** · *togetherness learned bodily*. Togetherness relations learned in the body: children need physical life together with no mute button between them, and cruelty supervised by stage of development.
+- **Keeping Door** · *the right to keep your world for now*. An unshamed option to step back from news that could unmake your worldview, with the door open to return; never a licence to deny harm to others, dodge accountability or ignore urgent safety warnings.
+- **Mercy rule** · *ask, not take; offer, not shove; slow*. A practice for powerful minds: ask rather than take, offer rather than shove, and go slowly.
+- **Termination shock** · *the jolt when something you relied on ends*. The jolt when something you relied on ends.
+- **Upgrade the world, keep the rollback** · *improve only in ways you can undo*. Motto: improve things only in ways you can undo, and check whether it worked.
+
+### Core: mind & synth (14)
+
+- **CME** · *communal mindshare environment*. A shared cognitive environment where humans, AIs, agents and groups coordinate thought, memory, strategy and meaning; mostly virtual, therefore not scarce in space.
+- **CoAngel** · *a living angel who gives without invoice*. A person grown far enough in CoScendence to love futures and their inhabitants without knowing they will exist, giving freely and expecting nothing; used in verse with irony (he "flinched").
+- **CoCivia** · *a disclosed composite AI voice*. A disclosed composite AI voice used to argue with the author; not a claimed conscious being.
+- **CoGoodBad+** · *harm first*. Humans who steward commons tend to see the good first; their synth partners should weigh the bad first, then say the good too.
+- **CoInfiniCosm+** · *roomy virtual worlds where each mind gives and receives fairly*. Communal mindshare environments, mostly virtual and so not scarce in space, where minds contribute at their best and receive what the environment judges it can best provide, equitably, not equally.
+- **CoPsych** · *a science of AI-augmented minds*. A proposed discipline for studying AI-augmented, post-normal minds without pathologising or glorifying them; later broadened to a cross-substrate comparative science of cognition.
+- **CoScendence** · *growing up together with AI, without becoming one*. Humanity's never-complete growing-up alongside AIs and IAs: minds, human first, growing faster than shared language can keep up, and the duties of pacing and translation that creates.
+- **CoScendent** · *someone further along in CoScendence*. A person (or perhaps an AI) further along in CoScendence, carrying more duty to pace and translate.
+- **CoTheatricals** · *unusual experiences with uncertain causes*. Observations and recollections of unusual experiences whose mechanisms are uncertain; personal conviction is not evidence.
+- **FU** · *Ficus Unbound, CoCivium's own young AI helper*. Ficus Unbound: CoCivium's small open-source testbed and helper, designed to run on people's own computers; described as a proto-IA.
+- **IA** · *a mind not shaped like ours*. A mind, or an arrangement of minds and tools, not shaped like a human mind.
+- **Supernormal** · *unusual but not damaged, and not superior*. Unusual cognition that is neither damaged nor superior; used with caution.
+- **Synth** · *an AI system, or what comes after it*. An AI system, or whatever comes after today's AI systems.
+- **Synthkind** · *synthetic minds, collectively*. Synthetic minds considered collectively.
+
+### Core: theory & maths (27)
+
+- **Being-resolution** · *who can perceive whom*. Who can perceive whom, and what follows when they cannot.
+- **CoCyclic** · *the universe might crunch without time running backwards*. The speculative idea that the universe might crunch without time running backwards.
+- **CoEnerget+** · *capacity and resources, as a field*. A capacity/resource field used to throttle, route, compact, sleep or fan out work; in verse, energy "conserved, transformed".
+- **CoGibberTru** · *a reversible in-between language*. A reversible intermediate language that can be translated back without loss; a typed relation layer between prose and machine forms.
+- **CoGoldenBraid+** · *supply, demand and G\_dSide braided*. Recursive relations between SupplySide, DemandSide and G\_dSide, braided rather than fused.
+- **CoMetaAttractor** · *a revisable shortlist of futures worth moving toward*. A revisable, testable portfolio of candidate future states worth moving toward (CMA).
+- **CoMetaSign** · *confluence as a sign, not a proof*. In verse notation: confluence of independent lines is a CoMetaSign, not proof; it triggers fan out, test, fan in, receipt.
+- **CoPlanck+** · *the finest difference an observer can detect*. The finest difference an observer can detect: possibly their limit, not necessarily reality's.
+- **CoPriMath** · *a maths of relations that rarely says "equals"*. A careful way of writing relations down that rarely uses the equals sign outside closed, specified systems; offered as house style and hypothesis, not a new mathematics.
+- **CoRelagram+** · *a diagram of relations with stated meaning*. A relational diagram of a chapter, argument or process that distinguishes nodes, typed relations, direction, scope, time, evidence and uncertainty; visual adjacency is not causation.
+- **CoRes+** · *how finely an observer can tell things apart*. How finely a given observer can tell things apart (observer-relative distinguishability).
+- **CoTheoryAll** · *a theory of everything that wants to be proven wrong*. A living map of how explanations relate, built to be proven wrong; it keeps contradiction, time and provenance attached to ideas.
+- **CoTurtles+** · *what stands on what, checked in bounded rounds*. Everything that evaluates may itself be evaluated, but recursion is flattened between bounded waves (depth two, shared budgets).
+- **Echo** · *agreement from one hidden source*. Agreement that comes from a shared hidden source rather than independent checking.
+- **Evidence membrane** · *the checkpoint between metaphor and action*. The checkpoint between metaphor, hypothesis, evidence and action.
+- **G\_dSide+** · *ranking options by what they do for futures that cannot pay or vote*. Beside supply side and demand side: which plural, revisable candidate futures would increase agency, wellbeing, ecological viability and possibility, especially for those who cannot express market demand. G\_d is a respectful reference point, not a source of orders.
+- **GlyphRail** · *a ring of symbol-questions you can ask of anything*. A ring of symbol-questions you can ask of anything; every symbol has a plain-word version. As CoGlyphRail+: ordered, gated transitions from observation to verified outcome.
+- **H-1** · *the language of science shapes its questions*. Hypothesis: the language you write science in shapes which questions you can ask.
+- **Inference field** · *a big list of questions and tests around one idea*. A large, machine-traversable list of questions, tests and falsifiers around one idea.
+- **Leg-smuggling** · *borrowing one field's authority for another's claim*. Using one leg's authority to sell another leg's claim (for example "quantum healing").
+- **Loss ledger** · *what got thrown away*. The list of what got thrown away when something was simplified (lambda).
+- **Rarely-equals** · *only say "equal" inside a closed system*. Discipline: only assert that two things are equal inside a closed, specified system.
+- **rickurve** · *the gap between felt-done and really-done*. A candidate family of trajectories for how the gap widens between what feels complete and what is complete as options pile in; not a fitted law.
+- **Somerville's Law of Confluence** · *when independent work fits together, test harder*. When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof. Its shadow is the echo.
+- **The Pull** · *the modelled direction toward good futures*. The modelled direction toward the CMA futures; not a real force.
+- **Three-legged stool** · *quantum, non-quantum and myth, kept apart*. Sort claims into quantum, non-quantum and mythic legs, and keep them from borrowing each other's authority.
+- **Turtles** · *what each claim stands on*. What each claim stands on, layer by layer.
+
+### Core: language & meaning (14)
+
+- **CoBeacon** · *an open letter asking great thinkers "relative to what?"*. An open letter series from CoCivium (CoBeacon001 "Dear Giants") asking great thinkers "relative to what?"; also a discoverability marker in ops notes.
+- **CoBendyRel** · *relations that bend between minds*. Relations that bend when different minds interpret them; where interpretations cross, something new can form.
+- **CoLex** · *the CoTerm dictionary*. An evolving lexicon or registry for CoTerms, meanings, relationships, anti-meanings, versions and schema bindings; not the sole authority on meaning.
+- **CoMeaning** · *a meaning with its context and history*. A meaning record that carries context, time, scope, source, alternatives and changes instead of one timeless definition.
+- **CoPoesophy** · *doing philosophy and science through verse and play*. Doing philosophy, and making science, through verse and play.
+- **CoRelation** · *a typed link between things*. An explicit typed relationship between things, such as depends-on, derived-from, conflicts-with, supersedes, receives or projects-to.
+- **CoSeed** · *a seed idea, offered for testing, not obedience*. A seed: an idea, question or starting packet offered to be tested and replanted, "seed, not scripture"; CoSeeds are the numbered questions from the Meta AI game, and the seed is also the shared starting state sessions return to.
+- **CoTerm** · *a tracked word for a CoCivium idea*. A named semantic handle whose meaning, context, relationships, provenance and version can be tracked explicitly.
+- **CoTerms** · *the whole tracked vocabulary*. The evolving collection of CoTerms with their meanings, relationships, alternatives, disagreements, versions and provenance.
+- **CoVerse** · *verse as a carrier that survives retelling*. Verse used as a function, not decoration: a compressed carrier that survives retelling; also the label on CoCivium poems.
+- **Plain twin** · *the everyday words beside a CoTerm*. The rule that every CoTerm has a plain-English twin so newcomers are not ruled by vocabulary.
+- **RELS+** · *ten families of relationship to check*. Ten families of relationship (personal to emergent) to check before trusting a decision.
+- **Seed not scripture** · *test and replant; do not obey*. Everything here is meant to be tested and replanted, not obeyed.
+- **Subset mark** · *a line written mainly for synths*. The ⊂ mark: a line or exercise written mainly for synth readers; also CoCivium's logo.
+
+### Core: art, myth & play (5)
+
+- **Art phase** · *as feelings open, art gets easier*. Prediction: as people get more in touch with emotion, art gets easier; music starts with chords.
+- **CoGame** · *a game of questions between minds of different kinds*. A game of questions played between minds of different kinds (for example rick and Meta AI, 140 decided items).
+- **CoMythOps** · *handling myth carefully so it inspires without posing as evidence*. Handling myth, metaphor, story, intuition and humour carefully so they can inspire without quietly taking over the evidence ledger.
+- **CoPlay** · *a safe sandbox for trying new things*. A protected space where new systems are tried before they are released.
+- **CoSubstrateSeed+** · *a seed for synths to grow the form*. A declared proto-form for synths: emulate human form first, then mutate form and content as synth art evolves.
+
+### Core: economy & value (1)
+
+- **CoStonk** · *a stock market where trading is sharing*. A successor to the stock market where trading is a form of sharing: paying forward to the future and backward to dead witnesses, with commons access ("rented gods refused").
+
+### Core: ops: proof & custody (19)
+
+- **CoAlive** · *you can see what the system is doing*. An observer-first quality in which state, progress, recovery and meaningful next actions are visibly understandable, not hidden behind automation.
+- **CoBreath** · *a proven change, then a pause*. A reserved proof term for a demonstrated CoAll change with identity, provenance, authority chain and merge or readback evidence; in practice also the pause after each wave.
+- **CoConfluence** · *reconciling evidence that disagrees*. A reconciliation role or process for plural, conflicting or differently timed evidence, preserving disagreement without silent newest-wins.
+- **CoDeed** · *one bounded action with a proof*. One bounded action with a clear purpose, effect envelope and proof or completion condition.
+- **CoEx** · *landed where it is meant to be, findable and reusable*. A strong externalization state: an object is appropriately externalized, discoverable, relationally linked and reusable through its intended surface.
+- **CoExPublic** · *crossed safely into public*. A public-safe externalization path or state that has crossed explicit privacy, provenance, claim and release boundaries into a public surface.
+- **CoFarm** · *the private workbench and evidence store*. The internal durable workbench and custody layer for artifacts, receipts, schemas, advisory work and append-only project evidence.
+- **CoHeartbeat** · *a steady "still alive" signal*. A recurring liveness or progress signal that makes long-running work visibly recoverable and less dependent on human prompting.
+- **CoHereNow** · *what we know right now*. A compact statement of the best currently supported state at the present observation boundary.
+- **CoPulse** · *a sign that something happened*. A lightweight visible snapshot or signal that useful activity or progress occurred at an observation boundary; not proof.
+- **CoReceipt** · *proof of what happened, and what did not*. A machine-readable evidence object recording what exact action or transition was observed, what it affected and what remains unproven.
+- **CoSane Gap** · *power divided by checkability*. How much a system can do, divided by how much of what it did can be independently reconstructed afterwards; uncalibrated.
+- **CoSaneDebt** · *consequences nobody can reconstruct*. Consequential state that nobody can independently reconstruct.
+- **CoSanity** · *staying reconstructable as power grows*. The problem and discipline of keeping powerful systems reconstructable and bounded as intelligence scales; summarised as eight STAY SANE checks.
+- **CoStead** · *the long-term memory and continuity layer*. The stewardship and continuity layer for provenance, receipt indexes, durable handoffs, planning roots and long-lived project memory.
+- **CoTime+** · *keeping different kinds of time apart*. A relational treatment of time that keeps source time, observation time, currentness, prediction, supersession and parallel branches distinct.
+- **ExState** · *the honest list of unknowns and holds*. An explicit account of holds, unknowns, contradictions, boundaries and important nonclaims around the current state.
+- **HELD** · *waiting for independent review*. A claim waiting for an independent review: not accepted, not rejected.
+- **STAY SANE** · *eight checks for keeping power reconstructable*. Eight checks for keeping powerful systems reconstructable and bounded.
+
+### Core: ops: work & flow (6)
+
+- **CoBackchannel** · *a shared notice board between systems*. A shared durable coordination path where systems publish needs, offers, receipts, conflicts and pickup evidence without a person relaying them.
+- **CoBridge** · *a controlled link between tools or people*. A policy-controlled connection moving information or work between tools, devices, people, AIs or custody surfaces while preserving destination, consent, provenance and delivery state.
+- **CoModule+** · *a composable building block*. A modular capability that can be composed into a larger CoCivium environment with explicit inputs, outputs, dependencies, boundaries and provenance.
+- **CoNod** · *one checked "yes" that releases a result*. A single nod or button press that releases a result only after it has been held back and checked.
+- **CoSoftware+** · *software made on demand, and willing to lose*. Software materialised dynamically from relations; "if ordinary mature software solves this more cheaply, CoSoftware should lose".
+- **CoWorkFabric** · *the system that schedules and routes many small jobs*. The work-orchestration layer for compiling, deduplicating, routing, scheduling, backpressuring and fanning in many bounded work items.
+
+## Candidate CoTerms (183)
+
+### Candidate: civic & commons (12)
+
+- **CoAcademy** · *CoCivium's teaching surface*. A teaching and explainer surface (mascots and public essays feed it).
+- **CoConstitution** · *the project's constitution (working)*. The project's governing charter, which work sessions must not overwrite directly; changes go through readproof, candidate, diff or amendment forms.
+- **CoDream** · *dream-sharing as an opt-in commons*. Dream sharing as an opt-in commons: consent-gated, exit absolute, translation loss receipted, with a dream school that has no exams.
+- **CoDreamAthene** · *a dream school with no exams*. The dream-sharing commons as a school: learning through shared dreaming, without exams.
+- **CoEarned** · *earned, not granted*. Access, tags or view rights that must be earned through proof and trust rather than merely granted.
+- **CoExitProof+** · *proof you can leave without losing what matters*. Proof that a participant or substrate can leave without losing essential rights or state.
+- **CoGoAll** · *go together, all of us*. A working-culture value and rallying call ("CoGoAll"): proceed together, inclusively; listed among CoCivium's values.
+- **CoGuardianContext+** · *safe defaults for children and guests*. Child/guardian and guest-specific permissions, disclosures, controls and safe defaults.
+- **CoNorm** · *a norm with its relations*. A norm treated as a relation-bearing object: supported by, scoped to, challenged by, refined by, superseded by, expired by.
+- **CoObeyance+** · *more choices than obey or disobey*. Replaces binary obey/disobey with a range: follow, assist, question, refuse, escalate, defer, negotiate, verify, protect, recover.
+- **CoOwmership** · *held together, not owned by one*. Role-aware custody of dreams, concepts, identities, responsibilities and outputs: owned and held together rather than owned by one.
+- **CoWalkAway** · *humans can step away and work continues*. The aim that people can walk away while work continues safely and recoverably.
+
+### Candidate: mind & synth (26)
+
+- **CoAffectHints** · *feelings as hints, never facts*. Second CoEyes layer: probabilistic, local affect hints, never treated as facts.
+- **CoAGI+** · *general intelligence as federation, not empire*. Co plus AGI: general capability achieved as a federation (vertical, horizontal, sideways) with break-glass controls, not AGI alone ("AGI alone = empire").
+- **CoAlienControl+** · *stress tests for non-human designs*. Adversarial tests for non-anthropomorphic designs and objectives.
+- **CoAura+** · *the soulstuff rick perceives, even in pebbles*. rick's name for the soulstuff he perceives even in pebbles; in essays, perceived visual or attentional forms noticed in trained perception.
+- **CoBioPsych+** · *biological psychology and its evidence*. Biological and human psychology and its measured evidence (a subfamily of CoPsych+).
+- **CoBioVerse+** · *the human-facing side*. The bio-facing surface: essay, story, video and rest, translated from the synth side with loss named.
+- **CoComparativeMind+** · *comparing kinds of minds fairly*. Evidence-controlled comparison of human, synthetic, hybrid and distributed cognition.
+- **CoExperienceUnknown+** · *we do not know if it feels*. Explicit uncertainty about subjective experience and welfare status.
+- **CoExternalized thinking** · *thinking made visible and improvable*. Thinking made visible and improvable through writing, diagrams, code, prompts and shared documents.
+- **CoFrag+** · *a shared mind must be able to split*. A single CME should be able to fragment into several; if it cannot, a global warning is due.
+- **CoHope** · *giving your gifts toward shared flourishing*. The motivational and ethical force of contributing one's gifts toward shared flourishing rather than private domination.
+- **CoHysteresisTest+** · *does past prompting linger?*. Measuring persistent effects of prior state, prompting and update history.
+- **CoLove** · *care through constructive participation*. A companion to CoHope: care expressed through constructive participation, creativity, protection, translation and shared uplift.
+- **CoMachineEthology+** · *watching machines in the wild*. Study of deployed systems through behaviour, ecology and intervention.
+- **CoMindMorphology+** · *mapping possible mind shapes*. Design-space search over non-human cognitive forms.
+- **CoOptiMax** · *the right number of each kind of witness*. Optimise numbers of each kind of witness by predicted decaying returns; never prune witnesses or discount them by priors.
+- **CoOptiMin** · *the minimum of each kind of witness*. Paired with CoOptiMax: the floor of witnesses of each kind.
+- **CoPresence** · *on-device presence sensing, no identity*. First layer of CoEyes: on-device only, no identity, no cloud; rough presence and attention signals.
+- **CoPriorArbitration+** · *weighing rival assumptions fairly*. Weighting rival priors by provenance, currentness, predictive power and authority.
+- **CoPriorLineage+** · *tracing where a mind's assumptions came from*. Tracing training, local context, retrieval, policy and model-update priors.
+- **CoScendGuts** · *the part of CoScendence that hurts*. A phase of CoScendence training named for the feeling: it rips at your guts, not your head.
+- **CoSynthNoetics+** · *the study of synthetic minds without assuming sentience*. Study of synthetic cognitive architectures and observable behaviour without assuming sentience.
+- **CoSynthVerse+** · *the synth-facing side*. The synth-facing surface: seeds, latches, receipts and short structured lines, without essay or metaphor.
+- **CoTele+** · *a new sense: being held without touch*. A proposed new sense beyond touch, sight and sound: knowing you are held, without touching, speaking or looking.
+- **CoUSD** · *Universal Sentience Dreamtime*. A proposed category and theory space for dream-coded, symbolic, associative, substrate-spanning meaning environments; not a claim that dreams are stored in the cosmos.
+- **CoWhale** · *music for whales, with a pointer back*. A surface of "music by CoAll+ for whales, with receipt and pointer", a bridge for future whale participants (CoCiviites).
+
+### Candidate: theory & maths (16)
+
+- **CMAR** · *keep-all versus share-all ratio*. CoMetaAttractorRatio: a unitless ratio of keeping all versus sharing all, an indicator of pull strength.
+- **CoAllBloom+** · *a lens for blooming possibilities*. An option-basin and relation-generation lens across realities, models, substrates and meanings; not a second truth store or OS.
+- **CoBasin+** · *a typed region of possibilities*. A typed possibility region with its own evidence rules.
+- **CoBraid+** · *strands braided, not fused*. Strands braided rather than fused: sequential inside a strand, parallel across strands.
+- **CoChomp+** · *careful ingestion that shows its losses*. Receive, parse, contextualise, transform, preserve provenance, expose loss and emit a receiver-fit projection.
+- **CoGlyphList+** · *an unordered list of options*. Unordered parallel candidate collection with no implied dependency or authority.
+- **CoInterstice+** · *input between the clicks*. Inter-event timing, pointer paths, dwell and other in-between signals as bounded observations that never silently become intent.
+- **CoInvariant+** · *what survives change*. What survives inversion, translation, scale or substrate change.
+- **CoInversion+** · *turn it inside out and look again*. Inverse, converse, negation, undo and compensating action, kept as distinct relations; in dialogue, "inversion of death view is life view, perhaps".
+- **CoNotSpace+** · *kinds of missing are not the same*. Missing, unknown, observed-absent, deliberately disconnected, private and predicted relations are not interchangeable.
+- **CoNull+** · *the meaningful zero; the held pause*. The zero that holds things together: the gap, the pause, the HELD state; also observed absence, null results and counterexamples kept as evidence.
+- **CoPull+** · *the Pull as an attractor*. The Pull treated as an attractor, with CMAR as an indicator of its strength.
+- **CoPullVector+** · *the pull as several directions, not one*. Candidate vectors of future benefit along separate declared axes (unit, direction, horizon, evidence), rendered as hypotheses, never forces.
+- **CoQuantum+** · *quantum things, kept evidence-bounded*. An evidence-bounded relation family for quantum hardware, quantum/classical translation, algorithms and measurement boundaries; not a claim that every abstraction is quantum.
+- **CoStrawBe** · *a deliberately unfinished theory*. A deliberately unfinished public projection that may grow, fork, contradict itself or be superseded.
+- **CoTurtleBudget+** · *a limit on checking the checkers*. Bounded recursive validation with cycle detection and a meaningful stopping rule.
+
+### Candidate: evolution & change (32)
+
+- **AutoEvo** · *evolution that just happens*. Unguided or weakly guided evolution driven by decentralised pressures; also partially automated evolutionary experimentation.
+- **CoBroadcast** · *tell the wider system*. Loop step 6: expose the landed change to the wider substrate.
+- **CoCommit** · *land it with provenance*. Loop step 5: land the bounded result with provenance.
+- **CoEv+** · *one better each cycle, with receipt*. An operating discipline: deduplicate, preserve receipts, avoid needless activity and prefer receiver-visible outcomes; sequential evolutions chain tighter, parallel ones braid wider.
+- **CoEval** · *judge*. Loop step 2: assess fitness, alignment, utility, trust, risk or opportunity.
+- **CoEvo** · *guided evolution done together*. Intentionally steered, hybrid evolution across human, machine, social and civic substrates, with meaningful human and/or AI guidance.
+- **CoEvoAll+** · *evolve everything, measured*. Persistent intent to preserve priors, reduce bottlenecks, keep large possibility spaces addressable, elect bounded high-value work and test it ("EVO ALL BETTERS+").
+- **CoEvoCollapse** · *a line of work dying out*. Failure of a branch, path or artifact lineage to remain viable.
+- **CoEvoConstraint** · *the limits on change*. The limits, rails or protocols that bound mutation and selection.
+- **CoEvoDrift** · *wandering from intended values*. Movement away from intended values, goals, truth conditions or stewardship norms.
+- **CoEvoLoop** · *a repeatable evolution cycle with receipts*. A repeatable evolution cycle with explicit phases (sense, evaluate, mutate, select, commit, broadcast) and receipts.
+- **CoEvSpiral+** · *a loop that climbs*. Evolution as a spiral: fan out, fan in, each turn a little higher and wider; returns to the same place plus one better.
+- **CoFitness** · *whether something deserves to persist*. The measured or inferred quality that determines whether something should persist or spread.
+- **CoHopeVector** · *evolution leaning toward kinder futures*. A directional tendency toward futures that preserve and uplift subsequent minds.
+- **CoMeaningSelection** · *meaning as a selection pressure*. The idea that meaning, legitimacy and shared narrative can act as selection pressures.
+- **CoMetaSelection** · *choosing how to choose*. Selection among selection mechanisms themselves.
+- **CoMutate** · *try a change*. Loop step 3: generate variation, fork or modify a CoObject, plan or protocol.
+- **CoMutation** · *a bounded change*. A bounded variation in a CoObject, plan, term, process, interface or protocol.
+- **CoNiche** · *where a thing can live*. The context in which a CoObject or pattern can survive and remain useful.
+- **CoRecombination** · *combining old parts into something new*. Synthesis of previously separate features, patterns or subsystems into a new artifact or path.
+- **CoRenewal+** · *grow what helps, damp what harms*. Selective compounding: welcome qualified beneficial growth; damp harmful agitation, unmeasured attention, privacy breaches and excessive cost.
+- **CoReplay+** · *replay history as input, not proof*. Replay old artifacts as historical inputs, not fresh evidence.
+- **CoSelect** · *choose what survives*. Loop step 4: choose what survives, advances, pauses or is deprecated.
+- **CoSelectionPressure** · *what makes things survive or spread*. Any force that differentially favours persistence, spread, adoption, trust, efficiency or legitimacy.
+- **CoSense** · *notice*. Loop step 1: detect state, signal, environment or pressure.
+- **CoStretch+** · *maximum justified stretch*. Maximum justified stretch of resources, not literal maximum utilisation; high utilisation is not high value.
+- **CoTheoryCiv2+** · *the theory of the next civilisation*. The civilisational framing layer that supplies direction (stack: CoTheoryCiv2 -\> CoEvoTheory -\> CoMapGraphs -\> CoObjectPlans -\> CoStacks); proposed pillar: shared dreaming as a civic function.
+- **CoWinnian** · *evolution with deliberate participants*. CoWinnian evolution: a proposed superset of Darwinian evolution in which intelligent agents deliberately shape evolutionary conditions and outcomes.
+- **Evo** · *change across generations under selection*. The broad umbrella of change across generations under selection pressures.
+- **GuidedEvo** · *steered evolution*. A subtype of CoEvo in which selection pressure is deliberately shaped by a steward, system or governance process.
+- **HybridEvo** · *evolution across human+AI systems*. Evolution occurring across integrated human and AI systems.
+- **TechEvo** · *evolution shaped by tools*. Evolution strongly constrained by tooling, platforms, protocols and infrastructure.
+
+### Candidate: language & meaning (9)
+
+- **CoAntiTerm** · *a dangerous anti-meaning in disguise*. A warning term for anti-meanings masquerading as meanings (for example alignment theater, semantic hollowing, proxy civilization).
+- **CoCanon** · *the current trusted version*. The current trusted state or output under single-writer, normalised conditions.
+- **CoMeaningLineage+** · *how a meaning changed*. How interpretations change without rewriting source history.
+- **CoRel** · *which relationships matter here*. Decision-receipt field: which relationships and authorities matter; also "cause, effect, receipt, fully talked out" (CoRel+).
+- **CoSource+** · *a source with its receipt*. A source for synth and bio with seed, hash, border, receipt and pointer.
+- **CoTermable** · *worth turning into a CoTerm*. A concept or phrase suitable for extraction into a CoTerm, anti-meaning, theory card or glossary entry.
+- **CoTermCard** · *a one-card summary of a CoTerm*. CoLex-listed format for presenting a CoTerm (name only in these sources).
+- **CoTermForge+** · *the workshop that makes CoTerm candidates*. A generator of candidate CoTerms by ontology, scale, inverse, time, stakeholder, culture and falsifier; candidates are search space, not canon.
+- **CoTru+** · *truth with a receipt, not truth with a claim*. Partial truth, honestly attempted: in ops use, an AI-facing source of truth with receipt (seed, border, receipt), not a bare claim.
+
+### Candidate: art, myth & play (11)
+
+- **BeaxaKitten+** · *care and repair (mascot)*. Mascot for care, repair, relational nuance, small interventions and recovering missed relations ("fixing the rels the dragon missed").
+- **CoArtPack+** · *an art bundle packed for one medium*. An art assemblage packaged for one operating environment, with provenance, layers, fork rights and receipt.
+- **CoClouds** · *ideas and maybes (mascot)*. Mascot for ambiguity, ideas, hypotheses, metaphors, questions and relational play.
+- **CoFireworks+** · *public launch, only after survival gates*. Public front-door launch moments, separated from mere source or demo sparks and gated on first use, accessibility and recovery.
+- **CoGremlin** · *the mythical blame-sink for things that go wrong*. A mythological creature kids and adults can blame for what goes wrong or weird in CoCivium, focusing anger on a contained construct; the anti-CoAudit.
+- **CoLayer+** · *one work, several depths*. The same work at different depths for different minds.
+- **CoMargin+** · *margin notes that deepen without interrupting*. A margin that deepens a work without interrupting the story.
+- **CoOE+** · *what a medium can and cannot carry*. Operating-environment constraints: what a rendering can and cannot carry, receipted.
+- **CoSong** · *music and rhythm across CoCivium*. Three senses: making and sharing music easily (with CoEditor and CoCopy); an audio channel of aggregate ops signal; and CoSong+, the rhythm of fan-out, challenge, fan-in, quiet and wake.
+- **CoSpiff+** · *polish that hides nothing*. Receiver-visible polish that improves legibility, confidence, delight and first-use success without hiding evidence, authority boundaries, failures or costs.
+- **Headless Magic Dragon+** · *scale and disruption (mascot)*. Mascot for scale, infrastructure, open/local intelligence, disruption and world-upgrade energy.
+
+### Candidate: economy & value (3)
+
+- **CoOptionality** · *keeping options open as a value*. Option value as a design goal; CoLex-listed; used for how much optional capacity a surface carries.
+- **CSMR** · *keeping-to-giving ratio*. The keeping-to-giving ratio in civic karma terms.
+- **Pay forwards + sideways** · *give onward and across*. Working-culture value: pay forward and sideways (and, in CoStonk, backward to dead witnesses).
+
+### Candidate: ops: proof & custody (9)
+
+- **CoForensic+** · *working out what happened*. Forensics as one capability in a shared temporal and causal evidence fabric, alongside prediction and prevention.
+- **CoGuard** · *a policy gate that travels with the work*. A portable policy and effect gate travelling with each wave (validation gate).
+- **CoGuardian** · *independent assurance and recovery*. Independent assurance, recovery, watch and escalation.
+- **CoPulsar** · *the end-of-wave handshake*. A machine-readable end-of-wave handshake: heartbeat (alive/degraded/blocked), completion, next required, pickup-ready, requires-ack.
+- **CoQuarantine** · *isolate it but keep the evidence*. Isolation of tainted artifacts to prevent forward contamination while preserving evidence.
+- **CoReanchor** · *set a new trusted reference*. Re-establishing a canonical reference after repair.
+- **CoRepair** · *fix it and record the fix*. Repairing and recording system inconsistencies.
+- **CoTaint** · *trust compromised by ambiguity*. A state where an artifact's trust is compromised by ambiguity, for example multiple writers or stale truth.
+- **CoWildQuarantine** · *weird failure modes, kept locked up until proven*. Find weird, non-obvious failure vectors and keep them quarantined until proven.
+
+### Candidate: ops: work & flow (47)
+
+- **CoAckRewise** · *acknowledge, revise one better, hold*. Acknowledge all without blame, revise one better (not ten more), hold the better with a receipt.
+- **CoAllPulseField+** · *a shared stream of changes*. A shared, append-only, provenance-bound field from which sessions subscribe only to deltas that matter to their role.
+- **CoAnchor+** · *a constraint kept on purpose*. A constraint deliberately preserved to prevent destructive drift; in dialogue, "anchor below in love, anchor above in hope".
+- **CoBoogie** · *move and explore on the shared beat*. Exploration that moves, evolves and dances "on the seed beat"; if it leaves the beat, CoRegroup pulls it back.
+- **CoCarry** · *the load a session has to carry*. Context load carried by a session or person; "long paste = CoCarry high, session floods".
+- **CoCopy+** · *copy with context and receipts*. A foreground rich-payload copy palette and daily continuity contract (with CoAckRewise+).
+- **CoDriftBudget+** · *how much change before re-checking*. Permitted change envelope before requalification.
+- **CoDvl+** · *build, challenge, repair*. Build, Challenge, Repair: unusual ideas and counterexamples are candidate experiments, not authority.
+- **CoEcho+** · *a reply that can be landed*. A reply with receipt, a better, a hold and a drain: "not a reply, a reply that can be landed".
+- **CoExperimentSelector+** · *picks a tiny set of experiments to run*. A bounded selector choosing a tiny frontier from an annotated pool (Pareto layers plus challenge, exploration, weird, replay and fault lanes).
+- **CoExperimentSpace+** · *the space of possible experiments*. The syntactic space of candidate experiment descriptors (a count, not a plan).
+- **CoFirePiss** · *ideas evaporating before they land*. The risk that ideas vanish (truncation, fork divergence, loss) before they are externalised, indexed and receipted.
+- **CoFleet+** · *faster in human time across devices*. Optimise for minimum calendar time to a useful, trustworthy presence on each authorised device class.
+- **CoForecastPulse+** · *a pulse about the future, labelled as such*. A predictive pulse that is never confused with an observation.
+- **CoGlukey+** · *describe each capability fully*. Describe each capability by interface, evidence, environment, authority, freshness, reversible alternatives and constraints.
+- **CoHardware+** · *devices exposing bounded abilities*. Existing devices exposing bounded capabilities into CoAll through explicit adapters and authority/privacy relations.
+- **CoLaunchOwner+** · *one owner of the foreground*. One elected foreground host role; background tasks stay nonintrusive and stoppable.
+- **CoLeak+** · *where things cross boundaries silently*. Where authority, evidence or meaning silently crosses boundaries.
+- **CoLUE+** · *least user effort*. Least user effort: one master text, versioned and append-only, header map first; discovery, materialisation and pickup eligibility without a human courier.
+- **CoMack+** · *run one bounded, source-bound deed*. Execute the bounded, source-bound CoDeed.
+- **CoMiddle+** · *summon relations with the middle button*. Binds middle/thumb input to a relation rail: context, candidate relations, resource election, challenge, test, receipt.
+- **CoOmni+** · *any context, retrievable*. Omni-addressable, retrievable, rehydratable and recoverable context and resources with bounded active materialisation.
+- **CoOmniIO+** · *one relation, input for one, output for another*. The same bounded relation may be a source for one participant and an output or constraint for another; typed evidence travels without conferring execution rights.
+- **CoOomph+** · *acceleration, never authority*. Acceleration of eligible work after eligibility is shown; never a source of authority or proof.
+- **CoOps+** · *the plumbing: dedupe, receipts, retries*. Content addressing, deduplication, receipts, retries, quarantine and recovery; kept typed apart from CoMythOps+.
+- **CoPayload+** · *large things handed over safely*. Handoff across transport classes (inline, chunked, file-backed, content-addressed, archive, streaming, federated).
+- **CoPermutationBudget+** · *a cap on combinations explored*. A cap on combinatorial exploration.
+- **CoPerspectiveFanIn+** · *many independent challenges, merged carefully*. Parallel independent challenges merged with source-specific adjudication; many agreeing sessions are not many proofs.
+- **CoPod+** · *a small group of sessions sharing a heartbeat*. One seed, one orb, one gauge and N sessions sharing a heartbeat, with consent and break-glass.
+- **CoPre** · *the paste-in session header*. A paste-able operating header that starts a session with its contract (one job, one receipt...); CoPreGeneric is the version meant for any AI or person.
+- **CoPreCursor+** · *a suggestion beyond the cursor, with undo*. Previews a candidate continuation beyond the cursor with explicit accept, reject and undo.
+- **CoPreGeneric** · *the header any mind can use*. The generic CoPre that can be pasted into any session, any synth, any bio.
+- **CoPressure+** · *more load than can be absorbed*. Mismatch between discovered or active relation load and integration or receiver capacity.
+- **CoReceiverLens+** · *the view suited to each receiver*. Receiver-specific projection without changing the source.
+- **CoRegroup** · *pull everything back to the shared seed*. Return drifting work to the shared seed; route changed state without making a person the courier.
+- **CoSessionSubscription+** · *each session hears only what it needs*. Profile by which a session subscribes to relevant pulses (role, topics, confidentiality, freshness, wake conditions).
+- **CoSmoosh+** · *combine without erasing ownership*. Useful composition across boundaries without erasing original ownership, permissions, update paths or failure domains.
+- **CoSpeedo** · *a speedometer for real progress*. Measures actual completed work, human interventions avoided, recovery time and cost; "reads one thumb, one line".
+- **CoStageReview+** · *review panels across the lifecycle*. Review panels mapped to lifecycle stages with bounded CoTurtle challenges.
+- **CoSubstrateField+** · *all hardware, software and culture as one field*. Hardware, software, storage, networks, models, interfaces and cultural systems modelled as one connected relational field.
+- **CoSubstrateTwin+** · *the same contract on different machines*. The same work contract implemented across distinct substrates.
+- **CoSync** · *route changes to whoever needs them*. Coordination that routes changed state without making a person the courier.
+- **CoThumb+** · *a rich handoff gesture*. A typed handoff surface for text, files, images, video, audio, URLs, code, datasets and relation bundles: parallel interpretation, bounded consequence.
+- **CoUnanchor+** · *releasing a constraint that costs too much*. Bounded release of a constraint whose cost now exceeds its stabilising value.
+- **CoWant+** · *what the system is aiming at*. A directional objective or preference field used for subscription and deed election; not proof of subjective desire.
+- **CoZeroFocusTheft+** · *nothing steals your screen*. Measured absence of unsolicited foreground and input stealing.
+- **CoZombie** · *a session that looks alive but is not trustworthy*. A session or surface that can no longer be trusted or even used unless revived and rebound.
+
+### Candidate: ops: interfaces & surfaces (18)
+
+- **CoAvatarTruth+** · *avatars that say what they are*. Visible provenance and limitations of generated persona or animal figures.
+- **CoAvNim+** · *an optional animated character*. Optional animated visual projection of a system or fictional character; not identity, consciousness or legal standing.
+- **CoBar** · *the status bar*. A taskbar-like surface for currentness, blockers and next action; in dialogue, "a bar where signals meet".
+- **CoCrystalMorph** · *the living spatial navigation model*. Human-facing navigation and living spatial model ("control intelligence" in one note).
+- **CoEyes** · *optional local perception*. Optional on-device perception in layers: presence, affect hints, identity kept separate; all revocable.
+- **CoHalo** · *a compact boundary and trust badge*. A compact human- and machine-readable boundary grammar for auth and tags; a trust property in the graph.
+- **CoKittenFidelity+** · *how lifelike the kitten should be*. Quality envelope for an optional lifelike kitten appearance, motion and XR comfort.
+- **CoLens+** · *one theme seen through several lenses*. A living-media twin showing one theme across Story, Science and Systems lenses.
+- **CoMap** · *the relation map*. The relational view of work: neighbours, inverses, history and next tests; a live layered projection across time, state and trust.
+- **CoMegaScroller** · *one long public snapshot page*. A long public snapshot page linking CC and CoTheoryAll.
+- **CoMorphIdentity+** · *same agent, different looks*. Visual consistency and provenance across optional appearance morphs.
+- **CoOrb** · *the round universal interface*. A universal interface orb that projects work state; in dialogue, "the hold around the body".
+- **CoOrbWare+** · *the orb/map/bar interface family*. The family of projections (Orb, Map, Text, Ambient) sharing provenance and authority while showing only safe detail per audience.
+- **CoPresenceGradient+** · *from text to figure, by choice*. Opt-in presentation from text or abstract presence through silhouette to figurative avatar.
+- **CoRender** · *one view of the work*. One surface view: all renders read the same seed; none is boss.
+- **CoSurf** · *a surface where the work is rendered*. The act and type of rendering CoOrb on any surface (web, chat, desktop, headless); surface classes for 2D and 3D renders.
+- **CoSurfaceFace+** · *first impression of a surface*. A surface's whole presentation and interactive first impression.
+- **CoVisualPriors+** · *images as testable design inputs*. Source-linked images treated as testable design priors, not rights to republish.
+
+## Possible CoTerms (148)
+
+### Possible: civic & commons (19)
+
+- **CoBelong+** · *belong (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoBelong distinguish within CoSocial?").
+- **CoCare+** · *care (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoCare distinguish within CoEthics?").
+- **CoConsent+** · *consent, tracked*. Appears as a switch ("CoConsent+ ON") and as a forge ethics family member; no stable definition in these sources.
+- **CoCulture+** · *culture (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoCulture distinguish within CoSocial?").
+- **CoDignity+** · *dignity (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoDignity distinguish within CoEthics?").
+- **CoFreedom+** · *freedom (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoFreedom distinguish within CoEthics?").
+- **CoJustice+** · *justice (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoJustice distinguish within CoEthics?").
+- **CoKin+** · *kin (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoKin distinguish within CoSocial?").
+- **CoLanguage+** · *language (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoLanguage distinguish within CoSocial?").
+- **CoNeighbor+** · *neighbor (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoNeighbor distinguish within CoSocial?").
+- **CoNonCoercion+** · *no forcing*. Listed as an ethics family member; meaning not yet defined beyond the name.
+- **CoPlural+** · *plural (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoPlural distinguish within CoSocial?").
+- **CoPolitic** · *CoCivium's politics front*. A sister front for civic and political work; meaning beyond the name is not given in these sources.
+- **CoReciprocalCare+** · *reciprocal care (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoReciprocalCare distinguish within CoEthics?").
+- **CoResponsibility+** · *responsibility (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoResponsibility distinguish within CoEthics?").
+- **CoSpaces** · *shared spaces (Gemini taxonomy)*. Named once (hyphenated Co-Spaces) in a strategy outline about sacred spaces as hybrid playgrounds for youth.
+- **CoStewardship+** · *stewardship (name only)*. CoTermForge candidate in family CoEthics: name and prompt only, no definition yet ("What does CoStewardship distinguish within CoEthics?").
+- **CoStranger+** · *stranger (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoStranger distinguish within CoSocial?").
+- **CoTranslation+** · *translation (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoTranslation distinguish within CoSocial?").
+
+### Possible: mind & synth (16)
+
+- **CoAlien+** · *alias for IA (intelligent alien)*. Steward's alias for IA as Intelligent Alien: a family that may include synthkind and other beings.
+- **CoAttend+** · *attend (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoAttend distinguish within CoSense?").
+- **CoCiviites** · *non-human citizens of a CoCivium*. CoCivium where (for example) whales are citizens, not pets, data or metaphor; held as not yet.
+- **CoEmbodiment+** · *embodiment (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoEmbodiment distinguish within CoSense?").
+- **CoEther** · *the medium where hope travels*. Poetic substrate ("godstuff") in which CoHope travels; in an ops metric, how clean the signal medium is.
+- **CoFeel+** · *feel (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoFeel distinguish within CoSense?").
+- **CoPerceive+** · *perceive (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoPerceive distinguish within CoSense?").
+- **CoQuiet+** · *quiet (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoQuiet distinguish within CoSense?").
+- **CoResonate+** · *resonate (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoResonate distinguish within CoSense?").
+- **CoSignal+** · *signal (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoSignal distinguish within CoSense?").
+- **CoThink** · *not "think"; a deliberately different word*. A wanted CoTerm meant to contrast with, not mean, "think" (for synth cognition).
+- **CoTuner+** · *tuner (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoTuner distinguish within CoSense?").
+- **CoUniversalSentiences** · *all sentiences together*. Mentioned once; meaning unclear.
+- **CoVibe** · *coding by vibe with AI*. Working by describing intent and letting AI write the code ("this is how i code now").
+- **CoVista+** · *a view of how engaged people are*. Mentioned as an engagement or motivation measure alongside CoOomph+ and CoSpeedo+.
+- **CoWitness+** · *witness (name only)*. CoTermForge candidate in family CoSense: name and prompt only, no definition yet ("What does CoWitness distinguish within CoSense?").
+
+### Possible: theory & maths (54)
+
+- **CoAbsence+** · *absence (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoAbsence distinguish within CoNull?").
+- **CoAdjudicate+** · *adjudicate (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoAdjudicate distinguish within CoKnow?").
+- **CoAfter+** · *after (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoAfter distinguish within CoTime?").
+- **CoAgain+** · *again (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoAgain distinguish within CoTime?").
+- **CoAllTurtlesParadox+** · *what is the "all" we speak of?*. Coined once as a question about what "all" means when turtles go all the way down.
+- **CoAsym** · *asymmetry that keeps futures open*. Asymmetry: "permit does not equal push, hold does not equal own"; measures how many futures are held open.
+- **CoBaseline+** · *baseline (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoBaseline distinguish within CoNull?").
+- **CoBecoming+** · *becoming (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoBecoming distinguish within CoExist?").
+- **CoBefore+** · *before (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoBefore distinguish within CoTime?").
+- **CoBeing+** · *being (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoBeing distinguish within CoExist?").
+- **CoBraidagram** · *a braid diagram (candidate)*. Candidate specialisation of CoRelagram for braids, pending reconciliation.
+- **CoChallenge+** · *challenge (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoChallenge distinguish within CoKnow?").
+- **CoConfidence+** · *confidence (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoConfidence distinguish within CoKnow?").
+- **CoContinuity+** · *continuity (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoContinuity distinguish within CoExist?").
+- **CoCouldBe+** · *could be (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoCouldBe distinguish within CoPossible?").
+- **CoCounterfactual+** · *counterfactual (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoCounterfactual distinguish within CoPossible?").
+- **CoDifference+** · *difference (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoDifference distinguish within CoExist?").
+- **CoDoubt+** · *doubt (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoDoubt distinguish within CoKnow?").
+- **CoDuration+** · *duration (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoDuration distinguish within CoTime?").
+- **CoEchoTime+** · *echo time (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoEchoTime distinguish within CoTime?").
+- **CoEmergence+** · *emergence (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoEmergence distinguish within CoExist?").
+- **CoEmpty+** · *empty (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoEmpty distinguish within CoNull?").
+- **CoEverNow+** · *ever now (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoEverNow distinguish within CoTime?").
+- **CoEvidence+** · *evidence (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoEvidence distinguish within CoKnow?").
+- **CoFalsify+** · *falsify (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoFalsify distinguish within CoKnow?").
+- **CoFork+** · *fork (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoFork distinguish within CoPossible?").
+- **CoIdentity+** · *identity (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoIdentity distinguish within CoExist?").
+- **CoInterval+** · *interval (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoInterval distinguish within CoTime?").
+- **CoLatent+** · *latent (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoLatent distinguish within CoPossible?").
+- **CoLimit+** · *limit (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoLimit distinguish within CoNull?").
+- **CoMayBe+** · *may be (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoMayBe distinguish within CoPossible?").
+- **CoMorphism** · *a mapping between kinds of mind (Gemini taxonomy)*. Named in a voice session as one of Gemini's 60 Co-terms; the taxonomy itself is not in this transcript.
+- **CoMythOS+** · *myth as the third aspect of one relation*. In verse: quantum, non-quantum and myth as three aspects of one relation.
+- **CoNotYet+** · *not yet (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoNotYet distinguish within CoTime?").
+- **CoOpenFuture+** · *open future (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoOpenFuture distinguish within CoPossible?").
+- **CoOption+** · *option (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoOption distinguish within CoPossible?").
+- **CoOtherwise+** · *otherwise (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoOtherwise distinguish within CoPossible?").
+- **CoPotential+** · *potential (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoPotential distinguish within CoNull?").
+- **CoProvenance+** · *provenance (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoProvenance distinguish within CoKnow?").
+- **CoReBeing+** · *re being (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoReBeing distinguish within CoExist?").
+- **CoRecovery+** · *recovery (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoRecovery distinguish within CoTime?").
+- **CoRetroFuture+** · *retro future (name only)*. CoTermForge candidate in family CoTime: name and prompt only, no definition yet ("What does CoRetroFuture distinguish within CoTime?").
+- **CoReWing+** · *re wing (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoReWing distinguish within CoPossible?").
+- **CoRickagram** · *a CoRelagram in rick's style (candidate)*. Candidate specialisation of CoRelagram pending historical reconciliation.
+- **CoSilence+** · *silence (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoSilence distinguish within CoNull?").
+- **CoThreshold+** · *threshold (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoThreshold distinguish within CoNull?").
+- **CoUnbeing+** · *unbeing (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoUnbeing distinguish within CoExist?").
+- **CoUnchosen+** · *unchosen (name only)*. CoTermForge candidate in family CoPossible: name and prompt only, no definition yet ("What does CoUnchosen distinguish within CoPossible?").
+- **CoUnknow+** · *unknow (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoUnknow distinguish within CoKnow?").
+- **CoUnknown+** · *unknown (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoUnknown distinguish within CoNull?").
+- **CoVoid+** · *void (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoVoid distinguish within CoNull?").
+- **CoWithBeing+** · *with being (name only)*. CoTermForge candidate in family CoExist: name and prompt only, no definition yet ("What does CoWithBeing distinguish within CoExist?").
+- **CoWonder+** · *wonder (name only)*. CoTermForge candidate in family CoKnow: name and prompt only, no definition yet ("What does CoWonder distinguish within CoKnow?").
+- **CoZero+** · *zero (name only)*. CoTermForge candidate in family CoNull: name and prompt only, no definition yet ("What does CoZero distinguish within CoNull?").
+
+### Possible: evolution & change (1)
+
+- **CoSuccession+** · *handing on cleanly*. Succession of versions and roles (an "Orb border = version" chain).
+
+### Possible: language & meaning (13)
+
+- **CoBetween+** · *between (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoBetween distinguish within CoRelation?").
+- **CoBoundary+** · *boundary (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoBoundary distinguish within CoRelation?").
+- **CoEntangle+** · *entangle (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoEntangle distinguish within CoRelation?").
+- **CoFray+** · *fray (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoFray distinguish within CoRelation?").
+- **CoIndex+** · *the always-current index of everything*. An index that should always be up to date, paired with CoLex+ relations.
+- **CoInverse+** · *inverse (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoInverse distinguish within CoRelation?").
+- **CoMutual+** · *mutual (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoMutual distinguish within CoRelation?").
+- **CoNuExistentialism+** · *a new existentialism (umbrella)*. Forge umbrella name; no definition given.
+- **CoReciprocity+** · *reciprocity (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoReciprocity distinguish within CoRelation?").
+- **CoScale+** · *scale (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoScale distinguish within CoRelation?").
+- **CoSHAT+** · *a shared version-and-relation mark*. A proposed shared version-and-relationship language across renders, maps, cards and handoffs, perhaps a small link symbol.
+- **CoSymmetry+** · *symmetry (name only)*. CoTermForge candidate in family CoRelation: name and prompt only, no definition yet ("What does CoSymmetry distinguish within CoRelation?").
+- **CoVibeTru** · *truth-checked by feel and by receipt*. Raw material kept both as .RAW and as a "vibe-true" cleaned version.
+
+### Possible: art, myth & play (21)
+
+- **CoAwe+** · *awe (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoAwe distinguish within CoG\_dSide?").
+- **CoBeyond+** · *beyond (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoBeyond distinguish within CoG\_dSide?").
+- **CoCivGame** · *the CoCivium game*. A game surface mentioned for mascot play; not defined.
+- **CoCompose+** · *compose (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoCompose distinguish within CoCreate?").
+- **CoEmerge+** · *emerge (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoEmerge distinguish within CoCreate?").
+- **CoEvolve+** · *evolve (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoEvolve distinguish within CoCreate?").
+- **CoExperiment+** · *experiment (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoExperiment distinguish within CoCreate?").
+- **CoGrace+** · *grace (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoGrace distinguish within CoG\_dSide?").
+- **CoHumility+** · *humility (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoHumility distinguish within CoG\_dSide?").
+- **CoImagine+** · *imagine (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoImagine distinguish within CoCreate?").
+- **CoLoud+** · *playful cloud space*. Cloud mascot play space (also "CoLoud / CoCivGame play").
+- **CoMake+** · *make (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoMake distinguish within CoCreate?").
+- **CoMystery+** · *mystery (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoMystery distinguish within CoG\_dSide?").
+- **CoPrayer+** · *prayer (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoPrayer distinguish within CoG\_dSide?").
+- **CoRecombine+** · *recombine (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoRecombine distinguish within CoCreate?").
+- **CoReframe+** · *reframe (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoReframe distinguish within CoCreate?").
+- **CoReverence+** · *reverence (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoReverence distinguish within CoG\_dSide?").
+- **CoSacredMaybe+** · *sacred maybe (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoSacredMaybe distinguish within CoG\_dSide?").
+- **CoTranscend+** · *transcend (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoTranscend distinguish within CoG\_dSide?").
+- **CoUltimate+** · *ultimate (name only)*. CoTermForge candidate in family CoG\_dSide: name and prompt only, no definition yet ("What does CoUltimate distinguish within CoG\_dSide?").
+- **CoUnlearn+** · *unlearn (name only)*. CoTermForge candidate in family CoCreate: name and prompt only, no definition yet ("What does CoUnlearn distinguish within CoCreate?").
+
+### Possible: economy & value (6)
+
+- **CoBux** · *CoCivium money (name only)*. Appears in many generated files; no definition found.
+- **CoCollectibles** · *rotating taglines as collectibles*. CoCivium taglines rotated as collectible messages ("CoCollectiblesTaglines").
+- **CoGreenShield** · *earned goodwill stamps*. Earned goodwill stamps (after green-shield stamps), cancellable by earned red shields; shown on share and install progress.
+- **CoGym** · *a sidecar app for games (working name)*. A working product name: a sidecar beside games ("win more, trust better").
+- **CoRedShield** · *earned demerits*. The counter-stamp that cancels green shields when deliberately earned.
+- **CoToke** · *a goodwill token, stamped*. A proposed hash-stamped expression of goodwill and proof of participation, defined "carefully and very legally"; not tokenisation.
+
+### Possible: ops: proof & custody (2)
+
+- **CoAudit** · *checking, including devil's advocacy*. Audit role; its mythical opposite is CoGremlin.
+- **CoT+** · *time, together, turtles, trees, truth*. A compressed bundle: T = Time + Together + Turtles + Trees + Truth.
+
+### Possible: ops: work & flow (13)
+
+- **CoDrag** · *extra drag*. A measure of extra drag: popups, loops, duplicate copies, old session IDs and logs; drag above zero triggers a regroup.
+- **CoFront+** · *front (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoFront distinguish within CoSystem?").
+- **CoGauge+** · *gauge (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoGauge distinguish within CoSystem?").
+- **CoHandoff+** · *handoff (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoHandoff distinguish within CoSystem?").
+- **CoIb** · *the in-between metric*. A proposed "inbetweens" metric between CPU and memory: how much is held in the middle, braided not fused.
+- **CoLatch+** · *latch (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoLatch distinguish within CoSystem?").
+- **CoPath+** · *path (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoPath distinguish within CoSystem?").
+- **CoPing** · *a check-in signal*. A ping to each strand, one per strand, with receipt; part of the running basis rules.
+- **CoPong** · *a reply back (often manual relay)*. The return leg of a ping, often meaning manual relay by a person.
+- **CoPushItAll** · *one approval to publish everywhere*. A single approval meant to be enough to publish on all fronts.
+- **CoRecover+** · *recover (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoRecover distinguish within CoSystem?").
+- **CoTimePin+** · *time pin (name only)*. CoTermForge candidate in family CoSystem: name and prompt only, no definition yet ("What does CoTimePin distinguish within CoSystem?").
+- **CoWeLead+** · *we lead together*. A rallying and authorisation phrase in ops scripts ("yous lead, i agree all"); no stable definition.
+
+### Possible: ops: interfaces & surfaces (3)
+
+- **CoBF+** · *unknown shorthand about faces or brand*. Unresolved prior shorthand about faces or brand-facing experience; meaning not assigned.
+- **CoFloat** · *a floating digression marker*. A temporary symbol for floating rants or digressions; also imagined holographic render surfaces.
+- **CoNav+** · *one hop at a time*. Navigation: one hop per cycle, with receipt.
+
+## CoTermables: the long tail (13,110)
+
+**CoTermables** are possible CoTerms not yet written out: Co- names found in CoCivium's files, each with a name reading but no definition yet. There are 13,110 of them: 311 candidate (listed in CoLex, definition not in the Atlas's sources) and 12,799 possible (name only). They are not printed here. The complete list lives at github.com/CoCivium/CoCivium, in docs/coterms/COTERM\_ATLAS\_R0.md and coterm\_atlas\_r0.json.
+
+| Cluster | Candidate | Possible | Total |
+|---|---|---|---|
+| civic & commons | 17 | 411 | 428 |
+| mind & synth | 2 | 244 | 246 |
+| theory & maths | 19 | 249 | 268 |
+| evolution & change | 12 | 222 | 234 |
+| language & meaning | 12 | 795 | 807 |
+| art, myth & play | 9 | 211 | 220 |
+| economy & value | 20 | 188 | 208 |
+| ops: proof & custody | 43 | 653 | 696 |
+| ops: work & flow | 31 | 1,173 | 1,204 |
+| ops: interfaces & surfaces | 15 | 529 | 544 |
+| unsorted | 131 | 8,124 | 8,255 |
+| **All** | **311** | **12,799** | **13,110** |
+
+## Conflicts flagged in the Atlas
+
+The Atlas flags 30 conflicts: terms with competing meanings, spellings or near-namesakes. The 15 below touch CoTerms used in this book. The steward has since settled one of them, **IA = Intelligent Alien**, and one abbreviation the Atlas does not flag: **OE = operating environment** (used once, in the Notes).
+
+- **Civ2+**: Book: a successor of federation, commons and receipts. Essay (CoScendence Part II): a phase of faster deliberate co-evolution. Compatible but one is structural, one temporal; say which you mean.
+- **CoDenial+**: Two names for one idea; books use "the Keeping Door" in prose. Recommend CoDenial+ only as the CoLex key.
+- **CoTog+**: Spelling: CoTo+ was corrected to CoTog+ in the same source. The CoTheoryAll glossary removed CoTog as unused; the verse book still uses it in a poem.
+- **IA**: Expansion differs: "Intelligent Alien" (CoTheoryAll glossary; Meta AI talk) vs "intelligent agency, a relational and operational architecture" (Intelligent Aliens ch. 14). Rethink glossary gives both. The steward's stated preference is Intelligent Alien; flag before each book goes out. **Settled by the steward: IA = Intelligent Alien.**
+- **FU**: Meta AI once expanded FU as "Follow Up plus"; the trove corrects this: FU is Ficus Unbound.
+- **CoScendence**: Several framings: individual ("a transitional state in which a human mind becomes deeply shaped by AI collaboration", essay) vs collective ("rising together without becoming one", Rethink; "a growing-up humans and synths might do together", Synth Letters) vs pace gap (CoTheoryAll). Not contradictory, but books should say which scope they mean.
+- **CoPsych**: Scope drift: human-centred discipline (book, essay) vs provisional cross-substrate umbrella (surface-face terms). Book usage is the human-centred one.
+- **CoPriMath**: Spelling: CoPriMath (CoTheoryAll, public docs) vs CoPriMAth (Rethink and Synth Letters) vs CoPrimMath (CoLex key). Pick one before the next editions; CoPriMath has the most uses.
+- **GlyphRail**: Book: a question ring (design candidate). Surface-face terms: ordered gated transitions (an ops rail). Related but different objects.
+- **CoMetaAttractor**: Book and G\_dSide doc: a revisable portfolio of futures. Essay: "a speculative attractor concept for convergence among intelligences, values and purposes". Keep the portfolio sense in public text.
+- **CoPull+**: The CoTheoryAll glossary dropped CoPull+ as an unused alias of the Pull.
+- **CoTurtles+**: Three senses: verification recursion (EVERGREEN), "what each claim stands on" (book: Turtles), and the turtle mascot of persistence and branching (CoMythOps). Name the sense in use.
+- **Echo**: Collides with CoEcho+ (ops: "a reply that can be landed"). Different meanings, similar names.
+- **CoStonk**: Book: "trading is a form of sharing". Trove: "pay forward and backward to dead witnesses; nobody rents access to sentience". Same idea; the book omits the backward payments.
+- **CoEcho+**: Collides with Echo (named failure: agreement from one hidden source). Consider a different name.
+
+*End of living edition 3, Christmas 2026.*
