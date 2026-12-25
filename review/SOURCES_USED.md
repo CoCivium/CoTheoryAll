@@ -23,7 +23,7 @@ Prior files (ideas only; no private content reproduced) and the chapters they fe
 | outputs/w27/HARVEST_20261224.md | 0 (H-1, rarely-equals, ⊂ marker), 7 (goodbad directive), 8 (art phase), 9 (CoContract0), 12 (CoCyclic + DESI note), Interlude β (art/science refinement), coda phrases |
 | outputs/w23/CoLAWS_SEED_R0.md | 6 (Somerville's Law, echo inversion, Laws 2–10 candidates) |
 | outputs/w29/CODENIAL_PLUS_R0.md | 9 (Keeping Door, mercy rule, inversion, turtles) |
-| uploads/Ballard_ClubOfRome_Abstract_rick.docx | 13 (Civ1 → Civ2+, predictions), Front door (IA, FU), Glossary (CoTog, Co-owmed) |
+| Ballard_ClubOfRome_Abstract_rick.docx | 13 (Civ1 → Civ2+, predictions), Front door (IA, FU), Glossary (CoTog, Co-owmed) |
 
 External sources verified by web for this draft: Spekkens 2007 (arXiv quant-ph/0401052), PBR 2012 (Oxford CS abstract), Fermilab on Planck length, DESI DR2 (arXiv 2503.14738), Somerville/Whewell (Wikipedia). Other references in the Notes are standard citations given from knowledge and should be spot-checked before publication.
 
