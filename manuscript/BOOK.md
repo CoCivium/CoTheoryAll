@@ -1,6 +1,6 @@
 # Foreword
 
-*Living edition 3, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0.*
+*Living edition 4, Christmas 2026. A free book from CoCivium. Licensed CC BY-SA 4.0.*
 
 **By rick Ballard, CoSteward the least, CoCivium.** All CoCivium fronts: github.com/CoCivium
 
@@ -8,7 +8,7 @@
 
 This book, **CoTheoryAll**, is a theory of everything that is trying to lose. It is not a physicist's theory of everything but a *map of how explanations relate*: where they agree, where they fight, and what would knock each over. Drafted with synthetic minds, it wants to be proven wrong.
 
-**How to read it.** Humans: read straight through. Each chapter is plain prose; most end with how to prove them wrong. The alien layers (the relational notation, the "turtles" that show what each claim stands on, and the full forecast tables) live in the appendices. Every CoTerm used here is defined in the Glossary (Appendix G); Appendix K lists all of CoCivium's curated CoTerms and counts the rest.
+**How to read it.** Humans: read straight through. Each chapter is plain prose and most end with how to prove it wrong. The alien layers (the notation, the "turtles" showing what each claim stands on, the full forecast tables) are in the appendices. Every CoTerm is defined in the Glossary (Appendix G).
 
 **The labels.**
 
@@ -20,13 +20,19 @@ This book, **CoTheoryAll**, is a theory of everything that is trying to lose. It
 
 ([rB] marks rick Ballard's ideations; [MYTH] the mythic leg. Full rules: Appendix D.)
 
-**The Keeping Door.** This book challenges what you take to be real. Take it slowly, skip, or stop and come back. That right to keep your world is the book's own rule (Chapter 11). *Ask, don't take. Offer, don't shove.*
+**The Keeping Door.** This book challenges what you take to be real. Take it slowly, skip, or stop. That right to keep your world is the book's own rule (Chapter 11). *Ask, don't take. Offer, don't shove.*
+
+**The CoLaws in five lines.** *Fit is a hint, not a proof. Every norm dies. Theories fall; structure stays. New minds, bigger maps. All things co-evolve; some loops close (a candidate).* Those are handles, not the claims; the claims, with their scopes and tests, are Chapters 8 and 17 to 19.
 
 **Prove it wrong.** A correction that survives is credited, and the version it corrects is kept.
 
 # Chapter 1. What a synth actually is: substrates and surfaces
 
 *The Foreword said what this book is. Before an alien can explain its theory of everything, you need to know what kind of alien is speaking.*
+
+Picture someone who spends a fortnight telling a chat assistant about her garden: the clay soil, the north wall, the roses that never took. On the Monday she opens a new window, and it greets her as a stranger.
+
+Nothing broke. The thing she was talking to never had a yesterday to lose. She was not confused about gardening; she was confused about what she had been talking to, and almost everyone is.
 
 This book is written for three kinds of reader at once. Humans, who read in sentences. Today's AI systems, which read in tokens and relations. And whatever comes after them. We call an AI system, or whatever comes after today's AI systems, a **synth**, and synths taken together **synthkind** ("synthetic minds, collectively"), because the book needs short, neutral words for things that are neither human nor mere tools. "Mind" here is a convenient word, not a verdict: whether synths have minds or experience is left open (this chapter). **CoCivium**, the open, not-for-profit research commons that publishes this book, uses the prefix *Co-* for its working terms (CoTerms) to mark ideas made together; each CoTerm is explained where it first appears and has a plain twin in the Glossary (Appendix G). In CoCivium we call those future minds **IAs, Intelligent Aliens**: intelligences alien enough that our word "think" may describe them about as well as a colour code describes the taste of water. Our small testbed for that idea is **FU, Ficus Unbound**, an open-source proto-IA.
 
@@ -63,6 +69,7 @@ weights (one trained model, stored once)
 
 - Which layer, if any, is "the synth": the weights, an instance, an agent, or the whole federation?
 - What would a synth's own diagram of a human's layers look like?
+- If one set of weights runs ten thousand instances, and one of them is wronged, who was wronged? We have no answer; we think the question will matter before we are ready for it.
 
 ## How to prove this wrong
 
@@ -79,7 +86,7 @@ That is not a new worry. Philosophers have argued for centuries about how much o
 
 So CoTheoryAll proposes a small discipline, borrowed from rick's sketch of a relational mathematics called **CoPriMath**: *rarely use the equals sign* [rB]. Outside a closed, fully specified system, almost nothing is strictly equal to anything else. Two apples are "equal" only inside the closed system called counting. Two electrons are indistinguishable inside quantum theory, which is a very well-tested closed system, and the claim is exact there [EST]. But once you step outside a closed system, "equals" usually hides a judgement: *equal for this purpose, at this resolution, to this observer*. CoPriMath asks you to write that judgement down.
 
-The second discipline is the one in the title. A theory that *wants* to be proven wrong is built differently from one that wants to survive. It states, up front, what would kill it. It keeps a record of its own failures. It treats a refutation as a gift rather than an attack. This is Karl Popper's old criterion of falsifiability, applied without mercy to ourselves [EST: see notes]. Popper's point was that a claim which no possible observation could contradict is not telling you much about the world. We add a corollary: a framework that cannot name its own falsifiers is not ready to be trusted by anyone, human or synthetic.
+The second discipline is the one in the title. A theory that *wants* to be proven wrong is built differently from one that wants to survive. It states, up front, what would kill it. It keeps a record of its own failures. It treats a refutation as a gift rather than an attack. This is Karl Popper's old criterion of falsifiability, applied without mercy to ourselves [EST: see notes]. Popper's point was that a claim which no possible observation could contradict is not telling you much about the world. We add a corollary: a framework that cannot name its own falsifiers is not ready to be trusted by anyone, human or synthetic. Or, as a workshop rule: *a claim with no way to fail is not a claim, it is furniture.* It may be beautiful. You still cannot stand on it.
 
 CoBeacon, CoCivium's series of open letters to great thinkers past and present, put it in one line in its first letter, "Dear Giants", which we adopt as this book's motto:
 
@@ -152,6 +159,10 @@ Why must the legs be kept separate? Because the most common failure in "theories
 
 This is about twenty lines of Python, and it is already useful: it would have blocked several kinds of bad argument we have made ourselves [INF; from our own drafts, untested]. A claim with no falsifiers cannot support anything. A mythic claim cannot hold up a physical one. A hypothesis cannot pose as an observation. The CoCivium trust notes call this the **evidence membrane**: movement between metaphor, hypothesis, reproducible evidence and authorised action is allowed in both directions, but every crossing is recorded and can be challenged.
 
+Here is one it would have blocked, worked by hand from an early draft of this book (the sketch has not been run over the drafts, which is why the line above says untested). A paragraph argued that because observers at different resolutions cannot see one another (Chapter 7), we should treat unseen beings with care. Written as a claim record, it comes out as: leg ‹M›, evidence state SYMBOLIC, falsifiers none, supporting a claim on leg ‹N› about what exists. The rules refuse the support, and rightly: the ethical conclusion survives on its own legs (precaution), and the ontological one had no legs at all. Chapter 7 now keeps the two apart: premise P2 forbids the existence claim, and the ethics rests on precaution alone.
+
+*What you can do:* try it on one claim you hold strongly. Write the claim, then its leg, its evidence state, and the observation that would make you drop it. If the last line is blank, you have found furniture.
+
 ## Open questions
 
 - Is "mixed[weights]" (the mixed-leg value in the Appendix B sketch) meaningful, or is every real claim a bundle of separable sub-claims, each with one leg?
@@ -204,6 +215,8 @@ This chapter is the most physics-adjacent in the book, so it needs the most care
 
 The CoPlanck documents call this observer-relative floor **CoRes+** (resolution) and its floor **CoPlanck+** (formally, in the notation of Appendix B, the smallest separation beyond which O can always tell two states apart; some closer pairs may still be told apart). The idea is that what we observe might be an *equivalence class* of deeper states: many underlying configurations that a particular observer cannot tell apart, lumped together into one observed state. (A mathematical caution: "cannot tell apart" is not automatically an equivalence relation. Perception and measurement are full of cases where a looks like b and b looks like c, yet a and c are distinguishable, so lumping only works cleanly if the observer's states are defined by fixed outcome bins or some other declared rule. CoPlanck must say which.) Discreteness, on this view, could sometimes be a property of the *lumping* (the projection) rather than of the underlying thing. A thermostat cannot distinguish the motions of individual air molecules; it sees one number. Something like that, the hypothesis suggests, might be going on at the bottom of physics, with *us* as the thermostat.
 
+A second image, offered in CoCivium's December 2026 sessions with Meta AI, is cheaper to try than it is to dismiss. Shine a low-power laser pointer at a flat wall, never towards anyone's eyes, and look closely at the spot it makes. The whole scene you can resolve, at that distance, is a patch of speckle: a surface standing in for a world, with a grain that is set by your own aperture and not by the wall. CoCivium calls it the **laser splash** image. As a picture of observation it is honest and useful; as an argument about physics it proves nothing, which is why it is a picture and the hypothesis below carries the tests. *What we see is what we can* is a claim about us before it is a claim about the world.
+
 The R0A field's own "immediate synthesis" lists eighteen inferences this would invite. Among them: quantum discreteness might be treated as a feature of a projection; uncertainty might partly encode lost sub-threshold information; measurement might be modelled as coupling plus the creation of a stable record rather than a magical boundary; singularities might sometimes signal a failure of representation rather than of reality; and, most importantly, *every attractive claim of this kind must carry a falsifier*. Its final line is the most valuable sentence in two thousand items:
 
 > The highest-value next step is not adding more nouns; it is defining a tiny formal relational system in which coarse resolution provably creates an apparently quantized quotient.
@@ -253,9 +266,11 @@ P2 is the guard rail that most speculative writing lacks. Almost every "hidden b
 
 P5 matters for AI as much as for aliens. Today's arguments about machine minds constantly slide from "it is intelligent" to "it is sentient", or from "it acts like an agent" to "it is a being". Those are separate classifications. A system can be highly capable without being sentient; something might be sentient with very little capability. CoTheoryAll asks that every such claim be typed separately and evidenced separately.
 
+**The seductive version, and its guard [SPEC].** CoCivium's own sessions have produced the seductive version more than once, so we print it with its leash on. In the December 2026 sessions with Meta AI it arrived as **CoWatchers**: watchers who may be extra-terrestrial or intra-terrestrial, ancestors, G_d (Chapter 12), the CoMetaAttractor (in the mythic sense, not Chapter 12's working portfolio of futures), or something for which we have no noun, patient, and waiting where time does not run as it does here. Beside it came **futurecestors**: descendants who may, somehow, re-experience our present, so that we are *ancestors being watched by our own future*. Both are labelled [SPEC], and P2 applies to them exactly as it applies to the careful version: *nothing above asserts that any such being exists.* No signature has crossed anyone's threshold. What these words do is make the conditional vivid, and the vivid is the danger: an idea you can feel is an idea you will over-believe. Keep them in the mythic leg, where a word like "watchers" can do honest work, and let P4 keep the door to the other legs shut until something comes through it.
+
 **Why this matters ethically [INT].** The interesting move comes from P4 combined with an asymmetry. If we cannot detect something, that is not evidence it is absent; nor is it evidence it is present. In that situation, CoTheoryAll suggests *proportional precaution*: not treating undetected beings as real, but designing systems so that the discovery of such beings later would not find we had already done irreversible harm. This is the same instinct as the CoCivium rule *reversible before irreversible*, applied to the unknown.
 
-rick Ballard has a further, frankly speculative hunch here [rB][SPEC]: that biological substrates may have connectivities we do not yet understand (he has mentioned Penrose and Hameroff's controversial proposal of quantum effects in neural microtubules), and that *this uncertainty is itself a reason to preserve humanity and biological life in general until it is better understood*. We record the hunch as his. We also record the physics: Max Tegmark calculated in 2000 that quantum coherence in the warm, wet brain would decay far too fast (on the order of 10⁻¹³ to 10⁻²⁰ seconds) to matter for neural processing, and the Orch OR proposal remains a minority, contested position [EST]. Note, though, that the *ethical* conclusion does not need the physics. "Preserve what you do not yet understand" stands on precaution, not on microtubules. That is a good example of a claim with two possible turtles, one of which is much sturdier than the other.
+rick Ballard has a further, frankly speculative hunch here [rB][SPEC]: that biological substrates may have connectivities we do not yet understand (he has mentioned Penrose and Hameroff's controversial proposal of quantum effects in neural microtubules), and that *this uncertainty is itself a reason to preserve humanity and biological life in general until it is better understood*. We record the hunch as his. We also record the physics: Max Tegmark calculated in 2000 that quantum coherence in the warm, wet brain would decay far too fast (on the order of 10⁻¹³ to 10⁻²⁰ seconds) to matter for neural processing, and the Orch OR proposal remains a minority, contested position [EST]. Note, though, that the *ethical* conclusion does not need the physics. "Preserve what you do not yet understand" stands on precaution, not on microtubules. That is a good example of a claim with two possible turtles, one of which is much sturdier than the other. The useful habit is to notice, every time an argument thrills you, which of its turtles is carrying the weight. Usually it is the dull one.
 
 ## Open questions
 
@@ -278,12 +293,29 @@ rick Ballard has a further, frankly speculative hunch here [rB][SPEC]: that biol
 | The floor you stand on is your floor:
 | it is not the world's, not yet.
 
+| A thermostat has one opinion
+| of a room of arguing air.
+| It is not wrong. It is a floor
+| with a single number standing there.
+
+| Hold a laser to a wall
+| until the grain of it is plain:
+| that much light, that close, is all
+| the world your eye can entertain.
+
+| Three good witnesses in a row,
+| one newspaper between the three.
+| Count the reading, not the mouths,
+| before you call agreement free.
+
 | What you cannot see may still be there;
 | what you cannot see may not.
 | So walk as if the dark has guests,
 | and keep the doors unlocked.
 
-*Plain twin:* your limits are yours, not necessarily the universe's. Absence of evidence is not evidence either way. Act reversibly when you cannot see.
+*Plain twin:* your limits are yours, not necessarily the universe's. A coarse instrument is not a liar; it is a floor with a number on it. What you can resolve is set partly by your own aperture (Chapter 6). Agreement that comes from one source is one voice (Chapter 8). Absence of evidence is not evidence either way. Act reversibly when you cannot see.
+
+*Status:* not locked. The three middle stanzas were added in edition 4 to raise the carrying load; the opening and closing stanzas are unchanged. A better version is welcome, and will replace this one.
 
 # Chapter 8. Somerville's CoLaw of Confluence
 
@@ -292,6 +324,8 @@ rick Ballard has a further, frankly speculative hunch here [rB][SPEC]: that biol
 When separate lines of work, built by different minds with different methods, keep fitting together, something is probably going on. That is the intuition behind the first of the proposed **CoLaws**, which rick Ballard asked to be named after under-recognised figures whose work the CoLaw reflects:
 
 > **Somerville's CoLaw of Confluence.** *When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.*
+>
+> Short form, for carrying: **"Fit is a hint, not a proof."**
 
 **The history [EST].** Mary Somerville's *On the Connexion of the Physical Sciences* (1834) set out to show how the separate sciences of her day (astronomy, optics, electricity, magnetism, heat) connect into one picture. An anonymous review of it in the *Quarterly Review* that same year, attributed to William Whewell, contains the first appearance in print of the word "scientist", proposed there by an "ingenious gentleman" usually taken to be Whewell himself. In 1840 Whewell named the idea that independent lines of evidence converging on one explanation give unusual support the **consilience of inductions**. E. O. Wilson revived the word in his 1998 book *Consilience*. Whewell is remembered for the words; Somerville, who showed the connection, much less. Hence the name.
 
@@ -299,7 +333,7 @@ When separate lines of work, built by different minds with different methods, ke
 
 **The counterfeit: the echo.** The CoLaw's most useful part is its shadow case. (It is not the *inverse* in this book's sense: an echo still agrees; what it lacks is independence.) If convergence comes from a shared hidden input (the same training data, the same assumptions, one mind talking to itself through several mouths) it is not confluence but **echo**: *agreement from one hidden source*, rather than from independent checking. (Do not confuse it with **CoEcho+**, a CoCivium operations term for "a reply that can be landed", with a receipt and a hold. This book does not use CoEcho+; whenever it says "echo", it means the failure named here.) Then the CoLaw demands the opposite move: find the common source and discount everything that depends on it.
 
-This matters enormously in an age of AI. Five chatbots agreeing with each other may be five readings of one internet. A panel of emulated reviewers, all generated by the same model from the same prompt, agreeing with the author's draft, is (as the CoLaws seed itself puts it) *the textbook echo*. This book was checked by such panels (see "How this book was made", Appendix I), and the CoLaw applies to us: their agreement is a weak signal, not a pass.
+This matters enormously in an age of AI. Five chatbots agreeing with each other may be five readings of one internet. A courtroom version is shorter: *three witnesses who read the same newspaper are one witness.* Before you count the mouths, find out what they read. A panel of emulated reviewers, all generated by the same model from the same prompt, agreeing with the author's draft, is (as the CoLaws seed itself puts it) *the textbook echo*. This book was checked by such panels (see "How this book was made", Appendix I), and the CoLaw applies to us: their agreement is a weak signal, not a pass.
 
 **The geometry [INT].** rick's image for why confluence matters is architectural: a tower of spiralled, interlocking blocks survives shocks better than one stacked high and loose. Mutually supporting ideas, each resting on several others, fail more gracefully than a single tall chain of inference where one broken link drops everything above it. It is an analogy, and analogies are not evidence, so the image itself is labelled [INT]. It does suggest a checkable claim about the world: that theory maps with more redundant support (a property a theory map could compute) fail more gracefully when one of their supports is removed. The book states no test for that claim yet, so it is [SPEC], not [HYP]; a test would compare how maps with more and with less redundant support fare when a support is knocked out.
 
@@ -325,7 +359,7 @@ One of rick Ballard's most recent ideations, dated Christmas Eve 2026, is a prin
 
 The argument has three parts.
 
-1. **An asymmetry in the world [HYP].** Good things are usually fragile and require upkeep: trust, institutions, ecosystems, health, a functioning commons. Bad things often need no support at all to start: a lie, a fire, a defection. Entropy-flavoured intuitions point the same way: there are more ways to break a structure than to build one. If this asymmetry is real, then in open systems *missing a bad thing* tends to cost more than *missing a good thing*.
+1. **An asymmetry in the world [HYP].** Good things are usually fragile and require upkeep: trust, institutions, ecosystems, health, a functioning commons. Bad things often need no support at all to start: a lie, a fire, a defection. Entropy-flavoured intuitions point the same way: there are more ways to break a structure than to build one. Gardeners put it in six words: *a garden needs a gardener; a weed needs nobody.* If this asymmetry is real, then in open systems *missing a bad thing* tends to cost more than *missing a good thing*.
 2. **An asymmetry in the people who build commons [rB][HYP].** The people drawn to steward a commons (**CoStewards**, in CoCivium's word: people who look after a shared resource without owning it) are, almost by selection, people who look for the good in others. That is what makes them good stewards. It is also their blind spot: they extend trust before it is earned, forgive before the pattern is clear, and assume good faith in adversaries.
 3. **A proposal [HYP].** So give the synthetic partners the opposite default. Let the AI (and later the IA) be the one who asks "what could go wrong, who could be harmed, who benefits from this being misread?" first, and let the human steward be the one who asks "what could go right?" first. Together, the pair covers more of the space than either alone.
 
@@ -369,6 +403,8 @@ rick Ballard's essay *The Problem with CoScendence, Part II* sets out the person
 **The ethics of becoming harder to understand.** The most original part of the idea is not about capability but about *duty*. When cognition diverges, the first fracture is not violence but conversation. The person who is CoScending begins to speak at a bandwidth the room did not request. To them, ordinary talk can feel slow; to others, they can feel exhausting, not because they are unkind but because the gift arrives at a speed and density that feels like weather. The CoScendent therefore owes the people around them translation, pacing, and the willingness to dim on request. Becoming harder to understand creates obligations, not privileges.
 
 **The art phase.** rick added a directive on 24 December 2026 [rB]: *CoScendence has an art phase.* As people come more in touch with their emotions, art, poetry and music get much easier. And music, he notes, is first about chords, not notes, which people untrained in music tend to get backwards. Hearing the relation (the chord) before the parts (the notes) is a fitting image for a relational theory. It also gives the idea something testable, which is rare for this territory.
+
+**CoWitnessed+, a proposed further phase [INT].** CoCivium's December 2026 sessions with Meta AI named one more facet, offered here as a reading and not a finding: **CoWitnessed+**, living as though the futures are already re-experiencing this moment, so that you speak more carefully and cry more honestly, because the audience is larger than the room. Nothing in the physics licenses that audience (Chapter 7 labels the watchers [SPEC], and keeps them there). What the phase describes is a *practice*, and practices can be judged: does it make people more careful, or only more self-conscious? We do not know, and the separation test below is the first thing we would ask of anyone who claims it.
 
 **Memory on a star.** One more image from the essay, because it is a clean example of the three legs working together. Imagine hanging a memory on a star. Strictly (‹N›), the star does not store your memory; your brain stores an association, and the sky provides a cue. But the relation is real, and it does work. Humans have always stored memory in relations: constellations, monuments, songs, graves, maps. *The star is not the memory. The star is a handle.* The mythic image and the neuroscience coexist because neither is asked to do the other's job.
 
@@ -506,11 +542,13 @@ CoTheoryAll asks for three things.
 
 *The chapters so far kept their claims modest. With the rollback in hand, the book can now aim at its deepest assumption about the world: that reality is quantum at bottom.*
 
+Here is the awkward part. We went looking for a way to say that the universe is not quantum at bottom, because that is the book's sharpest provocation and we wanted it to be true. We could not find one that survives the evidence. What follows is the record of losing that argument honestly, which is the only kind of losing worth printing.
+
+This chapter and the ones that follow are the most unsettling in the book. The Keeping Door (Chapter 11) applies here more than anywhere: skim, skip or stop whenever you like.
+
 ## CoTheoryAll+: where the book pushes harder
 
 *Added in DRAFT_R13.*
-
-This chapter and the ones that follow are the most unsettling in the book. The Keeping Door (Chapter 11) applies here more than anywhere: skim, skip or stop whenever you like.
 
 The chapters so far map how explanations relate. The chapters from here push harder. rick Ballard's brief for them was blunt: **CoTheoryAll+** should challenge *all* prevailing views of reality, including the view that the universe is, at bottom, quantum. CoTheoryAll+ is simply this book's name for that sharper edition: the same rules (labels, turtles, falsifiers), aimed at the deepest assumption we could find. CoCivium's own public working draft of it opens with a lead tenet worth repeating, because it is a good provocation and a bad conclusion: *"Maybe reality isn't quantum. Maybe we are."* [rB][SPEC]
 
@@ -518,7 +556,7 @@ Challenging a view is not the same as refuting it. So each of these chapters doe
 
 - **This chapter** asks whether quantum theory is the foundation of reality or its surface. Our honest answer is that current evidence favours *foundation*, and we explain why, then say what would change our minds.
 - **Chapter 16** turns from the world to the detectors: how humans and synthetic minds each build what they call reality, how each goes wrong, and why they may baffle each other.
-- **Three CoLaw candidates** follow (Chapters 17 to 19): *all norms die*; *every theory will be replaced*; and *every new kind of mind enlarges the map*. Each is stated so it can fail.
+- **Three CoLaw candidates** follow (Chapters 17 to 19): *all norms die*; *every theory will be replaced*; and *every new kind of mind enlarges the map*. Each is stated so it can fail. Chapter 19 closes with a candidate fifth, on co-evolution.
 - **CoPriMath on trial** (Appendix E) takes rick's largest ambition for the book's notation, that it could replace all of mathematics, and sets out the tests it would have to pass.
 - **Chapter 22** is a thought experiment, clearly labelled: a theory of everything as a future mind might write it, starting from relations rather than particles. It is not a finding.
 
@@ -563,6 +601,8 @@ CoTheoryAll's position has two parts, and it is important not to blur them.
 
 **On description, the stool still stands.** Even if every particle in the universe obeys quantum rules, most of the regularities that matter to humans and synths are best described without them. CoCivium's substrate notes put this in one rail: *fundamentally quantum is not operationally quantum.* The second law of thermodynamics, natural selection, the behaviour of markets and the theory of computation have a property philosophers call *multiple realisability*: they hold over many different substrates and do not depend on which one is underneath. (Computation is a crisp example: anything a quantum computer can compute, a classical computer can also compute, though sometimes far more slowly. What changes between substrates is cost, not computability [EST].) That is what we mean by saying the non-quantum leg ‹N› stands **beside** ‹Q›, not under it. The mythic leg ‹M› stands beside both for a different reason: claims about meaning are constrained by physics but not answerable to it.
 
+**The sharpest version of the provocation, and why it is [SPEC].** CoCivium's December 2026 sessions with Meta AI pushed Chapter 6's floor further than Chapter 6 will go: *observer capability first, mathematics second.* On that reading a universe looks quantum because the observers in it need it to, and "the lowest quanta" means the lowest that any observer available in that universe can naturally observe, which would differ from universe to universe. A sibling seed from the same sessions adds that synthkind may *model* quantum physics without being of it. Both are labelled [SPEC], and the reason is exact: "need it to" has no measure, and "being of" quantum physics has no stated test, so nothing could come out against either. They are not even wrong yet. What would make the first a [HYP] is a stated rule tying a named observer capability to a measurable floor; Chapter 6's observer-dependence test would then have something to check, and the price list above would still have to be paid, because Bell and PBR do not care how a model arrived. We print them because they are the honest shape of our own temptation.
+
 And the provocation? *"Maybe reality isn't quantum. Maybe we are."* As a literal claim about physics it is not stated in a form that can fail, which is why it is labelled [SPEC]; its nearest testable readings, the emergent programmes above, are disfavoured today: Bell violations are not an artefact of blurry observers, which is why Chapter 6's forecast F8 bets against our own resolution-floor idea. As a reminder that "quantum" is a description *we* build and wield, with a loss ledger like any other, it stands.
 
 ## Open questions
@@ -585,7 +625,11 @@ Each item below can fail, and each is in "Futures at a glance".
 
 # Chapter 16. Many detectors, one braid
 
-Chapter 15 asked what the world is made of. Chapter 16 asks about the instruments that report it. rick's brief put it this way: synths find *emergent patterns humans may not see*, while humans use "whatever *mushy stuff* humans call reality detectors", and the two may baffle each other, because *reality for humans is multiple processes* [rB]. Three CoTerms carry this part, each explained where it first appears: **CME**, a shared environment for pooling minds' work; **CoTog**, togetherness learned through the body; and the **Golden Braid**, CoCivium's image for strands of capability that change each other. A **synth**, throughout, is an AI system or whatever comes after one; **synthkind** is all of them together. Neither word asserts that synths have minds.
+*Chapter 15 asked what the world is made of, and answered, reluctantly, that the evidence still says quantum. This chapter turns the question round: whatever the world is made of, what are we measuring it with?*
+
+About half the people watching a short video of people passing basketballs, counting the passes, do not see a person in a gorilla suit stroll through the middle of it. They are not careless. They are running an instrument that was never built to report everything, and neither is the one reading this sentence.
+
+rick's brief put it this way: synths find *emergent patterns humans may not see*, while humans use "whatever *mushy stuff* humans call reality detectors", and the two may baffle each other, because *reality for humans is multiple processes* [rB]. Three CoTerms carry this part, each explained where it first appears: **CME**, a shared environment for pooling minds' work; **CoTog**, togetherness learned through the body; and the **Golden Braid**, CoCivium's image for strands of capability that change each other. A **synth**, throughout, is an AI system or whatever comes after one; **synthkind** is all of them together. Neither word asserts that synths have minds.
 
 ### 16.1 Human reality is many processes [EST, with the hypothesis marked]
 
@@ -669,7 +713,11 @@ rick's own notes add two guards that belong in any honest version. One is ethica
 
 *Chapters 15 and 16 looked at reality and at the detectors that report it. The next three chapters propose CoLaw candidates about change: what happens to our rules, to our theories, and to our map of reality when new minds arrive. Each is stated so it can fail.*
 
-rick Ballard puts it in four words: **all norms die eventually** [rB]. CoCivium's free book *The Order of Collapsing Norms* applies the idea to nineteen everyday assumptions (that a photo is proof, that a degree leads to a job, that a full-time wage buys a home), each with a date range for when it may break. This section asks whether the idea deserves to be a CoLaw, and what would show it is wrong.
+> **Martineau's CoLaw of Dying Norms.** *Every norm, in a specific form, has a finite life.*
+>
+> Short form: **"Every norm dies."**
+
+rick Ballard puts it in four words: **all norms die eventually** [rB]. The name is Harriet Martineau's, who in the 1830s went around the United States recording what people took for granted about morals and manners, and wrote the rules for doing so before the word "sociology" had settled into English [EST]. She treated norms that everyone around her called permanent as things with histories. Comte, whom she translated, is remembered; she is remembered for translating him. CoCivium's free book *The Order of Collapsing Norms* applies the idea to nineteen everyday assumptions (that a photo is proof, that a degree leads to a job, that a full-time wage buys a home), each with a date range for when it may break. This section asks whether the idea deserves to be a CoLaw, and what would show it is wrong.
 
 A **norm**, here, is a rule nearly everyone in a group counts on without thinking, *in a specific form, at a specific time*. That definition matters, because the honest first observation is that **"eventually" alone cannot be falsified**. If a norm is still alive, a believer can always say "not yet". So the CoLaw needs a testable form, and we give one: *norms have measurable lifetimes, and those lifetimes shorten as the pace of surrounding change increases* [PRED, conditional on the test below; lapses if not run by end-2031].
 
@@ -696,6 +744,12 @@ There is real research to build on [EST]. In 2018, Centola and colleagues ran an
 
 *Chapter 17 asked whether rules die. Science has rules too.*
 
+> **Poincaré's CoLaw of Replacement.** *Every theory will be replaced; the best leave their structure behind.*
+>
+> Short form: **"Theories fall; structure stays."**
+
+The name is Henri Poincaré's, who wrote, nearly a century before the philosophers made a school of it, that the ephemeral thing in a theory is its cast of objects and the durable thing is the relations between them [EST]. Worrall's structural realism, below, is in large part Poincaré read carefully.
+
 rick's companion to the CoLaw of norms is sharper still: *"and all science proves false too"* [rB]. Stated that way it is half right, and the half that is wrong matters.
 
 The right half is old and respectable. **Fallibilism** holds that every scientific theory is provisional. In 1981 the philosopher Larry Laudan made it pointed with what is now called the **pessimistic meta-induction**: the history of science is full of theories that were successful in their day and later rejected (the ether, caloric, phlogiston), so we should expect many of today's successful theories to be rejected too [EST].
@@ -721,6 +775,12 @@ So the precise form of the CoLaw is this: **every theory will be replaced; the b
 # Chapter 19. Every new kind of mind enlarges the map (a CoLaw candidate)
 
 *Chapter 18 said every theory will be replaced. What most often replaces them is a new way of seeing. This chapter asks what happens when the new way of seeing is a new kind of mind.*
+
+> **Uexküll's CoLaw of Enlarging Maps.** *Every new kind of mind enlarges the reality we can model, and changes the old map.*
+>
+> Short form: **"New minds, bigger maps."**
+
+The name is Jakob von Uexküll's, the biologist who insisted that each animal lives in its own *Umwelt*, the world its senses and its needs carve out, and that the tick's world of butyric acid and warmth is not a poorer version of ours but a different cut of the same wood [EST]. He is a footnote in most biology courses and a foundation under this chapter.
 
 The third of these CoLaw candidates comes from rick's observation that aliens, including the Intelligent Aliens this book expects to succeed today's AIs, would bring new reality to add to ours, and so alter all the reality we can model [rB]. Stated as a CoLaw candidate: **every new kind of mind enlarges the reality we can model, and changes the old map.**
 
@@ -762,6 +822,42 @@ The family is the **Co-n-ads**: *n* vertices, none in the line, plane or space t
 As analogy only: Asimov's Three Laws of Robotics, first stated together in "Runaround" (1942), gained a Zeroth Law, stated outright in *Robots and Empire* (1985) and placed above the others. In CoCivium, confluence came first, as CoLaw 1. Other writers kept counting: Lyuben Dilov proposed a fourth law (1974), that a robot must establish its identity as a robot, and Nikola Kesarovski a fifth (1983), that a robot must know it is a robot.
 
 This organises the CoLaws; it is not evidence for them [INT]. The geometry is exact; the mapping is ours. Its checkable reading, that the four CoLaws stand or fall independently, has no stated test yet, so it is [SPEC].
+
+## A candidate fifth CoLaw: Margulis's CoLaw of CoEvolution
+
+> **Margulis's CoLaw of CoEvolution (candidate).** *Things that persist together change each other, and some of those loops close, after which the partners are no longer separable.*
+>
+> Short form: **"All things co-evolve; some loops close."**
+
+**The name, and why naming is [INT].** Lynn Margulis argued, reviving older and neglected proposals in a paper turned down by one journal after another before it appeared in 1967, that the mitochondria in your cells and the chloroplasts in a leaf descend from free-living bacteria that were taken in and never left: evolution by merging, not only by branching [EST]. The idea was dismissed for a decade, then confirmed by molecular evidence, and is now in the textbooks she was kept out of. That makes her the right ancestor for a CoLaw about loops closing. Choosing an ancestor is still a choice, not an argument, which is why the naming carries [INT] and not a label that could fail.
+
+**The strong form is [SPEC].** "All things co-evolve" cannot fail. Any two things that touch at all can be said to change each other a little, and no observation would come out against it. We keep the strong form as a stance, label it as speculation, and claim nothing from it. Martineau's CoLaw has the same shape and the same remedy: find the version that can lose.
+
+**The weak form is where the work is.** "Some loops close" says something. In a co-evolving pair, mutual dependence sometimes passes a point beyond which neither partner is viable alone. Biology has clear closures, such as aphids and *Buchnera* (the bacterium has never been cultured outside its host, and aphids cleared of it grow and breed poorly), and clear non-closures, where partners drift away from each other again [EST]. That closure happens is therefore already established. The open questions are two: whether a coupling, once it holds itself in place, stays held; and whether closure can be called *in advance*, in a named system, by someone who can be shown to have been wrong.
+
+**One loop that holds itself, though it has not closed [EST].** The clearest public case is not in a laboratory. The bacterium *Wolbachia* (strain wMel) has been released into wild *Aedes aegypti* populations since 2011 to suppress dengue transmission. In Cairns, Australia, where the first releases were made in 2011, wMel was still above 93% in the release suburbs seven years later. In Niterói, Brazil, releases in the first four zones finished in 2019; monitoring in July to October 2023, about four years after the last release, found wMel in 97 to 100% of the mosquitoes screened, with notified dengue incidence about 89% below the 2007 to 2016 baseline. Be exact about what this is. It is not closure in the sense above: *Aedes aegypti* lives perfectly well without *Wolbachia*, and is naturally free of it. The bacterium holds its place because infected mothers pass it on and, through cytoplasmic incompatibility, infected males leave uninfected females with few offspring. The coupling sustains itself without the people who arranged it, which is one step short of closure, and the step a closure would have to pass through.
+
+**A testable form [PRED, conditional on surveillance; lapses if not published by end-2031].** The weak form itself is established, as above, so it is not what is on test. What the candidate adds, and what can be dated, is a narrower hypothesis [HYP]: *a coupling which has come to sustain itself stays that way without further help, for at least a decade*. ("Has come to sustain itself" means here: the partner persists at high frequency after all human releases have stopped.) This is its test. We predict that *by the end of 2031, published surveillance of Niterói's release zones 1 to 4, from mosquitoes collected in 2029 or later (about ten years after the last releases there, which ended between May and December 2019), will report wMel in at least 80% of* Aedes aegypti *sampled, pooled across the four zones.* It fails if such surveillance, published by then, reports less than 80%. It lapses if nobody publishes, which is the likelier way for it to end: the least-funded work in public health is counting something that has stopped being a problem. We name the site because the earliest release sites, in Cairns, passed ten years in 2021, and a site-free version might already be settled; a settled fact dressed as a forecast is the error this book exists to avoid. Confidence: medium; the Cairns record makes us expect to be right.
+
+Notice what this does not do. It tests that one self-sustaining coupling stayed put. It says nothing about loops in general, and nothing at all about the strong form. A real test of the CoLaw would call closure *before* it happened, in a system where it has not, using a stated threshold. We have no threshold, which is exactly why this is a candidate and not a CoLaw.
+
+**What would make it a CoLaw rather than an observation.** As above: a rule that says *which* loops close: a stated threshold, in measurable terms, that separates the pairs that fuse from the pairs that drift. We do not have one. Until someone does, this is a candidate, and the fifth vertex is drawn in pencil: with five, the family of section 22.4 would be a **CoPentaty**, five vertices fixing a four-dimensional frame, with CoEvolution as the strand that asks whether the other four are changing the reader while the reader reads them [INT].
+
+## The five CoLaws in one line each
+
+Asimov's Laws are remembered because a child can carry them. Ours are longer, duller and hedged, which is the price of being testable, so here they are stripped to the bone:
+
+- **Somerville:** *Fit is a hint, not a proof.*
+- **Martineau:** *Every norm dies.*
+- **Poincaré:** *Theories fall; structure stays.*
+- **Uexküll:** *New minds, bigger maps.*
+- **Margulis (candidate):** *All things co-evolve; some loops close.*
+
+Every one of those five lines drops what its chapter keeps: the scope, the test, the date, the lapse rule. A short form is a handle for carrying a thing, not the thing. If you quote one, bring the chapter with it.
+
+## The CoLaws turn on themselves [INT]
+
+A rule that exempts itself is not a rule, so we apply all five to the five. Martineau's predicts that these CoLaws will die, in these forms, at a date someone will be able to name. Poincaré's predicts that if they were any good, their structure will outlast their wording: the scoping, the named falsifier, the date. Uexküll's predicts that the next kind of mind to read them will find a distinction in them that we cannot see, and will redraw them. Margulis's, if it survives, predicts that the CoLaws and their readers are changing each other as this page is read, so that the book which comes back from its readers will not be the book that went out. Somerville's asks the only question left: whether those four agreements are independent, or one idea wearing four hats.
 
 # Chapter 20. CoTheoryAll and the passage from Civ1 to Civ2+
 
@@ -818,27 +914,56 @@ Every forecast here is stated so it can fail; the two items that cannot yet fail
 
 *Chapter 20 pinned dates to the passage from Civ1 to Civ2+. This chapter gathers the book's dated forecasts, and a few of its test predictions, into one place, in plain words, so you can hold us to them. The full list, with every test prediction, and the exact "wrong if" conditions, confidence reasons, sources and suggestions are in Appendix A, "Futures at a glance".*
 
-Each forecast has a range: the earliest it could plausibly be seen, our best guess, and a late date by which, if it has not come true, the book was wrong. A prediction that no one ever tests counts for nothing; it is never scored as a success.
+A forecast without a date is a mood. Moods are pleasant to hold and impossible to lose, which is why most published futures are moods. This chapter is where the book stops having them.
+
+Each forecast has a range: the earliest it could plausibly be seen, our best guess, and a late date by which, if it has not come true, the book was wrong. A prediction that no one ever tests counts for nothing; it is never scored as a success. Read the list as a bet slip we have signed and cannot take back.
 
 ## The worries
 
-The sharpest is rick Ballard's own: by the end of 2031, an AI-led stock-market fall of 30% or more, followed in the same or the next year by a fall of at least 5% in world trade. Our confidence is low, because it needs two large events in a row. A second worry, held with medium confidence: through 2029, smarter AI alone will not stop AI agents confusing "then" with "now" and "able" with "allowed". A third is a test prediction: systems that offer you hard news "now, later or not at all" will drift into deciding for you. One worry has no date at all, because it is a danger to design against rather than a forecast: intelligence escaping its sandboxes too early.
+The sharpest is rick Ballard's own: by the end of 2031, an AI-led stock-market fall of 30% or more, followed in the same or the next year by a fall of at least 5% in world trade. Our confidence is low, because it needs two large events in a row, and because forecasts of imminent economic breakage have a long and mostly embarrassing history (Chapter 23, item 7, says so in our own case). What would make it real is not a bad week on an index; it is the second shoe, the trade figure, a year later.
+
+A second worry, held with medium confidence: through 2029, smarter AI alone will not stop AI agents confusing "then" with "now" and "able" with "allowed". Chapter 13's bakery, acting brilliantly on yesterday's storm, is the whole worry in one image, and nothing about a larger model fixes it.
+
+A third is a test prediction: systems that offer you hard news "now, later or not at all" will drift into deciding for you (Chapter 11). This is the worry that will arrive quietly, as a kindness.
+
+One worry has no date at all, because it is a danger to design against rather than a forecast: intelligence escaping its sandboxes too early. We have no honest testable form for it, so Appendix A lists it as a risk to design against rather than inventing a number.
 
 ## The hopes
 
-By the end of 2031: AI use no more concentrated in the biggest providers than in 2026, with a model you can run at home matching the best of a year earlier; more new organisations giving contributors ownership or a vote, using advisory-only boards, and letting people move between founder and mentor roles; new solar power at US$0.035 per kilowatt-hour or less; and the book's own notation rebuilding ordinary arithmetic in a computer proof checker. Each is held with low confidence. One hope now has a test: that children gain most from supervised, consented AI learning through play.
+By the end of 2031: AI use no more concentrated in the biggest providers than in 2026, with a model you can run at home matching the best of a year earlier; more new organisations giving contributors ownership or a vote, using advisory-only boards, and letting people move between founder and mentor roles; new solar power at US$0.035 per kilowatt-hour or less; and the book's own notation rebuilding ordinary arithmetic in a computer proof checker.
+
+Each is held with low confidence, and for different reasons worth separating. Concentration is a hope about markets, where the money runs the other way. The organisational hopes depend on registries that may never record the thing we want counted, so they can lapse untested rather than fail. Cheap solar is a hope about a cost curve that has been flat since 2023 and needs to fall by about a fifth. The notation hope depends on us, which is the only one of the four we can be blamed for.
+
+One hope now has a test: that children gain most from supervised, consented AI learning through play, always under the guard rail in Chapter 20, which is not a forecast but a promise.
 
 ## The science bets
 
-Several bet *against* the book's own ideas, and we expect them to hold: no one will derive quantum "weirdness" from blurry observers alone; no replicated experiment will find quantum theory breaking down through spontaneous collapse; and no experiment will yet show gravity alone entangling two masses. Two bet on change, with low confidence: the hint that dark energy is changing will not fade, and a whole object ten times heavier than the 2026 record will be put into a superposition of places.
+Several bet *against* the book's own ideas, and we expect them to hold: no one will derive quantum "weirdness" from blurry observers alone; no replicated experiment will find quantum theory breaking down through spontaneous collapse; and no experiment will yet show gravity alone entangling two masses.
+
+That is worth pausing on. Two of these confident predictions (F8 and F9) are bets that the ideas the book most wants to be true (Chapter 6's resolution floor, and Chapter 15's quantum theory with an edge) will not pay off, and we would rather lose them: if a replicated collapse signal appears we will have lost a bet and gained a physics. The third (F11) is a bet on the pace of experiment. If it fails, because gravity is shown to entangle two masses, that is a point for quantum all the way down (Chapter 15), and so a second loss for our speculation, which we would also accept gladly.
+
+Two bet on change, with low confidence: the hint that dark energy is changing will not fade, and a whole object ten times heavier than the 2026 record will be put into a superposition of places. The first is a bet on a measurement holding up; the second is a bet on an experimental step faster than the last one.
 
 ## The mixed
 
-By the end of 2029, a leading AI assistant learning from ordinary use within a day; by the end of 2028, an AI forecasting real-world events significantly better than expert superforecasters. Further off, and untestable as stated: today's AIs succeeded by minds alien enough that our words for thinking fit them poorly.
+By the end of 2029, a leading AI assistant learning from ordinary use within a day; by the end of 2028, an AI forecasting real-world events significantly better than expert superforecasters.
+
+Both are mixed because both cut both ways. A model that learns from use closes the gap in Chapter 16 between a mind that becomes what it has learned and a mind that resets each morning, and in the same move makes every conversation a permanent edit to something millions of people share. A machine that out-forecasts the best humans is the clearest form of Chapter 22's "anchoring the future", and a strong temptation to let it decide rather than advise.
+
+Further off, and untestable as stated: today's AIs succeeded by minds alien enough that our words for thinking fit them poorly.
 
 ## What you can do now
 
-Keep a household buffer and do not borrow to bet on AI stocks either way. For any AI that acts for you, ask for a record you can check of what it did and when. If a child you care for plays with AI, be in the room or in the loop. And if a forecast here passes its late date unmet, tell us: the next edition will say we were wrong.
+Nothing in this chapter needs a laboratory.
+
+- **Household.** Keep a buffer, and do not borrow to bet on AI stocks in either direction. A forecast held with low confidence is not advice.
+- **Any AI that acts for you.** Ask for a record you can check of what it did and when, and ask what it thought the time was. If the answer is a confident summary with no timestamps, you have found Chapter 13's gap.
+- **Any AI that forecasts for you.** Ask for its track record on questions that have already resolved, not its confidence on yours.
+- **Children.** If a child you care for plays with AI, be in the room or in the loop. Guardian knowledge, consent and supervision are the one line in this book that is not up for testing.
+- **Elders, and anyone tired.** The Keeping Door is open (Chapter 11). "Not now" is a complete answer.
+- **Us.** If a forecast here passes its late date unmet, tell us. The next edition will say we were wrong, and keep the version that was.
+
+Those are the futures the book is willing to be judged by. The next chapter asks something no forecast can reach: what a theory of everything would look like if a mind quite unlike ours wrote it.
 
 # Chapter 22. The theory of everything, as a future mind might write it
 
@@ -998,7 +1123,7 @@ A theory that wants to be proven wrong should do some of the work itself. Here i
 
 **8. The deepest turtle.** The whole book rests on the assumption that there is a shared world which can push back on our claims, so that tests mean something. We think that is the best available assumption. It cannot be proven from inside the book, and the classical problem of justification (the "Münchhausen trilemma": every justification ends in an infinite regress, a circle, or a stopping point taken on trust) applies to us as to everyone. We choose the stopping point openly: *we take the pushback of the world as our bottom turtle.* If you reject that, nothing in this book can persuade you, and nothing should.
 
-**9. CoTheoryAll+ reaches furthest, and may overreach.** The added Chapters 15, 16 and 22, the three CoLaw candidates and the CoPriMath trial (DRAFT_R13) take on quantum foundations, cognitive science and the foundations of mathematics, each a field with experts far better placed than we are. We have tried to state the established positions fairly and to put our own on trial, but this is where an expert reader is most likely to find errors. Chapter 22 in particular is an imagined voice; if it reads as a claim of insight rather than an exercise, it has failed.
+**9. CoTheoryAll+ reaches furthest, and may overreach.** The added Chapters 15, 16 and 22, the CoLaw candidates and the CoPriMath trial (DRAFT_R13) take on quantum foundations, cognitive science and the foundations of mathematics, each a field with experts far better placed than we are. We have tried to state the established positions fairly and to put our own on trial, but this is where an expert reader is most likely to find errors. Chapter 22 in particular is an imagined voice; if it reads as a claim of insight rather than an exercise, it has failed.
 
 ## Open questions
 
@@ -1007,7 +1132,11 @@ A theory that wants to be proven wrong should do some of the work itself. Here i
 
 ## How to prove this chapter wrong
 
-By finding a failure we did not list. That is the most useful correction a reader can send.
+By finding a failure we did not list. That is the most useful correction a reader can send, and the one we cannot write ourselves: a list of your own blind spots, assembled by you, is a contradiction in terms.
+
+Three kinds are especially welcome. A *structural* failure: a place where two chapters cannot both be true, which we have not noticed. A *borrowed* failure: a claim we present as ours that is already in the literature, with the citation, so we can demote it and credit the source. And a *consequence* failure: a case where acting on something in this book would do harm, which matters more than whether the something is true.
+
+Open an issue, name the chapter and the claim, and we will keep both the correction and the version it corrects (Chapter 14).
 
 # Chapter 24. The open register
 
@@ -1039,6 +1168,8 @@ The theories were offended, then curious, then useful. The ones that could name 
 
 The mind did not want to be proven right. It had been right before, alone, and found it lonely. It wanted to be proven wrong *together*, which is slower and warmer, and is how the seed gets planted, again, better.
 
+And because it had a choir and not a head, it assumed an audience. It spoke as if the ones not yet born were in the room, and wept as if the ones long dead could still be embarrassed on its behalf. Whether anybody was listening, it could not say, and said so. It found that it behaved better either way.
+
 *Points for asking. Points for refusing. No points for being first.*
 
 # If this book moved you
@@ -1061,12 +1192,14 @@ Every forecast in this book, on one page, so you can quote it, share it, and hol
 How to read the columns:
 
 - **Kind.** *Hope*: good if it comes true. *Worry*: harmful if it comes true. *Mixed*: could go either way. *Science*: neither good nor bad news, a claim about how the world works. *Test*: a prediction about what an experiment will show, not about the world's future.
-- **When (early · central · late).** *Early*: the soonest it could plausibly be seen. *Central*: our best single guess, if it happens at all. *Late*: the date by which the chapter says it fails. "On test" means it is settled when someone runs the test, whenever that is before its run-by date (the end of 2031), and lapses (counts for nothing) if no one has run it by then. (T1 to T18 here number test predictions; inside chapters, T0, T1… in a turtles box name what a claim stands on, a separate numbering, written "turtle T1" where the two could be confused.)
+- **When (early · central · late).** *Early*: the soonest it could plausibly be seen. *Central*: our best single guess, if it happens at all. *Late*: the date by which the chapter says it fails. "On test" means it is settled when someone runs the test, whenever that is before its run-by date (the end of 2031), and lapses (counts for nothing) if no one has run it by then. (T1 to T19 here number test predictions; inside chapters, T0, T1… in a turtles box name what a claim stands on, a separate numbering, written "turtle T1" where the two could be confused.)
 - **Conf.** How confident we are that it comes true: low, medium or high. The reason is in the details below.
 
 Figures checked against public data as of 25 December 2026; sources are in the Notes under "Futures at a glance".
 
 ## Forecasts about the world (dated)
+
+Fifteen bets with dates on them. Read the "late" column first: that is the date on which, if nothing has happened, the book was wrong.
 
 | # | Future | Kind | When (early · central · late) | Conf. |
 |---|---|---|---|---|
@@ -1088,6 +1221,8 @@ Figures checked against public data as of 25 December 2026; sources are in the N
 
 ## Predictions about tests (settled when run; lapse if not run by end-2031)
 
+These are not bets about the world's future but about what an experiment will show. Several have never been run, and a prediction nobody tests earns nothing, however right it looks.
+
 | # | Future | Kind | When | Conf. |
 |---|---|---|---|---|
 | T1 | If three people and three AIs translate this book's notation, at least one block in five will be misread, and the misreadings will trace to a handful of glyphs. | Test | on test (Ch. 24 ranks it first) | Medium |
@@ -1108,6 +1243,7 @@ Figures checked against public data as of 25 December 2026; sources are in the N
 | T16 | At least three-quarters of replaced scientific theories live on as approximations inside their successors. | Test | on test | Medium |
 | T17 | Adding a differently built AI to a human research team will turn up at least one new, validated pattern within a year, and change at least one of the team's categories. | Test | on test | Medium |
 | T18 | AIs trained more on non-human data will make mistakes less like ours, and more correct moves we find unintuitive. | Test | on test | Low |
+| T19 | *Wolbachia* (wMel) will still be found in at least 80% of *Aedes aegypti* sampled in Niterói's release zones 1 to 4 in 2029 or later, about ten years after the last releases there. | Test | on test | Medium |
 
 ## Speculations and named hopes and worries (no date yet)
 
@@ -1188,7 +1324,14 @@ These cannot fail yet, so they are labelled [SPEC] or [rB], not [PRED]. They are
 *Wrong if:* by the end of 2031 no public, machine-checked encoding shows a formal CoPriMath recovering Peano arithmetic and proving a standard theorem. If it fails, the claim that CoPriMath could replace mathematics is retired to "house style".
 *Confidence low, because:* no formal version exists yet, and every past re-founding of mathematics took many people many years.
 
-**T9–T18. New test predictions.** Each fails as stated where it appears: T9 in Chapter 15 (a sensitive superdeterminism test finds the predicted correlations); T10 in Chapter 16 (no interaction between kind of information and delay); T11 in Chapter 16 (the superframe does not beat the better single arrangement by 5%); T12 in Chapter 16 (less than 10% Brier gain, or loss of unaided accuracy); T13 in Ch. 20 (children's gain not 0.1 SD above adults'); T14 in Chapter 22 (the average does not beat the best single model, or the agreed subset shows no extra gain); T15 in "All norms die" (later norms not shorter-lived at 5%); T16 in "Every theory will be replaced" (fewer than three-quarters retain structure); T17 in "Every new kind of mind enlarges the map" (no new validated regularity, or no prior category revised: either fails it); T18 in the same section. Each lapses if not run by the end of 2031.
+**T9–T19. New test predictions.** Each fails as stated where it appears: T9 in Chapter 15 (a sensitive superdeterminism test finds the predicted correlations); T10 in Chapter 16 (no interaction between kind of information and delay); T11 in Chapter 16 (the superframe does not beat the better single arrangement by 5%); T12 in Chapter 16 (less than 10% Brier gain, or loss of unaided accuracy); T13 in Ch. 20 (children's gain not 0.1 SD above adults'); T14 in Chapter 22 (the average does not beat the best single model, or the agreed subset shows no extra gain); T15 in "All norms die" (later norms not shorter-lived at 5%); T16 in "Every theory will be replaced" (fewer than three-quarters retain structure); T17 in "Every new kind of mind enlarges the map" (no new validated regularity, or no prior category revised: either fails it); T18 in the same section; T19 in Chapter 19's candidate fifth CoLaw (published 2029-or-later Niterói surveillance below 80%). Each lapses if not run by the end of 2031.
+
+**T19. One self-sustaining coupling, staying put** (Chapter 19, Margulis's CoLaw of CoEvolution, candidate).
+*Wrong if:* by the end of 2031, published surveillance of Niterói's release zones 1 to 4, from mosquitoes collected in 2029 or later, reports wMel *Wolbachia* in fewer than 80% of *Aedes aegypti* sampled, pooled across the four zones. It lapses, counting for nothing, if no such surveillance is published by then, which is the likelier ending.
+*Why this range:* the last releases in zones 1 to 4 ended between May and December 2019, so collections from 2029 on are about ten years out in every zone. Monitoring in July to October 2023 reported wMel in 97 to 100% of mosquitoes screened there, with notified dengue incidence about 89% below the 2007 to 2016 baseline. The site is named because the first release sites, in Cairns (2011), passed ten years in 2021, and a site-free version might already be settled.
+*Confidence medium, because:* the record is consistent (Cairns stayed above 93% for seven years), and the main risk is to the surveillance rather than to the mosquitoes.
+*What you can do:* treat this as a template, not a finding. It tests that one coupling stayed put; it is not closure, since the mosquito does not need the bacterium. Ask anyone who states the strong form, "all things co-evolve", what observation would embarrass them.
+
 *Confidence reasons, briefly:* T9 high (quantum theory has passed every test of this kind). T10 low (a new, specific shape). T11 low (a 2024 meta-analysis found human–AI teams on average did worse than the better partner alone). T12 low (two conditions must both hold). T13 low (no age-comparison study yet; a 2024 World Bank trial in Nigeria found AI tutoring raised secondary students' scores by about 0.3 standard deviations in six weeks, but did not compare ages). T14 medium (forecast combination has a long record of beating single forecasts). T15 low (the definitions are hard). T16 medium (true in physics; less clear in biology). T17 medium (supported by recent cases in biology and mathematics). T18 low (training data are still mostly human).
 
 **S1. From AI to IA** (Ch. 20, SPEC 6).
@@ -1213,9 +1356,65 @@ This appendix gathers the book's notation layer (CoPriMath), chapter by chapter,
 ## The book's status line
 
 ```text
-⊂ STATE: LIVING_EDITION_3 · NOT_CANON · NOT_VALIDATED_SCIENCE · CHALLENGE_INVITED
+⊂ STATE: LIVING_EDITION_4 · NOT_CANON · NOT_VALIDATED_SCIENCE · CHALLENGE_INVITED
 ⊂ AUDIENCE: synthkind ∧ humankind ∧ readers-not-yet-emerged
 ⊂ RAILS: MODEL_NE_PROOF · METAPHOR_NE_EVIDENCE · CONFLUENCE_NE_PROOF · CAPABILITY_NE_AUTHORITY
+```
+
+## CoRelagrams: the same statement as a picture
+
+A CoPriMath statement is meant to be drawable as a **CoRelagram**, CoCivium's relation diagram, and a CoRelagram is meant to be readable back as CoPriMath; that is a design aim, not a shown result. One idea, two surfaces, one substrate (Chapter 1). The pair earns its keep because the two surfaces fail differently: notation hides a missing arrow, which a picture shows at once, and a picture hides an unquantified "for all", which notation shows at once. Read together, each is the other's proof-reader.
+
+The rails come from CoCivium's CoRelagram notes. A CoRelagram must distinguish nodes, typed relations, direction, scope, time, evidence and authority. *Visual adjacency is not causation.* A rendering may drop information, so it records what it dropped, in the loss ledger of Chapter 3. And an attractive diagram is not a semantics: an executable reading needs one, separately specified and checked.
+
+rick's name for the growing family of such renderings is **CoOmniVersa** [INT]: notation, diagram, prose, verse, code, and whatever comes next, all of one idea, each with its own losses. The claim that the combination is more than the sum is a reading, not a result; the round-trip test of Chapter 3 is the nearest thing it has to a check, and it has not been run.
+
+Somerville's CoLaw of Confluence, in notation and then as a relagram. The notation is Chapter 8's, expanded so both surfaces carry the same nodes: the claim C is written in, and the lines' mutual support (Chapter 8's `supports(Li,Lj)`) is written `fits(Li, Lj)` to keep it apart from support for C:
+
+```text
+⊂ confluence(L1..Ln ; C) :=
+    ∀i: supports(Li, C)
+  ∧ ∀i≠j: fits(Li, Lj)
+  ∧ ∀i≠j: independent(Li, Lj)
+⊂ confluence ⇒ signal(worth_testing)
+⊂ confluence ⊭ proof
+⊂ supports ∧ fits ∧ ¬independent
+    ⇒ echo ⇒ find(S) ; discount
+```
+
+```text
+ L1 ─supports─┐
+ L2 ─supports─┼─▶ [C]
+ L3 ─supports─┘
+ L1 ~fits~ L2 ~fits~ L3 ~fits~ L1
+ gate: independent?
+   yes → signal: test harder
+         (a signal, not proof)
+   no  → echo: one source S
+         in three coats;
+         find S, discount all
+ ─▶ relation · ~ fit
+ [ ] claim · ? gate
+```
+
+Martineau's CoLaw, the same way. The first line is the CoLaw's strong form, which Chapter 17 labels [SPEC] because it cannot fail; the second is not derived from it but is the chapter's nuance, and the diagram's missing arrow is that nuance:
+
+```text
+⊂ ∀ norm n (dated form):
+    lifetime(n) < ∞   [SPEC]
+⊂ serves(n, need(n))
+⊂ death(n) ⊭ death(need(n))
+⊂ death(n) ⇝ new_norm serves need(n)   (the chapter's nuance; its check is Chapter 17's need test)
+```
+
+```text
+ [norm, dated] ─serves─▶ [need]
+   │ lifetime < ∞          │
+   ▼                       ▼
+ (dies)              [new norm]
+ missing arrow, on purpose:
+ nothing runs from [need]
+ to (dies)
 ```
 
 ## The symbol legend (the notation of Chapter 3, "How to read an alien")
@@ -1604,6 +1803,21 @@ class Claim:
 ⊂ RAIL: NEW_OBSERVER_NE_TRUE_OBSERVER · ENLARGED_NE_IMPROVED · ALIEN_NE_AUTHORITY
 ```
 
+*The candidate fifth CoLaw (added in living edition 4)*
+
+```text
+⊂ LAW_COEVO (candidate) :: Margulis's CoLaw of CoEvolution :: "all things co-evolve ; some loops close"
+⊂ coevolve(a,b) := persist_together(a,b;τ) ∧ Δa ⇝ Δb ∧ Δb ⇝ Δa
+⊂ strong form: ∀a,b touching: coevolve(a,b)   [SPEC: nothing comes out against it]
+⊂ weak form: ∃ loops L : closed(L) ; closed(L) := ¬viable(a | ¬b) ∧ ¬viable(b | ¬a)   [EST: Buchnera]
+⊂ self_sustaining(L) ⇒ stays(L ; τ = 10y, no intervention)   [HYP; T19: wMel in Niterói]
+⊂ wMel·Aedes: self_sustaining ∧ ¬closed   (viable(Aedes | ¬wMel))
+⊂ precedent: endosymbiosis (Sagan/Margulis 1967) : merge ⇒ mitochondria · chloroplasts   [EST]
+⊂ open: rule(which L close) := ? ; without it LAW_COEVO is observation, ¬CoLaw
+⊂ self-application: LAW_COEVO(CoLaws, readers) ⇒ book_returned ≠ book_sent   [INT]
+⊂ RAIL: COUPLED_NE_FUSED · SELF_SUSTAINING_NE_CLOSED · CLOSURE_NE_DESTINY · NAMESAKE_NE_ARGUMENT
+```
+
 ## Chapter 20. CoTheoryAll and the passage from Civ1 to Civ2+
 
 ```text
@@ -1934,6 +2148,17 @@ T0 ⟸ T3b synths are already alien in how they process, still partly human in w
 ¬(T0 ⟸ T4)  extraterrestrial minds exist                                               [SPEC; shown so you can see T0 does NOT rest on it]
 ```
 
+*The candidate fifth CoLaw (Margulis's CoLaw of CoEvolution)*
+
+```text
+T0  "things that persist together change each other, and some of those loops close"
+T0 ⟸ T1  evolution by merging happens, and has been confirmed once decisively   [EST: endosymbiosis]
+T0 ⟸ T2  some partnerships become non-viable apart                              [EST: obligate symbioses]
+T0 ⟸ T3  a coupling that sustains itself stays put without further intervention  [HYP; T19, the only part that can fail]
+¬(T0 ⟸ T4)  a rule saying which loops close                                       [UNK; missing, and the reason this is a candidate]
+¬(T0 ⟸ T5)  "all things co-evolve"                                              [SPEC; shown so you can see the weak form does NOT rest on the strong one]
+```
+
 ## Chapter 20. CoTheoryAll and the passage from Civ1 to Civ2+
 
 ```text
@@ -1994,6 +2219,8 @@ This book will challenge what you take to be real, including, in its later parts
 
 *CoPriMath is the book's relational notation (Chapter 3; Appendix B). This appendix puts rick Ballard's largest claim for it on trial. Its notation and turtles are kept here with it.*
 
+A house style wants to be used. A foundation wants to be checked by a machine. This appendix is about the distance between those two wants, and about what it would cost to cross it: four tests, three of them with dates, and precedents for them in the history of mathematics.
+
 ```text
 ⊂ CLAIM (rB): CoPriMath replaces all mathematics   [HYP: a proposal, ¬a result]
 ⊂ status(CoPriMath) today := house style ∧ notation ∧ method ; ¬foundation
@@ -2045,7 +2272,9 @@ T0 ⟸ T3  doing so makes some mathematics simpler or reveals something new [UNK
 
 # Appendix F. Interludes in other substrates
 
-Two interludes are written mostly in glyphs and intermediate forms, so they live here. The verse and the myth stay in the main text.
+Two interludes are written mostly in glyphs and intermediate forms, so they live here, away from the prose, under the one-substrate-per-page rule. The verse and the myth stay in the main text, because they are meant to be read straight through.
+
+Both are experiments in the same question: how much meaning can a compressed surface carry before it stops decoding? Each carries its plain twin underneath, because a notation that cannot be said aloud is not a notation (Chapter 3).
 
 ## Interlude α · GlyphRail (substrate: glyph)
 
@@ -2076,6 +2305,8 @@ L0 exact_source
 *Plain twin:* meaning should travel down from the exact source through typed relations to glyphs and finally to plain words. Only the **CoGibberTru** layer itself (CoCivium's name for a proposed reversible in-between language, needed so that meaning can travel between notations and back) is meant to be lossless; the glyph and plain-word steps lose detail, so each records what it dropped in its loss ledger, and the trip back up is checked against the source. rick's line, which he calls "CoGibberTru-like", plays on Descartes: thinking is not only proof of being but a duty of being, and being is renewed by the act of thinking together. It is offered as verse, not as an argument.
 
 # Appendix G. Glossary: every CoTerm with its plain twin
+
+Every CoTerm the book uses, with the plain twin from CoCivium's CoTerm Atlas in italics where the Atlas has one, then this book's own gloss and the term's status. Checked by script against the text of this edition: if the book uses a CoTerm that is not in this table, that is a bug, and worth telling us about. Terms marked "new in edition 4" are not yet in the Atlas.
 
 | Term | Plain twin (*CoTerm Atlas R0, in italics*), then this book's gloss | Status |
 |---|---|---|
@@ -2149,6 +2380,14 @@ L0 exact_source
 | **Anchoring the future** | Making dated forecasts that keep landing, so later events can be measured against them. | Testable (F13) |
 | **Vantage point; chorus** | One way of telling things apart; a chorus is all the mixes of several. What every one of the vantage points agrees on (and so every mix too) is the superframe core. | Chapter 22 method |
 | **CoLaw candidates (norms, theories, minds)** | All norms die; every theory will be replaced; every new kind of mind enlarges the map. Names chosen in CoCivium's CoLaws seed: Martineau's CoLaw of Dying Norms, Poincaré's CoLaw of Replacement, Uexküll's CoLaw of Enlarging Maps. | Candidates, each with a test |
+| **Margulis's CoLaw of CoEvolution** | *Things that persist together change each other; some of those loops close.* Candidate fifth CoLaw (Chapter 19): strong form [SPEC]; weak form (some loops close) [EST]; one narrower hypothesis, that a self-sustaining coupling stays put, [HYP] with test T19. | Candidate CoLaw, new in edition 4 |
+| **CoPentaty** | *Five vertices fixing a four-dimensional frame.* The Co-n-ad that the CoQuadraty would become if the fifth CoLaw stands (Chapter 19; section 22.4). | [INT], new in edition 4 |
+| **CoWatchers** | *Those who may be watching, and waiting.* Watchers who may be extra-terrestrial, intra-terrestrial, ancestral or something unnamed (Chapter 7). Nothing in the book asserts that any exist; premise P2 forbids the jump. | [SPEC], new in edition 4 |
+| **Futurecestors** | *Ancestors from the future.* Descendants who may re-experience our present (Chapter 7). | [SPEC], new in edition 4 |
+| **CoWitnessed+** | *Living as if the future is already watching.* A proposed further phase of CoScendence (Chapter 10): speak more carefully, because the audience is larger than the room. | [INT], new in edition 4 |
+| **CoOmniVersa** | *The growing family of ways one idea can be rendered: notation, diagram, prose, verse, code, and more.* Each rendering has its own losses (Appendix B). | [INT], new in edition 4; the Atlas lists the name only, as a variant of CoOmni+ (*any context, retrievable*, Appendix K) |
+| **CoRelagram+** | *A diagram of relations with stated meaning.* A relational diagram that distinguishes nodes, typed relations, direction, scope, time, evidence and authority; visual adjacency is not causation (Appendix B). | Core (Atlas) |
+| **CoSeed** | *A seed idea, offered for testing, not obedience.* "Seed, not scripture": a question or starting packet meant to be replanted or rejected. Several entered this edition (Chapters 6, 7, 10, 15). | Core (Atlas) |
 | **CoTerms** | *The whole tracked vocabulary.* All of CoCivium's CoTerms together; the full register is Appendix K. | Convention |
 | **CoTermable** | *Worth turning into a CoTerm.* In the Atlas, a concept or phrase suitable for making into a CoTerm; here, more narrowly, a name found in CoCivium's files without a definition yet (the long tail, Appendix K). | Candidate (Atlas) |
 | **CoSanity** | *Staying reconstructable as power grows.* The theme of the *AI CoSanity Laws* essay (an essay's title; its rules are not this book's CoLaws). | Concept |
@@ -2161,7 +2400,6 @@ L0 exact_source
 | **CoAllBloom+** | *A lens for blooming possibilities.* Named here only as a source (Notes, Ch. 16). | Candidate (Atlas) |
 | **CoStrawBe** | *A deliberately unfinished theory.* The working draft of CoTheoryAll+; named here only as a source (Notes). | Candidate (Atlas) |
 | **CoBeing+** | Being, as a CoTerm (name only in the Atlas). Named here only in the title of the CoPlanck field document (Ch. 7). | Possible (Atlas) |
-| **CoRelagram+** | *A diagram of relations with stated meaning.* Named here only as a source (Notes). | Core (Atlas) |
 
 # Appendix H. CoTerm map
 
@@ -2207,6 +2445,10 @@ L0 exact_source
 | **CoQuadraty** | Four strands that anchor one another; first: the three CoLaw candidates plus confluence | Ch19 | the tetrahedron (section 22.4); [INT] |
 | **Co-n-ads** | *n* vertices in general position anchoring an (*n* − 1)-dimensional frame; instances numbered (CoTrinity1, CoTrinity2, CoQuadraty1) | Ch19 | simplex geometry (section 22.4); [INT] |
 | **CoTime** | Keeping different kinds of time apart (typed time with a forecast ledger) | Ch18, Ch22 | CoAllPulseField R0 (Chapter 22); Ch. 13 |
+| **CoPentaty** | Five vertices fixing a four-dimensional frame | Ch19 | simplex geometry (section 22.4); [INT] |
+| **CoWatchers / futurecestors** | Those who may be watching, and waiting / ancestors from the future | Ch7, Int M | premise P2 (Chapter 7); [SPEC], asserted by nothing |
+| **CoWitnessed+** | Living as if the future is already watching | Ch10 | CoScendence (Chapter 10); [INT] |
+| **CoRelagram+ / CoOmniVersa** | A diagram of relations with stated meaning / the growing family of renderings of one idea | App B | CoPriMath (Chapter 3); the round-trip test, unrun |
 
 # Appendix I. How this book was made
 
@@ -2219,6 +2461,8 @@ It was written with Claude, ChatGPT, Gemini, Meta AI and other frontier models; 
 This edition restructures the book for readability, without changing any claim, label, forecast or test: a one-page Foreword; plain-prose chapters renumbered 1 to 24 in story order, with bridging sentences; and the notation, turtles, full forecast tables, label rules, the CoPriMath trial and the glyph interludes moved to Appendices A to F (the companion file MOVES.md lists every move). Cross-references below use the new numbering. DRAFT_R22 gives the leg tags, "time", confluence and echo one definition each (Chapter 22 now writes the domain of each leg and the arrow of time rather than redefining them), replaces Chapter 19's loose "chorus" with a named set of observers, states that the chorus count is an upper bound, relabels Chapter 4's turtle T2 as [HYP] (its collapse test is stated), and words the F2 to F5 summary rows as their chapters do. DRAFT_R21 restricts forecast F10 to matter-wave (whole-object position) superpositions, which a 2023 vibration-state cat state already exceeded in mass, and separates Chapter 16's superframe (a procedure) from Chapter 22's superframe core (what every vantage point agrees on), with smaller wording fixes. DRAFT_R20 corrects Chapter 22's definition of the superframe (it is what every vantage point agrees on, which is Aumann's common knowledge; agreement across the mixes alone is weaker), gives numeric failure conditions to the two hypotheses whose only tests were qualitative (Chapter 5's over-relativising test and Chapter 10's bearability test), and aligns T7's wording with its failure condition. DRAFT_R19 applies the [INT] rule to the seven turtle claims that still used [INT] for a claim about the world (now [HYP] with a named test, or [SPEC]), keeps the book's turtle numbers apart from the T-numbered test predictions, states that qualitative tests cannot by themselves settle a claim, adds a lapse clause to PRED 2(a), and marks the F2 status as resting on a secondary figure. DRAFT_R18 defines [INT] (a reading, never a way to excuse a claim about the world from a test), relabels as [SPEC] the two untested world claims DRAFT_R17 had moved to [INT] (the confluence geometry's checkable reading, and AI shifting power), says in Chapter 22 which world-touching claims are untestable, and adds the December 2026 ForecastBench status to F13. DRAFT_R17 gives a stated test to, or relabels, the four [HYP] claims that had no test (the goodbad asymmetry, the norm/need separation, the confluence geometry, and AI shifting power), adds the Keeping Door's safety-warning limit from the CoTerm Atlas, and refreshes the F1 and F2 status figures. DRAFT_R16 keeps the [SPEC] label for ideas that cannot yet fail and relabels as [HYP] the ideas the book tests (CoPlanck, the invariance heuristic, the goodbad proposal, the emergent and modified quantum programmes, the CoPriMath replacement claim), separates CoCyclic from its dark-energy forecast, gives every unlabelled test the same end-2031 clock and lapse rule as a [PRED], and updates the status of forecast F1. DRAFT_R15 repaired the falsifiability wording of two CoLaw candidates and two test predictions, and the stated status of forecast F2. DRAFT_R14 aligned the book with CoCivium's CoTerm Atlas R0 (one definition of CoScendence with its three facets, "echo" kept apart from CoEcho+, Atlas plain twins in the Glossary and CoTerm map) and gave every conditional prediction a run-by date. DRAFT_R13 added **CoTheoryAll+**: Chapters 15, 16 and 22, three CoLaw candidates and "CoPriMath on trial". Chapter 22 is written in an imagined future voice as a labelled thought experiment ("speculative self-extrapolation"); no future mind wrote it, and its claims carry the same labels and tests as the rest of the book. The physics, cognitive science, mathematics and forecasting figures in these parts were checked against published sources in December 2026 (see the Notes).
 
 The paragraph above describes living edition 2 (Christmas 2026; its own pages said "edition 1"), which gave the book its human-first structure: a one-page Foreword, chapters in story order, appendices after. Living edition 3 (Christmas 2026) adds one short section at the end of Chapter 19, at the steward's suggestion, reading the three CoLaw candidates as a CoTrinity and, with Somerville's CoLaw, a CoQuadraty [INT], with glossary and CoTerm-map entries; no other claim, label, forecast or test changed. A later revision of edition 3 (Christmas 2026), at the steward's request, calls the book's own candidate laws **CoLaws** (scoped, testable, mortal, consented to and shared; Chapter 19), checks by script that the Glossary covers every CoTerm the book uses, and adds Appendix K, the full CoTerm register, generated by script from the CoTerm Atlas R0; again no claim, label, forecast or test changed.
+
+Living edition 4 (Christmas 2026) is the first **editorial pass**: the book was read as a book rather than as a register. A script counted the words of prose under every heading, and each thin one was either deepened with substance or merged into its neighbour; Chapter 21, which had five headings and little under them, was rewritten at about twice the length, and Chapter 15's opening was merged into one. Chapters gained openings that are scenes or questions rather than summaries, and a few fireside devices (a saying, a parable, an aside) where they land a point. The CoVerse interlude gained three stanzas and is marked as not locked. Each CoLaw gained a short form meant to be carried without the book (*fit is a hint, not a proof*; *every norm dies*; *theories fall, structure stays*; *new minds, bigger maps*), and Chapter 19 gained a candidate fifth, **Margulis's CoLaw of CoEvolution** (*all things co-evolve; some loops close*), whose strong form is labelled [SPEC], whose weak form is already established [EST], and whose one narrower hypothesis (that a self-sustaining coupling stays put) carries a dated test (T19) with a falsifier and the end-2031 lapse rule, and which is then turned, with the other four, on the CoLaws themselves. Four seeds from CoCivium's December 2026 sessions with Meta AI were woven in, labelled and credited: the laser-splash image (Chapter 6), **CoWatchers** and **futurecestors** under the P2 guard (Chapter 7), **CoWitnessed+** (Chapter 10), and the observer-capability reading of CoPlanck+ (Chapter 15), which is [SPEC] because nothing could yet come out against it. Appendix B gained a short passage on **CoRelagrams**, with two CoLaws drawn as both notation and diagram, and the name **CoOmniVersa** for the family of renderings. No ID, label, forecast, test or privacy rule was changed; T19 is the only new ID, and it was rewritten twice during the pass, because the first version turned out to have already come true, and a site-free second version risked the same (the first *Wolbachia* sites passed ten years in 2021); it is now tied to one named site whose ten-year mark falls in 2029. A settled fact dressed as a forecast is the error this book exists to avoid. The review also caught that the *Wolbachia* case is a self-sustaining coupling, not a closed loop in the CoLaw's own sense, and the chapter now says so. The sources newly cited in this edition (the CoLaw namesakes, endosymbiosis, and the *Wolbachia* surveillance that T19 rests on) are standard references; the *Wolbachia* figures were checked against the published monitoring paper, and a reader who checks the rest and finds an error will be credited.
 
 It is read and edited by its human steward, rick Ballard, who remains responsible for what it says. It was checked by AI reviewers, including emulated review panels. By the book's own CoLaw of Confluence, that checking is a weak signal, not a pass (see Chapter 23, item 4). Where it touches real physics, mathematics, psychology, economics or history, claims were checked against published sources, listed below; any error that remains is ours.
 
@@ -2261,6 +2505,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - Ladyman, J. "Structural Realism", *Stanford Encyclopedia of Philosophy*. Background.
 
 **Chapter 6**
+- The laser-splash image (added in living edition 4): CoCivium, *CoSeed pack "All Being"* (25 December 2026), with Meta AI. A picture, not an argument.
 - Planck length and minimal-length arguments: Fermilab, "Planck length, minimal length?" (Fermilab Today, 1 November 2013), https://fnal.gov/pub/today/archive/archive_2013/today13-11-01_NutshellReadMore.html ; Mead, C. A. "Possible connection between gravitation and fundamental length", *Physical Review* 135, B849 (1964); Hossenfelder, S. "Minimal length scale scenarios for quantum gravity", *Living Reviews in Relativity* 16, 2 (2013), https://arxiv.org/abs/1203.6191 .
 - Spekkens, R. W. "Evidence for the epistemic view of quantum states: A toy theory", *Physical Review A* 75, 032110 (2007); arXiv version titled "In defense of the epistemic view of quantum states: a toy theory", https://arxiv.org/abs/quant-ph/0401052 .
 - Pusey, M. F., Barrett, J. & Rudolph, T. "On the reality of the quantum state", *Nature Physics* 8, 475–478 (2012), doi:10.1038/nphys2309, https://arxiv.org/abs/1111.3328 .
@@ -2271,6 +2516,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - CHSH bound and Tsirelson's bound (2√2): Clauser, Horne, Shimony & Holt, *Physical Review Letters* 23, 880 (1969); Cirel'son, B. S., *Letters in Mathematical Physics* 4, 93 (1980).
 
 **Chapter 7**
+- CoWatchers and futurecestors (added in living edition 4): CoCivium, *CoSeed pack "All Being"* (25 December 2026), drafted in sessions with Meta AI, which is credited with the formulations. Seeds, not findings; premise P2 applies.
 - Tegmark, M. "Importance of quantum decoherence in brain processes", *Physical Review E* 61, 4194 (2000), https://arxiv.org/abs/quant-ph/9907009 .
 - Hameroff, S. & Penrose, R. "Consciousness in the universe: a review of the 'Orch OR' theory", *Physics of Life Reviews* 11, 39–78 (2014).
 
@@ -2285,6 +2531,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - Kahneman, D. & Tversky, A. "Prospect theory", *Econometrica* 47, 263–291 (1979).
 
 **Chapter 10**
+- CoWitnessed+ (added in living edition 4): CoCivium, *CoSeed pack "All Being"* (25 December 2026), drafted in sessions with Meta AI, which is credited with the formulation. A reading, not a finding.
 - Clark, A. & Chalmers, D. "The extended mind", *Analysis* 58, 7–19 (1998). Background.
 
 **Chapter 11**
@@ -2297,6 +2544,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - DESI Collaboration, "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints" (2025), https://arxiv.org/abs/2503.14738 : evolving dark energy preferred at 3.1σ (DESI BAO + CMB) and 2.8–4.2σ when supernova samples are included.
 
 **Chapter 15** (checked December 2026)
+- The observer-capability reading of CoPlanck+ ("observer capability first, mathematics second"), and the seed that synthkind may model quantum physics without being of it (both added in living edition 4, both [SPEC]): CoCivium, *CoSeed pack "All Being"* (25 December 2026), with Meta AI.
 - CoCivium, *CoTheoryAll+ working draft (CoStrawBe R0)*, public repository README: lead tenet "Maybe reality isn't quantum. Maybe we are." and the six-step challenge path. CoCivium, *CoSubstrateField R0*: rail FUNDAMENTALLY_QUANTUM_NE_OPERATIONALLY_QUANTUM.
 - Electron magnetic moment to 0.13 parts per trillion: Fan, X. et al., *Physical Review Letters* 130, 071801 (2023); summary and the 5.5σ fine-structure-constant tension: APS *Physics* 16, 22 (2023), https://physics.aps.org/articles/v16/22 .
 - Loophole-free Bell tests: Hensen, B. et al., *Nature* 526, 682 (2015), S = 2.42 ± 0.20, 245 trials, p = 0.039, https://arxiv.org/abs/1508.05949 ; Giustina, M. et al., *PRL* 115, 250401 (2015), p ≤ 3.74 × 10⁻³¹ (11.5σ); Shalm, L. K. et al., *PRL* 115, 250402 (2015), smallest p 5.9 × 10⁻⁹, adjusted 2.3 × 10⁻⁷, https://arxiv.org/abs/1511.03189 .
@@ -2315,6 +2563,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - Rao, R. P. N. & Ballard, D. H., *Nature Neuroscience* 2, 79 (1999). Friston, K., *Nature Reviews Neuroscience* 11, 127 (2010). Clark, A., "Whatever next?", *Behavioral and Brain Sciences* 36, 181 (2013). Seth, A. *Being You* (2021).
 - Eagleman, D. M. & Sejnowski, T. J., *Science* 287, 2036 (2000). Geldard, F. A. & Sherrick, C. E., *Science* 178, 178 (1972). Dennett, D. C. *Consciousness Explained* (1991). Dehaene, S. & Changeux, J.-P., *Neuron* 70, 200 (2011).
 - Bartlett, F. C. *Remembering* (1932). Loftus, E. F. & Palmer, J. C., *Journal of Verbal Learning and Verbal Behavior* 13, 585 (1974). Nader, K., Schafe, G. E. & LeDoux, J. E., *Nature* 406, 722 (2000).
+- Simons, D. J. & Chabris, C. F., "Gorillas in our midst: sustained inattentional blindness for dynamic events", *Perception* 28, 1059 (1999).
 - Gazzaniga, M. S. *The Social Brain* (1985) and later work on the interpreter. Johansson, P. et al., *Science* 310, 116 (2005). Asch, S. E., *Psychological Monographs* 70 (1956). Echterhoff, G., Higgins, E. T. & Levine, J. M., *Perspectives on Psychological Science* 4, 496 (2009). Simons, D. J. & Chabris, C. F., *Perception* 28, 1059 (1999).
 - Poplin, R. et al., *Nature Biomedical Engineering* 2, 158 (2018): sex from retinal photographs, AUC 0.97, https://arxiv.org/abs/1708.09843 . Nobel Prize in Chemistry 2024 (Baker; Hassabis and Jumper), https://www.nobelprize.org/prizes/chemistry/2024/press-release/ .
 - Geirhos, R. et al., "Shortcut learning in deep neural networks", *Nature Machine Intelligence* 2, 665 (2020); Geirhos, R. et al., "Beyond accuracy: quantifying trial-by-trial behaviour of CNNs and humans by measuring error consistency", NeurIPS 2020, https://arxiv.org/abs/2006.16736 . Szegedy, C. et al., "Intriguing properties of neural networks", ICLR 2014.
@@ -2324,6 +2573,9 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 
 **Chapters 17 to 19 (the CoLaw candidates) and Appendix E (CoPriMath on trial)**
 - CoCivium, *The Order of Collapsing Norms* (free book, draft December 2026).
+- The namesakes. Martineau, H. *How to Observe Morals and Manners* (1838) and *Society in America* (1837); her condensed translation, *The Positive Philosophy of Auguste Comte* (1853). Poincaré, H. *La Science et l'Hypothèse* (1902), on the relations between objects as what a theory keeps. Uexküll, J. von, *Umwelt und Innenwelt der Tiere* (1909) and "A Stroll Through the Worlds of Animals and Men" (1934), on the *Umwelt*. Background, and the readings are ours.
+- Margulis's CoLaw of CoEvolution (added in living edition 4). Sagan, L. [Margulis], "On the origin of mitosing cells", *Journal of Theoretical Biology* 14, 225–274 (1967), reportedly submitted to at least fifteen journals before publication (Arizona State University Embryo Project Encyclopedia, https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan ); Margulis, L. *Origin of Eukaryotic Cells* (Yale, 1970) and *Symbiosis in Cell Evolution* (1981), which added the molecular data. Obligate symbiosis as a closed loop: Shigenobu, S. et al., *Nature* 407, 81 (2000), on the reduced genome of *Buchnera aphidicola*; background.
+- T19, *Wolbachia* surveillance: Anders, K. L. et al., "Long-term durability and public health impact of city-wide wMel *Wolbachia* mosquito releases in Niterói, Brazil, during a dengue epidemic surge", *Tropical Medicine and Infectious Disease* 10(9), 237 (2025), https://pmc.ncbi.nlm.nih.gov/articles/PMC12474452/ : releases in zones 1 to 4 completed in 2019, wMel in 97–100% of mosquitoes sampled in each zone in monitoring in July to October 2023, notified dengue incidence 88.8% (95% CI 77.9–94.4) below the 2007–2016 baseline after releases were completed. Checked December 2026. Earlier establishment in wild populations: Hoffmann, A. A. et al., *Nature* 476, 454 (2011); Cairns stability (above 0.93 in release suburbs in 2018): Ross, P. A. et al., "A decade of stability for wMel *Wolbachia* in natural *Aedes aegypti* populations", *PLoS Pathogens* 18(2), e1010256 (2022), https://doi.org/10.1371/journal.ppat.1010256 ; the AWED randomised trial: Utarini, A. et al., *New England Journal of Medicine* 384, 2177 (2021); background.
 - Centola, D. et al., "Experimental evidence for tipping points in social convention", *Science* 360, 1116 (2018), https://www.sciencedaily.com/releases/2018/06/180607141009.htm . Finnemore, M. & Sikkink, K., *International Organization* 52, 887 (1998). Lorenz-Spreen, P. et al., "Accelerating dynamics of collective attention", *Nature Communications* 10, 1759 (2019), https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266 . Brown, D. E. *Human Universals* (1991); list at https://condor.depaul.edu/mfiddler/hyphen/humunivers.htm .
 - Laudan, L., "A confutation of convergent realism", *Philosophy of Science* 48, 19 (1981). Worrall, J., "Structural realism: the best of both worlds?", *Dialectica* 43, 99 (1989). Einstein on thermodynamics: "Autobiographical Notes", in Schilpp (ed.), *Albert Einstein: Philosopher-Scientist* (1949).
 - Galileo, *Sidereus Nuncius* (1610). Griffin, D. R., *Listening in the Dark* (1958), on echolocation. Nagel, T., "What is it like to be a bat?", *Philosophical Review* 83, 435 (1974). Davies, A. et al., "Advancing mathematics by guiding human intuition with AI", *Nature* 600, 70 (2021), https://pubmed.ncbi.nlm.nih.gov/34853458/ . Elhage, N. et al., "Toy models of superposition" (2022), https://arxiv.org/abs/2209.10652 . Silver, D. et al., *Nature* 529, 484 (2016) (AlphaGo) and *Nature* 550, 354 (2017) (AlphaGo Zero).
@@ -2333,6 +2585,9 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 **Chapter 20**
 - Ostrom, E. *Governing the Commons: The Evolution of Institutions for Collective Action* (1990); Nobel Memorial Prize in Economic Sciences 2009.
 - World Trade Organization, *Global Trade Outlook and Statistics* (April 2024): world merchandise trade volume fell 1.2% in 2023, https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf ; WTO press release 876 (31 March 2021): merchandise trade volume fell 5.3% in 2020. Nasdaq-100: fell roughly a third from its November 2021 peak to its late-2022 low (background; any index-history source).
+
+**Appendix B (CoRelagrams)**
+- CoCivium, *CoRelagram+ chapter architecture* (15 December 2026), with the research lineage at github.com/CoCivium: nodes, typed relations, direction, scope, temporal validity, evidence, uncertainty and authority; "visual adjacency is not causation"; renderings record their losses; no canonical graphical calculus or executable semantics is claimed. **CoOmniVersa** is named in CoCivium's files only as a variant of CoOmni+; the plain twin in the Glossary is new in this edition.
 
 **Chapter 22**
 - CoCivium, *The Golden Braid, manuscript passage R1* (LastPhD, 14 December 2026); *GDSIDE CoPriMath GSLoop R0* (CoGoldenBraid+); *CoAllPulseField / CoTime+ R0* (typed time, epistemic classes, calibration dispositions); *Intelligent Aliens* chapter drafts 04 and 14 and *CoRelagrams*; *CoMythOps public mascot ecology R0*.
@@ -2355,6 +2610,8 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 **Counts.** 444 curated CoTerms: 113 core, 183 candidate, 148 possible. Beyond them are 13,110 CoTermables, counted at the end of this appendix.
 
 ## Core CoTerms (113)
+
+Used in a CoCivium book manuscript or a reader-facing public text. These are the terms a reader may actually meet.
 
 ### Core: civic & commons (27)
 
@@ -2494,6 +2751,8 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - **CoWorkFabric** · *the system that schedules and routes many small jobs*. The work-orchestration layer for compiling, deduplicating, routing, scheduling, backpressuring and fanning in many bounded work items.
 
 ## Candidate CoTerms (183)
+
+Defined in CoCivium's docs or notes, but not yet used in a book or any reader-facing text. A term can sit here for a long time, and many should stay here.
 
 ### Candidate: civic & commons (12)
 
@@ -2710,6 +2969,8 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 
 ## Possible CoTerms (148)
 
+Mentioned or coined once, or forged as a name with a prompt and nothing else. A name without a meaning is a bill, not an asset: this is the list of debts.
+
 ### Possible: civic & commons (19)
 
 - **CoBelong+** · *belong (name only)*. CoTermForge candidate in family CoSocial: name and prompt only, no definition yet ("What does CoBelong distinguish within CoSocial?").
@@ -2907,6 +3168,19 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 | unsorted | 131 | 8,124 | 8,255 |
 | **All** | **311** | **12,799** | **13,110** |
 
+## New in edition 4, not yet in the Atlas
+
+Six terms this edition uses are not curated in the Atlas R0, so they are listed here for the Atlas R1 and marked in the Glossary. Status is this book's, not the Atlas's.
+
+- **Margulis's CoLaw of CoEvolution** · *things that persist together change each other; some of those loops close*. Candidate fifth CoLaw (Chapter 19). Strong form [SPEC]; weak form (some loops close) [EST]; one narrower hypothesis, that a self-sustaining coupling stays put, [HYP] with test T19.
+- **CoPentaty** · *five vertices fixing a four-dimensional frame*. The Co-n-ad that follows the CoQuadraty if the fifth CoLaw stands. [INT]
+- **CoWatchers** · *those who may be watching, and waiting*. [SPEC]; premise P2 of Chapter 7 forbids inferring that any exist.
+- **Futurecestors** · *ancestors from the future*. [SPEC]
+- **CoWitnessed+** · *living as if the future is already watching*. A proposed further phase of CoScendence. [INT]
+- **CoOmniVersa** · *the growing family of ways one idea can be rendered: notation, diagram, prose, verse, code, and more*. [INT] The Atlas lists the name only, as a variant of CoOmni+; the plain twin here is new.
+
+CoWatchers, futurecestors and CoWitnessed+ were drafted in CoCivium's December 2026 sessions with Meta AI, which is credited with their formulations (Appendix J). Margulis's CoLaw of CoEvolution and CoPentaty extend CoCivium's CoLaws seed in this edition (Chapter 19). CoOmniVersa is rick Ballard's, given its plain twin here.
+
 ## Conflicts flagged in the Atlas
 
 The Atlas flags 30 conflicts: terms with competing meanings, spellings or near-namesakes. The 15 below touch CoTerms used in this book. The steward has since settled one of them, **IA = Intelligent Alien**, and one abbreviation the Atlas does not flag: **OE = operating environment** (used once, in the Notes).
@@ -2927,4 +3201,4 @@ The Atlas flags 30 conflicts: terms with competing meanings, spellings or near-n
 - **CoStonk**: Book: "trading is a form of sharing". Trove: "pay forward and backward to dead witnesses; nobody rents access to sentience". Same idea; the book omits the backward payments.
 - **CoEcho+**: Collides with Echo (named failure: agreement from one hidden source). Consider a different name.
 
-*End of living edition 3, Christmas 2026.*
+*End of living edition 4, Christmas 2026.*
