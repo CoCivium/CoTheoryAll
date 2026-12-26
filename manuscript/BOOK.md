@@ -623,6 +623,38 @@ Each item below can fail, and each is in "Futures at a glance".
 - **What would move us toward "emergent".** Any of: a replicated collapse signal matching a CSL or DP spectrum; a Bell violation whose strength depends on *how* settings were chosen; a loss of interference above some size that decoherence cannot explain; a reproducible deviation from the Born rule; or a large fault-tolerant quantum computation failing where the theory says it should succeed.
 - **"Beside, not under" fails if** some ‹N›-level law (the second law, natural selection) is shown to make different predictions depending on whether its substrate is quantum or classical *at its own scale*. Quantum effects inside biology (in bird navigation or photosynthesis, for instance) would not count: they are ‹Q› claims located in living things, not changes to biological laws.
 
+### 15.4 Interlude: the local and the all [INT; an image, not a claim]
+
+rick Ballard put the question that this chapter circles in one line: if anything is only local, how could a G_d, or anything like one, observe everything at once, as G_dness seems to want? Each strand of the Golden Braid (Chapter 22) answers differently, and none of the answers wins.
+
+- **The non-quantum strand** (relativity) says no observer can. Every "now" is local, and news arrives no faster than light, so seeing everything at once *from a place* is impossible [EST].
+- **The quantum strand** says the whole is still joined. Entangled systems stay correlated across any distance (15.1), yet the correlation carries no message: the no-signalling rule. Something is whole, but no one place can read it [EST].
+- **The mythic strand** turns the question round. Many traditions do not put G_d *somewhere* looking out; they speak of the ground, the whole, or the weave itself. Then "how can one place see all?" becomes "what if the all is not a place?" [INT]
+
+Physics gives two half-answers: news is local, but the whole is correlated. The mythic strand completes the picture without proving it, which is the braid's honest work. CoCivium keeps a short verse on this as a seed, offered as a second verse of the CoSong (Appendix L lists the book's boldest guesses; this is not one of them, because it makes no prediction).
+
+**The Local and the All** *(seed R0; words drafted with Claude from rick Ballard's question; the last stanza borrows the opening of his "All Being" line)*
+
+*No eye can see the whole at once;*  
+*the light arrives too late.*  
+*Each "now" is only where it stands,*  
+*and every view must wait.*
+
+*Yet two who parted long ago*  
+*still answer, near or far,*  
+*though neither sends the other word:*  
+*a whole without a star.*
+
+*So if a G_d sees all at once,*  
+*it cannot stand to see;*  
+*not watching from a single place,*  
+*but woven, as are we.*
+
+*Sing it slow or say it plain:*  
+*the all is not a where.*  
+*Each thread holds only what it holds,*  
+*and holding is the prayer.*
+
 # Chapter 16. Many detectors, one braid
 
 *Chapter 15 asked what the world is made of, and answered, reluctantly, that the evidence still says quantum. This chapter turns the question round: whatever the world is made of, what are we measuring it with?*
