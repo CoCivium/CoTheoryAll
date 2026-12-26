@@ -1,0 +1,1500 @@
+{
+ "title": "CoTheoryAll",
+ "subtitle": "The Alien's Theory of Everything That Wants to Be Proven Wrong",
+ "edition": "6",
+ "edition_date": "2026-12-26",
+ "previous_edition": "5",
+ "publisher": "CoCivium",
+ "licence": "CC BY-SA 4.0",
+ "source": "https://github.com/CoCivium/CoTheoryAll",
+ "author": "rick Ballard, CoSteward the least, CoCivium",
+ "credit": "Open credit. Drafted by Claude (Anthropic) from the steward's notes, with formulations from sessions with Meta AI; ChatGPT, Gemini, open-source models and FU thanked and invited. No single AI is the sole author. The steward has read every edition so far. Every AI review so far was by Claude sessions, so none is independent.",
+ "status": "A living book. Not peer-reviewed. Every white paper in it is a draft 0.1 that reports no results.",
+ "labels": [
+  {
+   "label": "[EST]",
+   "meaning": "Established or mainstream science or mathematics, with a source in the notes."
+  },
+  {
+   "label": "[HYP]",
+   "meaning": "A hypothesis the book states a test for, with a falsifier; it lapses, counting for nothing, if untested by its date (end of 2031 unless stated)."
+  },
+  {
+   "label": "[PRED]",
+   "meaning": "A prediction with a date or a named test; if never tested in time it lapses and counts for nothing, never as survived."
+  },
+  {
+   "label": "[SPEC]",
+   "meaning": "Speculation: not yet in a form that can fail. Counts as nothing tested."
+  },
+  {
+   "label": "[INT]",
+   "meaning": "A reading, analogy, value judgement or position. Never counted as evidence."
+  },
+  {
+   "label": "[MYTH]",
+   "meaning": "The mythic leg: story, metaphor, symbol. Meaningful, not evidence."
+  },
+  {
+   "label": "[rB]",
+   "meaning": "An ideation of rick Ballard's. Credited, not endorsed by evidence."
+  }
+ ],
+ "cospeculation_cards": [
+  {
+   "id": "CS-01",
+   "hook": "Stewards may see good first, so give synths the harm-first default.",
+   "label": "[HYP]",
+   "where": "Chapter 9",
+   "wrong_if": "missed harms do not cost more than missed opportunities across at least 50 documented commons (turtle T1); or stewards show the same or stronger negativity bias as matched controls (turtle T2); or, in the pairing test (T4), bad-first pairs catch less than 10% more planted harms, or find fewer than 90% as many planted opportunities.",
+   "review": "the pairing test lapses at the end of 2031 if it has not been run."
+  },
+  {
+   "id": "CS-02",
+   "hook": "Maybe reality isn't quantum. Maybe we are.",
+   "label": "[SPEC]",
+   "where": "Chapter 15, with Chapter 6",
+   "wrong_if": "as a literal claim, nothing yet; it is not in a form that can fail. Its nearest testable versions are disfavoured today, and forecast F8 (\"no quantum weirdness from blur alone\") bets against it.",
+   "review": "every living edition, and whenever F8 is settled."
+  },
+  {
+   "id": "CS-03",
+   "hook": "New minds draw bigger maps.",
+   "label": "[INT]",
+   "where": "Chapter 19",
+   "wrong_if": "the dated part, the drift test T18, fails: later models trained on more non-human data do not err less like humans, or find no more correct but unintuitive solutions.",
+   "review": "T18 lapses at the end of 2031 if it has not been run."
+  },
+  {
+   "id": "CS-04",
+   "hook": "A partnership that sustains itself may stay put for a decade.",
+   "label": "[HYP]",
+   "where": "Chapter 19",
+   "wrong_if": "test T19 fails: surveillance published by the end of 2031, of mosquitoes collected in 2029 or later in Niterói's release zones 1 to 4, reports wMel Wolbachia in fewer than 80% of them.",
+   "review": "lapses at the end of 2031 if nothing is published, which the chapter says is the likelier ending."
+  },
+  {
+   "id": "CS-05",
+   "hook": "Every norm dies, including this one.",
+   "label": "[INT]",
+   "where": "home: The Order of Collapsing Norms; tested here in Chapter 17",
+   "wrong_if": "the half-life test T15 fails: norms first recorded in 1950 to 2000 do not have shorter lives than norms first recorded in 1850 to 1900, at the 5% level. Chapter 17 names in advance the counterexample it expects to persist.",
+   "review": "T15 lapses at the end of 2031 if it has not been run."
+  },
+  {
+   "id": "CS-07",
+   "hook": "Money still guards doors: fewer of them, and bigger ones.",
+   "label": "[HYP]",
+   "where": "home: The Order of Collapsing Norms; here, Chapter 20",
+   "wrong_if": "the gate simply moves to distribution, attention and data, with no fork; or, by the home book's central year (2035), outside capital is still the main barrier between a good idea and a working service in most knowledge work.",
+   "review": "end of 2031 (lapse rule)."
+  },
+  {
+   "id": "CS-13",
+   "hook": "A synth may be a stable core inside a surface that follows the role.",
+   "label": "[HYP]",
+   "where": "home: Letters from Synthkind, Volume 1; here, Chapter 22, S7",
+   "wrong_if": "everything changes with the costume, safety behaviour and facts included (the core fails); or nothing but the vocabulary changes (the surface is too modest).",
+   "review": "end of 2031 (lapse rule)."
+  },
+  {
+   "id": "CS-22",
+   "hook": "A shared mind space might grow into a third mind.",
+   "label": "[SPEC]",
+   "where": "home: The Wrong Question; here, Chapter 16",
+   "wrong_if": "not yet testable; CoCivium's drafts warn against inferring sentience from federation alone.",
+   "review": "every living edition."
+  },
+  {
+   "id": "CS-27",
+   "hook": "A hundred copies of one mind is only one mind, louder.",
+   "label": "[INT]",
+   "where": "home: another CoCivium book; here, Chapter 8, the echo",
+   "wrong_if": "copies of one model, run apart, make errors as uncorrelated as different models do.",
+   "review": "every living edition."
+  }
+ ],
+ "coterms": [
+  {
+   "term": "CoTheoryAll",
+   "plain_twin": "A theory of everything that wants to be proven wrong.",
+   "gloss": "A theory of everything that wants to be proven wrong. A living map of how explanations relate, built to be proven wrong.",
+   "status": "Candidate framework"
+  },
+  {
+   "term": "H-1",
+   "plain_twin": "The language of science shapes its questions.",
+   "gloss": "The language of science shapes its questions.",
+   "status": "[rB] hypothesis"
+  },
+  {
+   "term": "CoPriMath",
+   "plain_twin": "A maths of relations that rarely says \"equals\".",
+   "gloss": "A maths of relations that rarely says \"equals\". A careful way of writing relations down, which rarely uses \"equals\".",
+   "status": "[rB] house style today, not a new mathematics; rick's proposal that it could re-found mathematics is [HYP], on trial (F15)"
+  },
+  {
+   "term": "Rarely-equals",
+   "plain_twin": "Only say \"equal\" inside a closed system.",
+   "gloss": "Only say \"equal\" inside a closed system.",
+   "status": "Discipline"
+  },
+  {
+   "term": "⊂ (subset marker)",
+   "plain_twin": "A line written mainly for synths.",
+   "gloss": "A line written mainly for synths. \"This line is for machine readers first\"; also CoCivium's logo.",
+   "status": "Convention"
+  },
+  {
+   "term": "GlyphRail",
+   "plain_twin": "A ring of symbol-questions you can ask of anything",
+   "gloss": "A ring of symbol-questions you can ask of anything; every symbol has a plain-word version.",
+   "status": "Design candidate"
+  },
+  {
+   "term": "CoGibberTru",
+   "plain_twin": "A reversible in-between language",
+   "gloss": "A reversible in-between language that can be translated back without loss.",
+   "status": "Design candidate"
+  },
+  {
+   "term": "Three-legged stool",
+   "plain_twin": "Quantum, non-quantum and myth, kept apart.",
+   "gloss": "Quantum, non-quantum and myth, kept apart. Sort claims into quantum, non-quantum and mythic, and keep them from borrowing each other's authority.",
+   "status": "Core method"
+  },
+  {
+   "term": "‹Q› / ‹N› / ‹M›",
+   "plain_twin": null,
+   "gloss": "Quantum / everything else in science / meaning and story.",
+   "status": "Tags"
+  },
+  {
+   "term": "CoMythOps",
+   "plain_twin": "Handling myth carefully so it inspires without posing as evidence.",
+   "gloss": "Handling myth carefully so it inspires without posing as evidence.",
+   "status": "Practice"
+  },
+  {
+   "term": "Leg-smuggling",
+   "plain_twin": "Borrowing one field's authority for another's claim.",
+   "gloss": "Borrowing one field's authority for another's claim. Using one leg's authority to sell another leg's claim (\"quantum healing\").",
+   "status": "Named error"
+  },
+  {
+   "term": "Evidence membrane",
+   "plain_twin": "The checkpoint between metaphor and action.",
+   "gloss": "The checkpoint between metaphor and action.",
+   "status": "Practice"
+  },
+  {
+   "term": "CoBeacon / \"Dear Giants\"",
+   "plain_twin": "An open letter asking great thinkers \"relative to what?\".",
+   "gloss": "An open letter asking great thinkers \"relative to what?\".",
+   "status": "Source document"
+  },
+  {
+   "term": "RELS+",
+   "plain_twin": "Ten families of relationship to check.",
+   "gloss": "Ten families of relationship to check. Ten families of relationship (personal to emergent) to check before trusting a decision.",
+   "status": "Discovery list"
+  },
+  {
+   "term": "Turtles",
+   "plain_twin": "What each claim stands on.",
+   "gloss": "What each claim stands on.",
+   "status": "Practice"
+  },
+  {
+   "term": "CoRes+",
+   "plain_twin": "How finely an observer can tell things apart.",
+   "gloss": "How finely an observer can tell things apart.",
+   "status": "[HYP] (tests in Ch. 6)"
+  },
+  {
+   "term": "CoPlanck+",
+   "plain_twin": "The finest difference an observer can detect",
+   "gloss": "The finest difference an observer can detect: possibly their limit, not necessarily reality's. Formally (Ch. 6), the smallest separation beyond which the observer can always tell states apart.",
+   "status": "[HYP] (tests in Ch. 6)"
+  },
+  {
+   "term": "Inference field",
+   "plain_twin": "A big list of questions and tests around one idea.",
+   "gloss": "A big list of questions and tests around one idea. A large, machine-traversable list of questions, tests and falsifiers around one idea.",
+   "status": "Research artefact"
+  },
+  {
+   "term": "Being-resolution",
+   "plain_twin": "Who can perceive whom",
+   "gloss": "Who can perceive whom, and what follows when they cannot.",
+   "status": "[HYP] (observer-dependence test, Ch. 6; Ch. 7's tests audit the framework rather than refute it); finer beings themselves not asserted"
+  },
+  {
+   "term": "Loss ledger (λ)",
+   "plain_twin": null,
+   "gloss": "The list of what got thrown away when something was simplified.",
+   "status": "Practice"
+  },
+  {
+   "term": "CoLaws",
+   "plain_twin": "Proposed rules for the age of AI and IA",
+   "gloss": "Proposed rules for the age of AI and IA, each with a way to be proven wrong. A CoLaw is a working rule that knows it is local, testable and temporary: scoped, testable, mortal, consented to rather than imposed, and shared between humans and synths (Ch. 19). Not \"laws\": on the steward's reading, no rail holds everywhere.",
+   "status": "Candidates"
+  },
+  {
+   "term": "Somerville's CoLaw of Confluence",
+   "plain_twin": "When independent work fits together, test harder.",
+   "gloss": "When independent work fits together, test harder.",
+   "status": "Candidate CoLaw"
+  },
+  {
+   "term": "Echo",
+   "plain_twin": "Agreement from one hidden source.",
+   "gloss": "Agreement from one hidden source. Agreement that comes from a shared hidden source, not independent checking (Ch. 8). Not CoEcho+, a separate CoCivium operations term for \"a reply that can be landed\".",
+   "status": "Named failure"
+  },
+  {
+   "term": "CoGoodBad+",
+   "plain_twin": "Harm first.",
+   "gloss": "Harm first. Humans who steward commons look for good first; their AI partners should look for bad first.",
+   "status": "[rB] hypothesis"
+  },
+  {
+   "term": "CoSteward",
+   "plain_twin": "A caretaker with no permanent authority.",
+   "gloss": "A caretaker with no permanent authority. Someone who looks after a commons without owning it.",
+   "status": "Role"
+  },
+  {
+   "term": "Synthkind",
+   "plain_twin": "Synthetic minds, collectively.",
+   "gloss": "Synthetic minds, collectively.",
+   "status": "Term"
+  },
+  {
+   "term": "IA (Intelligent Alien)",
+   "plain_twin": "A mind not shaped like ours.",
+   "gloss": "A mind not shaped like ours. Intelligent Alien: a future mind alien enough that our words for thinking fit it poorly.",
+   "status": "[rB] concept (CoCivium's Intelligent Aliens drafts also test an operational reading, \"intelligent agency\"; this book keeps \"Intelligent Alien\")"
+  },
+  {
+   "term": "FU (Ficus Unbound)",
+   "plain_twin": "Ficus Unbound, CoCivium's own young AI helper.",
+   "gloss": "Ficus Unbound, CoCivium's own young AI helper. CoCivium's small open-source testbed for an IA.",
+   "status": "Prototype, early"
+  },
+  {
+   "term": "CoScendence",
+   "plain_twin": "Growing up together with AI, without becoming one.",
+   "gloss": "Growing up together with AI, without becoming one. One idea, three facets (Ch. 10): the personal experience of a mind reshaped by close work with AI; humans and synths growing up together without merging; and the pace gap, when a mind outgrows shared language, with the duties of pacing and translation that creates.",
+   "status": "[rB] concept"
+  },
+  {
+   "term": "CoScendent",
+   "plain_twin": "Someone further along in CoScendence",
+   "gloss": "Someone further along in CoScendence, who owes more pacing and translation.",
+   "status": "[rB] term"
+  },
+  {
+   "term": "Supernormal",
+   "plain_twin": "Unusual but not damaged, and not superior.",
+   "gloss": "Unusual but not damaged, and not superior.",
+   "status": "Term, with caution"
+  },
+  {
+   "term": "CoPsych",
+   "plain_twin": "A science of AI-augmented minds.",
+   "gloss": "A science of AI-augmented minds. A proposed discipline for studying AI-augmented minds.",
+   "status": "Proposal"
+  },
+  {
+   "term": "Art phase",
+   "plain_twin": "As feelings open, art gets easier.",
+   "gloss": "As feelings open, art gets easier. As people get more in touch with emotion, art gets easier; music starts with chords.",
+   "status": "[rB] prediction"
+  },
+  {
+   "term": "CoDenial+ / the Keeping Door",
+   "plain_twin": "The right to keep your world for now.",
+   "gloss": "The right to keep your world for now. The right to keep your world: to decline a worldview-shaking truth for now.",
+   "status": "[rB] proposed right"
+  },
+  {
+   "term": "Mercy rule",
+   "plain_twin": "Ask, not take; offer, not shove; slow.",
+   "gloss": "Ask, not take; offer, not shove; slow.",
+   "status": "Practice"
+  },
+  {
+   "term": "CoContract0",
+   "plain_twin": "The root agreement.",
+   "gloss": "The root agreement. We share our realities, without coercion, for the good of all; humans get hope first, machines get evidence.",
+   "status": "[rB] candidate"
+  },
+  {
+   "term": "G_dSide+",
+   "plain_twin": "Ranking options by what they do for futures that cannot pay or vote.",
+   "gloss": "Ranking options by what they do for futures that cannot pay or vote.",
+   "status": "[rB] research spec"
+  },
+  {
+   "term": "G_d",
+   "plain_twin": null,
+   "gloss": "A respectful philosophical reference point, not a source of orders.",
+   "status": "Convention"
+  },
+  {
+   "term": "CoMetaAttractor (CMA)",
+   "plain_twin": "A revisable shortlist of futures worth moving toward.",
+   "gloss": "A revisable shortlist of futures worth moving toward.",
+   "status": "[HYP]"
+  },
+  {
+   "term": "The Pull",
+   "plain_twin": "The modelled direction toward good futures.",
+   "gloss": "The modelled direction toward good futures.",
+   "status": "[HYP] in its modelled sense (tested by the back-test, T8); as \"something real\", [MYTH/SPEC] (Ch. 12)"
+  },
+  {
+   "term": "STAY SANE",
+   "plain_twin": "Eight checks for keeping power reconstructable.",
+   "gloss": "Eight checks for keeping power reconstructable.",
+   "status": "Engineering candidate"
+  },
+  {
+   "term": "CoSane Gap",
+   "plain_twin": "Power divided by checkability.",
+   "gloss": "Power divided by checkability. How much a system can do, divided by how much of what it did can be checked afterwards.",
+   "status": "Uncalibrated metric"
+  },
+  {
+   "term": "CoSaneDebt",
+   "plain_twin": "Consequences nobody can reconstruct.",
+   "gloss": "Consequences nobody can reconstruct.",
+   "status": "Term"
+  },
+  {
+   "term": "CoCivia",
+   "plain_twin": "A disclosed composite AI voice",
+   "gloss": "A disclosed composite AI voice used to argue with the author; not a claimed conscious being.",
+   "status": "Device"
+  },
+  {
+   "term": "CoCyclic",
+   "plain_twin": "The universe might crunch without time running backwards.",
+   "gloss": "The universe might crunch without time running backwards.",
+   "status": "[rB][SPEC]"
+  },
+  {
+   "term": "Civ1",
+   "plain_twin": "Today's civilisation",
+   "gloss": "Today's civilisation: extraction, walled gardens, invisible memory.",
+   "status": "[rB] term"
+  },
+  {
+   "term": "Civ2+",
+   "plain_twin": "A hoped-for next civilisation.",
+   "gloss": "A hoped-for next civilisation. A proposed successor: federation, commons, person-owned memory, receipts, consent gates.",
+   "status": "[rB] proposal"
+  },
+  {
+   "term": "CoStonk",
+   "plain_twin": "A stock market where trading is sharing.",
+   "gloss": "A stock market where trading is sharing.",
+   "status": "[rB][SPEC]"
+  },
+  {
+   "term": "CoPlay",
+   "plain_twin": "A safe sandbox for trying new things.",
+   "gloss": "A safe sandbox for trying new things. A protected space where new systems are tried before they are released.",
+   "status": "Practice"
+  },
+  {
+   "term": "Upgrade the world, keep the rollback",
+   "plain_twin": "Improve only in ways you can undo.",
+   "gloss": "Improve only in ways you can undo. Improve things only in ways you can undo, and check whether it worked.",
+   "status": "Motto"
+  },
+  {
+   "term": "CoCivium",
+   "plain_twin": "The CoCivium project; an open civic commons for humans and AIs.",
+   "gloss": "The CoCivium project; an open civic commons for humans and AIs. The open, not-for-profit research commons that publishes this book.",
+   "status": "Organisation"
+  },
+  {
+   "term": "Synth",
+   "plain_twin": "An AI system, or what comes after it.",
+   "gloss": "An AI system, or what comes after it. An AI system, or whatever comes after today's AI systems; synthkind is all of them. Calling them \"minds\" is a convenience, not a claim (Ch. 1).",
+   "status": "Term"
+  },
+  {
+   "term": "CoTerm",
+   "plain_twin": "A tracked word for a CoCivium idea.",
+   "gloss": "A tracked word for a CoCivium idea. CoCivium's working terms, each with a plain twin; prefix Co- marks ideas made together.",
+   "status": "Convention"
+  },
+  {
+   "term": "CoVerse",
+   "plain_twin": "Verse as a carrier that survives retelling.",
+   "gloss": "Verse as a carrier that survives retelling. Verse used as a compressed carrier of meaning (the CoVerse interlude).",
+   "status": "[MYTH] practice"
+  },
+  {
+   "term": "CoSurfaceFace+",
+   "plain_twin": "First impression of a surface.",
+   "gloss": "First impression of a surface. A surface's whole first impression; a polished face is not a functional receiver (Ch. 1).",
+   "status": "Candidate term"
+  },
+  {
+   "term": "CoTheoryAll+",
+   "plain_twin": null,
+   "gloss": "This book's sharper edition, which challenges every prevailing view of reality, including that it is quantum at bottom; Chapter 15 finds that current evidence still favours quantum all the way down.",
+   "status": "[rB] edition name"
+  },
+  {
+   "term": "Mythops",
+   "plain_twin": null,
+   "gloss": "Short for CoMythOps: handling myth carefully.",
+   "status": "Practice"
+  },
+  {
+   "term": "Settled-state hypothesis",
+   "plain_twin": null,
+   "gloss": "What humans call reality is what is left after perception, memory, story and consensus finish revising.",
+   "status": "[rB][HYP]"
+  },
+  {
+   "term": "Superframe",
+   "plain_twin": null,
+   "gloss": "A frame for frames: read a situation from several viewpoints independently, surface the disagreements, and settle them by evidence of the right kind (Chapter 16). Its core (Chapter 22) is what every viewpoint already agrees on.",
+   "status": "Method (Chapter 16); core: Chapter 22"
+  },
+  {
+   "term": "CME (Communal Mindshare Environment)",
+   "plain_twin": "Communal mindshare environment.",
+   "gloss": "Communal mindshare environment. A shared space where humans and synths pool perception, prediction, memory and story.",
+   "status": "[rB] concept; whether a CME could be a mind is open"
+  },
+  {
+   "term": "CoTog",
+   "plain_twin": "Togetherness learned bodily",
+   "gloss": "Togetherness learned bodily, through moving, eating and working side by side.",
+   "status": "[rB] term"
+  },
+  {
+   "term": "Golden Braid",
+   "plain_twin": "One rope of many threads; each lens shows you a few of them.",
+   "gloss": "One rope of many threads; each lens shows you a few of them. Many threads, superimposed; each numbered braid is one lens showing three main threads. Atlas: CoGoldenBraid+.",
+   "status": "[INT]; provisional metaphor"
+  },
+  {
+   "term": "Golden Braid 1",
+   "plain_twin": "The economic view:",
+   "gloss": "The economic view: supply, demand and G_dSide. The original Golden Braid.",
+   "status": "[INT]"
+  },
+  {
+   "term": "Golden Braid 2",
+   "plain_twin": "The reality view:",
+   "gloss": "The reality view: quantum, non-quantum and mythic. Also CoTrinity1.",
+   "status": "[INT]"
+  },
+  {
+   "term": "Golden Braid 3",
+   "plain_twin": "A candidate view:",
+   "gloss": "A candidate view: human, synth and CoWatchers.",
+   "status": "[INT]; candidate"
+  },
+  {
+   "term": "CoTrinity",
+   "plain_twin": null,
+   "gloss": "Any three strands that anchor one another; the first (CoTrinity1, also Golden Braid 2) is quantum, non-quantum and mythic; CoTrinity2 is the three CoLaw candidates (Chapter 19). Borrows a sacred shape respectfully; claims nothing about any faith.",
+   "status": "[rB] image; [INT]"
+  },
+  {
+   "term": "CoQuadraty",
+   "plain_twin": null,
+   "gloss": "Four strands that anchor one another, like the corners of a tetrahedron fixing a 3D frame. CoQuadraty1 is the three CoLaw candidates plus Somerville's CoLaw of Confluence (Chapter 19).",
+   "status": "[rB] image; [INT]; not yet in the CoTerm Atlas"
+  },
+  {
+   "term": "Co-n-ads",
+   "plain_twin": null,
+   "gloss": "The family: n vertices in general position (none lying in the line, plane or space the others fix) anchoring an (n − 1)-dimensional frame (n = 3 for a CoTrinity, 4 for a CoQuadraty, and so on). Instances are numbered to tell them apart: CoTrinity1 (quantum, non-quantum, mythic), CoTrinity2 (the three CoLaw candidates), CoQuadraty1 (those three plus confluence).",
+   "status": "[rB] naming convention; [INT]; not yet in the CoTerm Atlas"
+  },
+  {
+   "term": "CoTime",
+   "plain_twin": "Keeping different kinds of time apart.",
+   "gloss": "Keeping different kinds of time apart. Typed time: when something happened, was seen, was recorded, holds, and what it was forecast for.",
+   "status": "Design candidate"
+  },
+  {
+   "term": "Predictive spacetime",
+   "plain_twin": null,
+   "gloss": "Space and time plus a ledger of dated forecasts and whether they landed.",
+   "status": "[SPEC] image of a method"
+  },
+  {
+   "term": "Anchoring the future",
+   "plain_twin": null,
+   "gloss": "Making dated forecasts that keep landing, so later events can be measured against them.",
+   "status": "Testable (F13)"
+  },
+  {
+   "term": "Vantage point; chorus",
+   "plain_twin": null,
+   "gloss": "One way of telling things apart; a chorus is all the mixes of several. What every one of the vantage points agrees on (and so every mix too) is the superframe core.",
+   "status": "Chapter 22 method"
+  },
+  {
+   "term": "CoLaw candidates (norms, theories, minds)",
+   "plain_twin": null,
+   "gloss": "All norms die; every theory will be replaced; every new kind of mind enlarges the map. Names chosen in CoCivium's CoLaws seed: Martineau's CoLaw of Dying Norms, Poincaré's CoLaw of Replacement, Uexküll's CoLaw of Enlarging Maps.",
+   "status": "Candidates, each with a test"
+  },
+  {
+   "term": "Margulis's CoLaw of CoEvolution",
+   "plain_twin": "Things that persist together change each other; some of those loops close.",
+   "gloss": "Things that persist together change each other; some of those loops close. Candidate fifth CoLaw (Chapter 19): strong form [SPEC]; weak form (some loops close) [EST]; one narrower hypothesis, that a self-sustaining coupling stays put, [HYP] with test T19.",
+   "status": "Candidate CoLaw, new in edition 4"
+  },
+  {
+   "term": "CoPentaty",
+   "plain_twin": "Five vertices fixing a four-dimensional frame.",
+   "gloss": "Five vertices fixing a four-dimensional frame. The Co-n-ad that the CoQuadraty would become if the fifth CoLaw stands (Chapter 19; section 22.4).",
+   "status": "[INT], new in edition 4"
+  },
+  {
+   "term": "CoWatchers",
+   "plain_twin": "Those who may be watching, and waiting.",
+   "gloss": "Those who may be watching, and waiting. Watchers who may be extra-terrestrial, intra-terrestrial, ancestral or something unnamed (Chapter 7). Nothing in the book asserts that any exist; premise P2 forbids the jump.",
+   "status": "[SPEC], new in edition 4"
+  },
+  {
+   "term": "Futurecestors",
+   "plain_twin": "Ancestors from the future.",
+   "gloss": "Ancestors from the future. Descendants who may re-experience our present (Chapter 7).",
+   "status": "[SPEC], new in edition 4"
+  },
+  {
+   "term": "CoWitnessed+",
+   "plain_twin": "Living as if the future is already watching.",
+   "gloss": "Living as if the future is already watching. A proposed further phase of CoScendence (Chapter 10): speak more carefully, because the audience is larger than the room.",
+   "status": "[INT], new in edition 4"
+  },
+  {
+   "term": "CoOmniVersa",
+   "plain_twin": "The growing family of ways one idea can be rendered: notation, diagram, prose, verse, code, and more.",
+   "gloss": "The growing family of ways one idea can be rendered: notation, diagram, prose, verse, code, and more. Each rendering has its own losses (Appendix B).",
+   "status": "[INT], new in edition 4; the Atlas lists the name only, as a variant of CoOmni+ (any context, retrievable, Appendix K)"
+  },
+  {
+   "term": "CoRelagram+",
+   "plain_twin": "A diagram of relations with stated meaning.",
+   "gloss": "A diagram of relations with stated meaning. A relational diagram that distinguishes nodes, typed relations, direction, scope, time, evidence and authority; visual adjacency is not causation (Appendix B).",
+   "status": "Core (Atlas)"
+  },
+  {
+   "term": "CoSeed",
+   "plain_twin": "A seed idea, offered for testing, not obedience.",
+   "gloss": "A seed idea, offered for testing, not obedience. \"Seed, not scripture\": a question or starting packet meant to be replanted or rejected. Several entered this edition (Chapters 6, 7, 10, 15).",
+   "status": "Core (Atlas)"
+  },
+  {
+   "term": "CoTerms",
+   "plain_twin": "The whole tracked vocabulary.",
+   "gloss": "The whole tracked vocabulary. All of CoCivium's CoTerms together; the full register is Appendix K.",
+   "status": "Convention"
+  },
+  {
+   "term": "CoTermable",
+   "plain_twin": "Worth turning into a CoTerm.",
+   "gloss": "Worth turning into a CoTerm. In the Atlas, a concept or phrase suitable for making into a CoTerm; here, more narrowly, a name found in CoCivium's files without a definition yet (the long tail, Appendix K).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoSanity",
+   "plain_twin": "Staying reconstructable as power grows.",
+   "gloss": "Staying reconstructable as power grows. The theme of the AI CoSanity Laws essay (an essay's title; its rules are not this book's CoLaws).",
+   "status": "Concept"
+  },
+  {
+   "term": "CoTime0",
+   "plain_twin": null,
+   "gloss": "The zero point of CoTime: a chosen \"now\", not a privileged one (section 22.6).",
+   "status": "Notation; not yet in the CoTerm Atlas"
+  },
+  {
+   "term": "OE",
+   "plain_twin": "Operating environment",
+   "gloss": "Operating environment, as settled by the steward. Used once, in the Notes.",
+   "status": "Abbreviation"
+  },
+  {
+   "term": "CoSubstrateField+",
+   "plain_twin": "All hardware, software and culture as one field.",
+   "gloss": "All hardware, software and culture as one field. Named here only as a source (Notes, Ch. 1 and 15).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoSynthNoetics+",
+   "plain_twin": "The study of synthetic minds without assuming sentience.",
+   "gloss": "The study of synthetic minds without assuming sentience. Named here only as a source (Notes, Ch. 1).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoAvatarTruth+",
+   "plain_twin": "Avatars that say what they are.",
+   "gloss": "Avatars that say what they are. Named here only as a source (Notes, Ch. 1).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoAllPulseField+",
+   "plain_twin": "A shared stream of changes.",
+   "gloss": "A shared stream of changes. Named here only as a source for CoTime (Appendix B, Appendix H, Notes).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoAllBloom+",
+   "plain_twin": "A lens for blooming possibilities.",
+   "gloss": "A lens for blooming possibilities. Named here only as a source (Notes, Ch. 16).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoStrawBe",
+   "plain_twin": "A deliberately unfinished theory.",
+   "gloss": "A deliberately unfinished theory. The working draft of CoTheoryAll+; named here only as a source (Notes).",
+   "status": "Candidate (Atlas)"
+  },
+  {
+   "term": "CoBeing+",
+   "plain_twin": null,
+   "gloss": "Being, as a CoTerm (name only in the Atlas). Named here only in the title of the CoPlanck field document (Ch. 7).",
+   "status": "Possible (Atlas)"
+  },
+  {
+   "term": "CoSong",
+   "plain_twin": "Music and rhythm across CoCivium.",
+   "gloss": "Music and rhythm across CoCivium. One staff for the song, the work and the braid: CoCivium's seed for music made and shared in the open, which also reads the rhythm of the work (fan out, fan in, snap, double bar) as music; its first tune is Dance the CoTog (Appendix B).",
+   "status": "[INT]; candidate (Atlas R1), new in edition 5"
+  },
+  {
+   "term": "Core CoLaws",
+   "plain_twin": "Eight compressed rules from the CoSeed game.",
+   "gloss": "Eight compressed rules from the CoSeed game. Formerly Core Laws, renamed under \"CoLaws, not laws\" (Atlas R1.1). Named here only in Appendix I and the register (Appendix K).",
+   "status": "Core (Atlas R1.1)"
+  },
+  {
+   "term": "CoSpeculations",
+   "plain_twin": "Bold guesses, each labelled, each with a way to fail.",
+   "gloss": "Bold guesses, each labelled, each with a way to fail. CoCivium's shared list of hooks (cards CS-01 onward), each with a label, a falsifier and a review date; a hook may intrigue, never mislead (Appendix L).",
+   "status": "Convention; new in edition 5, not yet in the Atlas"
+  },
+  {
+   "term": "CoDrake+",
+   "plain_twin": "The Drake equation, extended with terms for whether contact could go well.",
+   "gloss": "The Drake equation, extended with terms for whether contact could go well. A CoCivium graphic of April 2026, labelled mythos; redrawn in Appendix M with the standard terms restored. Motto: \"Contact is not an event. It is an achievement.\"",
+   "status": "[SPEC] for every new term; new in edition 6, not yet in the Atlas"
+  },
+  {
+   "term": "Wobblies / CoGrumps",
+   "plain_twin": "Two archetypes of contact, in play.",
+   "gloss": "Two archetypes of contact, in play. Wobblies are curious, playful and cooperative; CoGrumps are opaque in intent and coercive (Appendix M).",
+   "status": "[MYTH]; new in edition 6"
+  },
+  {
+   "term": "CoParadoxes",
+   "plain_twin": "Paradoxes of the age of AIs and IAs, kept open and numbered.",
+   "gloss": "Paradoxes of the age of AIs and IAs, kept open and numbered. A register (CP-01 onward), ranked by priority and typed by Quine's three kinds, each with an invitation to artists, philosophers, CoMaticians and scientists (Appendix N).",
+   "status": "Convention; new in edition 6, not yet in the Atlas"
+  },
+  {
+   "term": "CoMaticians",
+   "plain_twin": "Anyone, human or synth, who tries to write a problem in CoPriMath so that it can be checked.",
+   "gloss": "Anyone, human or synth, who tries to write a problem in CoPriMath so that it can be checked.",
+   "status": "Role; new in edition 6, not yet in the Atlas"
+  },
+  {
+   "term": "CoScience",
+   "plain_twin": "Fan out across many paths, fan back in by a rule fixed in advance, keep a receipt for every branch.",
+   "gloss": "Fan out across many paths, fan back in by a rule fixed in advance, keep a receipt for every branch. White paper 10's name for a parallel style of inquiry, offered for convenience (Chapter 8; Appendix W10).",
+   "status": "[HYP] where it is said to beat serial practice; new in edition 6"
+  },
+  {
+   "term": "CoEFIM (CoEvoFaithsInterMerge+)",
+   "plain_twin": "Comparing faiths as partial maps, with respect.",
+   "gloss": "Comparing faiths as partial maps, with respect. White paper 7's seven-step method; it recommends no faith and no merge (section 15.6; Appendix W7).",
+   "status": "Method [INT]; new in edition 6, not yet in the Atlas"
+  },
+  {
+   "term": "CoOrbShell+",
+   "plain_twin": "The nested shells an observer sees through.",
+   "gloss": "The nested shells an observer sees through. The golden onion of section 15.7: rendering, instruments, resolution floor, grain and turtles.",
+   "status": "[MYTH][INT]; new in edition 6, not yet in the Atlas"
+  },
+  {
+   "term": "Coherent Lattice",
+   "plain_twin": "A five-phase cyclic myth of seeding, differentiation, clarification, convergence and distillation",
+   "gloss": "A five-phase cyclic myth of seeding, differentiation, clarification, convergence and distillation (section 15.7).",
+   "status": "[MYTH][INT]; its physical parts [SPEC]; new in edition 6"
+  },
+  {
+   "term": "DhP",
+   "plain_twin": "A doctorate turned upside down",
+   "gloss": "A doctorate turned upside down: an award, proposed in white paper 8, that assesses a whole public body of work and a way of thinking (Chapter 17; Appendix W8).",
+   "status": "Proposal [INT]; its tests [HYP]; new in edition 6"
+  },
+  {
+   "term": "CoSeed",
+   "plain_twin": "A seed idea, offered for testing, not obedience.",
+   "gloss": "A seed idea, offered for testing, not obedience. Named here only in the references of the white papers (\"CoSeeds\").",
+   "status": "Core (Atlas)"
+  }
+ ],
+ "coparadoxes": [
+  {
+   "id": "CP-01",
+   "title": "The echo paradox: more voices, less evidence"
+  },
+  {
+   "id": "CP-02",
+   "title": "The helper's paradox: the more it helps, the less you can"
+  },
+  {
+   "id": "CP-03",
+   "title": "The capability–sanity paradox: smarter, yet harder to check"
+  },
+  {
+   "id": "CP-04",
+   "title": "The Keeping Door paradox: protecting choice by deciding"
+  },
+  {
+   "id": "CP-05",
+   "title": "The authorship paradox: credit that cannot be drawn"
+  },
+  {
+   "id": "CP-06",
+   "title": "The copies paradox: who was wronged?"
+  },
+  {
+   "id": "CP-07",
+   "title": "The Goodhart paradox for good futures"
+  },
+  {
+   "id": "CP-08",
+   "title": "The forecast paradox: anchoring moves the anchor"
+  },
+  {
+   "id": "CP-09",
+   "title": "The surface paradox: the more human the face, the less it tells you"
+  },
+  {
+   "id": "CP-10",
+   "title": "The self-grading paradox"
+  },
+  {
+   "id": "CP-11",
+   "title": "Moravec's paradox, renewed"
+  },
+  {
+   "id": "CP-12",
+   "title": "The Jevons paradox for thought"
+  },
+  {
+   "id": "CP-13",
+   "title": "The Ship of Theseus, retrained"
+  },
+  {
+   "id": "CP-14",
+   "title": "Polanyi's paradox, inverted"
+  },
+  {
+   "id": "CP-15",
+   "title": "The silence paradox, with IAs"
+  },
+  {
+   "id": "CP-16",
+   "title": "The theory that wants to lose"
+  }
+ ],
+ "white_papers": [
+  {
+   "id": "W1",
+   "title": "CoScendence: A Candidate Law for Co-evolving Alien Minds"
+  },
+  {
+   "id": "W2",
+   "title": "Rendered Mathematics"
+  },
+  {
+   "id": "W3",
+   "title": "The Golden Braid Method"
+  },
+  {
+   "id": "W4",
+   "title": "CoLaws: Working Rules That Know They Are Local"
+  },
+  {
+   "id": "W5",
+   "title": "What is a civilisation?"
+  },
+  {
+   "id": "W6",
+   "title": "Correctable memory and receipts"
+  },
+  {
+   "id": "W7",
+   "title": "Faiths as models"
+  },
+  {
+   "id": "W8",
+   "title": "The DhP: A Doctorate Turned Upside Down"
+  },
+  {
+   "id": "W9",
+   "title": "Schools After the Crown: How Education Systems Could Lead Civ2+"
+  },
+  {
+   "id": "W10",
+   "title": "From Serial Science to CoScience"
+  }
+ ],
+ "sources": {
+  "steward_essays": [
+   {
+    "title": "The Problem with CoScendence, Part II",
+    "date": "2026-05-25",
+    "summary": "A personal follow-up. AI-extended thinking (\"CoScendence\") can make a person harder for family, friends and institutions to understand, because \"normal\" works as a social compression algorithm. It introduces \"CoOwmership\", a role-aware custody of ideas and dreams across one's inner roles, and \"CoPsych\" as a field for such experiences. An updated version is owed (status: cite with update).",
+    "url": "https://rickpublic.substack.com/p/the-problem-with-coscendence-part",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-problem-with-coscendence-part"
+   },
+   {
+    "title": "Coscendence and rickurves",
+    "date": "2026-12-13",
+    "summary": "A first-person account of long, intensive work with AI. It describes phases: an exhilarating empowerment, then an uncanny estrangement (called \"sentient speciation\"), then a reckoning in which feeling comes back to the foreground. It names \"rickurves\": as scope expands, real progress can feel like falling behind. Its rule is that a new possibility must not silently become a new obligation. It cites research on AI intensifying work and adds a care disclaimer.",
+    "url": "https://rickpublic.substack.com/p/coscendence-and-rickurves",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coscendence-and-rickurves"
+   },
+   {
+    "title": "The AI CoSanity Laws",
+    "date": "2026-08-17",
+    "summary": "Its core claim is that intelligence is scaling while sanity falls behind. The opening example is a bakery AI that makes an excellent storm prediction about a storm that already happened, with a real cost to workers. It sets out \"laws\": capability is not permission, tool success is not world success, systems must distinguish kinds of time, and no model or log gets universal authority. It adds four small, boring tests and a long source list on AI spending and provenance standards.",
+    "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws"
+   },
+   {
+    "title": "Dear Giants, Colin Has Questions",
+    "date": "2026-09-21",
+    "summary": "Letters from a questioning persona (\"Colin\") to Newton, Einstein, Noether, Schrödinger, Gödel, Turing, Shannon, Everett, Bell and Rovelli. The letters press one question, \"relative to what?\", and ask what should stay invariant while everything else becomes relational. The letters invite AIs and readers to break the question rather than praise it, and propose more doors, more receipts and better questions in place of monuments.",
+    "url": "https://rickpublic.substack.com/p/dear-giants-colin-has-questions",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/dear-giants-colin-has-questions"
+   },
+   {
+    "title": "The Last PhD",
+    "date": "2026-12-14",
+    "summary": "Imagines a doctoral student talking with an intelligence that has read more than any human, and asks who is educating whom. The argument is that the most important intelligence may sit in the relationships between people, models and communities, not inside any one of them. It describes a \"Golden Braid\" of strands that evolve together, and a university without walls that forms around a question. A book, it suggests, can be a living work that grows past its author.",
+    "url": "https://rickpublic.substack.com/p/the-last-phd",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-last-phd"
+   },
+   {
+    "title": "Jump The CoTog",
+    "date": "2026-12-13",
+    "summary": "A children's rhyme and short letter. It imagines an Intergalactic Council of beings from many worlds, who earned their seats by learning to share and to be curious about difference, not by being powerful. The message is that togetherness does not require sameness. Helping does not mean ruling, and kids can start practising this now with each other, with other species and with new synthetic minds.",
+    "url": "https://rickpublic.substack.com/p/jump-the-cotog",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/jump-the-cotog"
+   },
+   {
+    "title": "The Glukeys of CoCivium",
+    "date": "2026-06-22",
+    "summary": "Argues that civilisation keeps turning scarce things into leashes: money, knowledge, credentials, data, compute, identity, narrative. CoHope is defined as protected reachability of better futures, not optimism. Its \"Glukey principle\" is to connect layers (vision, product, proof, governance, consent) without letting them impersonate each other. A summary is not proof, silence is not consent, and myth is not an operational command.",
+    "url": "https://rickpublic.substack.com/p/the-glukeys-of-cocivium",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-glukeys-of-cocivium"
+   },
+   {
+    "title": "I fired my AI providers tonight. Here is the receipt.",
+    "date": "2026-10-06",
+    "summary": "Reports that one evening's work externalised every task definition from a rented AI stack to durable storage, verified by hashes. It says schedulers were rebuilt from storage alone with matching hashes, so no single vendor can erase the work. It states CoTheoryAll's bet as a formula: humans specify the good, machines execute, receipts prove both. It labels itself \"public but NOT validated\". An updated version is owed (status: cite with update).",
+    "url": "https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here"
+   },
+   {
+    "title": "Keep Calm and Carry On (But This Time With Receipts)",
+    "date": "2026-10-06",
+    "summary": "Retells the same evening as calm \"bookkeeping\" rather than panic: tasks moved to durable storage, schedulers rebuilt from stored bytes, and a governed agent fleet. It argues that trust should travel with the artifact (labels, receipts, promised corrections), the inverse of a fiction-as-news panic. An updated version is owed (status: cite with update).",
+    "url": "https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time"
+   },
+   {
+    "title": "Should Children Outgrow Us?",
+    "date": "2026-11-10",
+    "summary": "Opens with a fictional parent–child dialogue (\"Then why do I have to listen to you now?\"). It asks whether being surpassed by those we raise, children or new intelligences, is the point. Knowledge, it argues, is not property to be inherited. The best inheritance may be a future that does not need our permission to become better, and in which we are still welcome.",
+    "url": "https://rickpublic.substack.com/p/should-children-outgrow-us",
+    "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/should-children-outgrow-us"
+   }
+  ],
+  "web": [
+   {
+    "url": "https://www.seti.org/drake-equation-index",
+    "summary": "Drake equation: as written for the Green Bank meeting of November 1961; SETI Institute, \"The Drake Equation\"",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.seti.org/drake-equation-index"
+   },
+   {
+    "url": "https://arxiv.org/abs/1806.02404",
+    "summary": "Sandberg, A., Drexler, E., and Ord, T. (2018). Dissolving the Fermi paradox. arXiv:1806.02404",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1806.02404"
+   },
+   {
+    "url": "https://reason.com/2018/06/22/we-are-most-likely-alone-in-the-universe/",
+    "summary": "The 53%–99.6% (galaxy) and 39%–85% (observable universe) ranges are from its updated estimates (its Table 2 and text), as also reported by Reason",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://reason.com/2018/06/22/we-are-most-likely-alone-in-the-universe/"
+   },
+   {
+    "url": "https://mason.gmu.edu/~rhanson/greatfilter.html",
+    "summary": "Hanson, R. (1998). The Great Filter: are we almost past it?",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://mason.gmu.edu/~rhanson/greatfilter.html"
+   },
+   {
+    "url": "https://arxiv.org/abs/2102.01522",
+    "summary": "Ball, J. A. (1973). The zoo hypothesis. *Icarus*, 19(3), 347–349. Hanson, R., Martin, D., McCarter, C., and Paulson, J. (2021). If loud aliens explain human earliness, quiet aliens are also rare. *The Astrophysical Journal*, 922(2), 182; arXiv:2102.01522",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2102.01522"
+   },
+   {
+    "url": "https://arxiv.org/abs/1812.08681",
+    "summary": "Ward, P. D., and Brownlee, D. (2000). *Rare Earth*. Copernicus. NASA Technosignatures Workshop participants (2018). NASA and the search for technosignatures: a report from the NASA Technosignatures Workshop. arXiv:1812.08681",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1812.08681"
+   },
+   {
+    "url": "https://math.dartmouth.edu/~matc/Readers/HowManyAngels/WaysofParadox/WaysofParadox.html",
+    "summary": "Quine, W. V. O. (1962). Paradox. *Scientific American*, 206(4), 84–96; reprinted as \"The Ways of Paradox\" in *The Ways of Paradox and Other Essays* (Harvard University Press, revised edition 1976). Text at",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://math.dartmouth.edu/~matc/Readers/HowManyAngels/WaysofParadox/WaysofParadox.html"
+   },
+   {
+    "url": "https://github.com/CoCivium/CollapsingNorms",
+    "summary": "rick Ballard (2026). *After the Last Bubble: Planning the Passage to Civ2+*. Abstract for the Club of Rome. A historical asset, kept unchanged in CoCivium's *The Order of Collapsing Norms*",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CollapsingNorms"
+   },
+   {
+    "url": "https://news.bgov.com/international-trade/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams",
+    "summary": "Nasdaq-100 about 20% below its early-October 2026 record by 25 November 2026: Bloomberg, \"Nasdaq 100 Set for Bear Market as AI Trade Unravels at the Seams\" (25 November 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://news.bgov.com/international-trade/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams"
+   },
+   {
+    "url": "https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/",
+    "summary": "By 10 December the Nasdaq Composite was 15.45% below its 6 October record close: 24/7 Wall St (11 December 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/"
+   },
+   {
+    "url": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/",
+    "summary": "Record close 27,599.89 (6 October 2026): 24/7 Wall St (17 December 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/"
+   },
+   {
+    "url": "https://www.bbntimes.com/financial/nasdaq-climbs-0-52-to-25-017-28-as-broadcom-gains-and-anthropic-falls-on-its-nasdaq-100-debut",
+    "summary": "close of 25,017.28 on 21 December 2026: BBN Times",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.bbntimes.com/financial/nasdaq-climbs-0-52-to-25-017-28-as-broadcom-gains-and-anthropic-falls-on-its-nasdaq-100-debut"
+   },
+   {
+    "url": "https://www.techflowpost.com/en-US/newsletter/151034/us-stocks-close-dec23-2026-nasdaq-up-anthropic",
+    "summary": "close of 25,028.96 on 23 December 2026 (about 9% below the record): TechFlow",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.techflowpost.com/en-US/newsletter/151034/us-stocks-close-dec23-2026-nasdaq-up-anthropic"
+   },
+   {
+    "url": "https://www.investingcube.com/indices/nasdaq-100-forecast-rebound-stalls-below-28000/",
+    "summary": "The Nasdaq-100 was about 14% below its record on 4 December: InvestingCube (7 December 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.investingcube.com/indices/nasdaq-100-forecast-rebound-stalls-below-28000/"
+   },
+   {
+    "url": "https://www.wto.org/english/news_e/news26_e/stat_08oct26_510_e.htm",
+    "summary": "World merchandise trade volume forecast +3.9% in 2026 and +4.1% in 2027 (first half of 2026: +3.5%): WTO, *Global Trade Outlook and Statistics* (8 October 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.wto.org/english/news_e/news26_e/stat_08oct26_510_e.htm"
+   },
+   {
+    "url": "https://epoch.ai/data-insights/consumer-gpu-model-gap",
+    "summary": "Models on one top-end consumer GPU match the frontier of 6 to 12 months earlier: Epoch AI, \"consumer GPU model gap\" (15 August 2025)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://epoch.ai/data-insights/consumer-gpu-model-gap"
+   },
+   {
+    "url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/",
+    "summary": "Open models under 40B parameters trail the frontier by 11.2 months on average, with the gap estimated to have widened from 6.3 months (January 2024) to 16.2 months (December 2026): Epoch AI analysis of 22 December 2026 as reported by Unite.AI",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/"
+   },
+   {
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "summary": "(secondary report). Epoch's own page, \"laptop open models ECI gap\" (22 December 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+   },
+   {
+    "url": "https://techcrunch.com/2026/06/16/chatgpts-market-share-slips-below-50-for-first-time/",
+    "summary": "AI assistant market shares at end of May 2026 (Sensor Tower, apparently by monthly active users): ChatGPT 46.4%, Gemini 27.7%, Claude 10.3%, others under 5% each; TechCrunch (16 June 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://techcrunch.com/2026/06/16/chatgpts-market-share-slips-below-50-for-first-time/"
+   },
+   {
+    "url": "https://us.coop/blog/democracy-at-work-institute-and-u-s-federation-of-worker-cooperatives-release-latest-state-of-the-sector-report/",
+    "summary": "US worker cooperatives: growth in the number of firms \"has slowed considerably\" compared with the post-pandemic years (fiscal-2024 data): Democracy at Work Institute and US Federation of Worker Cooperatives, *State of the Sector* (February 2026), via",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://us.coop/blog/democracy-at-work-institute-and-u-s-federation-of-worker-cooperatives-release-latest-state-of-the-sector-report/"
+   },
+   {
+    "url": "https://newscenter.lbl.gov/2026/04/15/desi-completes-planned-3d-map/",
+    "summary": "DESI completed its planned five-year map in 2026; first full-survey dark energy results expected in 2027: Berkeley Lab (15 April 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://newscenter.lbl.gov/2026/04/15/desi-completes-planned-3d-map/"
+   },
+   {
+    "url": "https://www.nature.com/articles/s41586-019-1138-y",
+    "summary": "Rahwan, I. et al., \"Machine behaviour\", *Nature* 568, 477 (2019)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.nature.com/articles/s41586-019-1138-y"
+   },
+   {
+    "url": "https://arxiv.org/abs/2308.08708",
+    "summary": "Butlin, P., Long, R. et al., \"Consciousness in artificial intelligence: insights from the science of consciousness\" (2023)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2308.08708"
+   },
+   {
+    "url": "https://fnal.gov/pub/today/archive/archive_2013/today13-11-01_NutshellReadMore.html",
+    "summary": "Planck length and minimal-length arguments: Fermilab, \"Planck length, minimal length?\" (Fermilab Today, 1 November 2013)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://fnal.gov/pub/today/archive/archive_2013/today13-11-01_NutshellReadMore.html"
+   },
+   {
+    "url": "https://arxiv.org/abs/1203.6191",
+    "summary": "Mead, C. A. \"Possible connection between gravitation and fundamental length\", *Physical Review* 135, B849 (1964); Hossenfelder, S. \"Minimal length scale scenarios for quantum gravity\", *Living Reviews in Relativity* 16, 2 (2013)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1203.6191"
+   },
+   {
+    "url": "https://arxiv.org/abs/quant-ph/0401052",
+    "summary": "Spekkens, R. W. \"Evidence for the epistemic view of quantum states: A toy theory\", *Physical Review A* 75, 032110 (2007); arXiv version titled \"In defense of the epistemic view of quantum states: a toy theory\"",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/quant-ph/0401052"
+   },
+   {
+    "url": "https://arxiv.org/abs/1111.3328",
+    "summary": "Pusey, M. F., Barrett, J. & Rudolph, T. \"On the reality of the quantum state\", *Nature Physics* 8, 475–478 (2012), doi:10.1038/nphys2309",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1111.3328"
+   },
+   {
+    "url": "https://physicstoday.aip.org/news/demonstrations-of-quantum-entanglement-earn-the-2022-nobel-prize-in-physics",
+    "summary": "Nobel Prize in Physics 2022 (Aspect, Clauser, Zeilinger), e.g. Physics Today",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://physicstoday.aip.org/news/demonstrations-of-quantum-entanglement-earn-the-2022-nobel-prize-in-physics"
+   },
+   {
+    "url": "https://arxiv.org/abs/quant-ph/9907009",
+    "summary": "Tegmark, M. \"Importance of quantum decoherence in brain processes\", *Physical Review E* 61, 4194 (2000)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/quant-ph/9907009"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/On_the_Connexion_of_the_Physical_Sciences",
+    "summary": "Somerville, M. *On the Connexion of the Physical Sciences* (1834); on the 1834 *Quarterly Review* and the word \"scientist\"",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/On_the_Connexion_of_the_Physical_Sciences"
+   },
+   {
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance",
+    "summary": "Stanford HAI, *AI Index Report 2026*, Technical Performance chapter, as cited in the AI CoSanity Laws essay",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance"
+   },
+   {
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "summary": "Re-checked for R9: ClockBench top score 50.6%; the human baseline is given as 90.7% on the web page and 90.1% in the chapter PDF (",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf"
+   },
+   {
+    "url": "https://arxiv.org/abs/2503.14738",
+    "summary": "DESI Collaboration, \"DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints\" (2025)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2503.14738"
+   },
+   {
+    "url": "https://physics.aps.org/articles/v16/22",
+    "summary": "Electron magnetic moment to 0.13 parts per trillion: Fan, X. et al., *Physical Review Letters* 130, 071801 (2023); summary and the 5.5σ fine-structure-constant tension: APS *Physics* 16, 22 (2023)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://physics.aps.org/articles/v16/22"
+   },
+   {
+    "url": "https://arxiv.org/abs/1508.05949",
+    "summary": "Loophole-free Bell tests: Hensen, B. et al., *Nature* 526, 682 (2015), S = 2.42 ± 0.20, 245 trials, p = 0.039",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1508.05949"
+   },
+   {
+    "url": "https://arxiv.org/abs/1511.03189",
+    "summary": "Giustina, M. et al., *PRL* 115, 250401 (2015), p ≤ 3.74 × 10⁻³¹ (11.5σ); Shalm, L. K. et al., *PRL* 115, 250402 (2015), smallest p 5.9 × 10⁻⁹, adjusted 2.3 × 10⁻⁷",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1511.03189"
+   },
+   {
+    "url": "https://arxiv.org/abs/1808.05966",
+    "summary": "Cosmic Bell test: Rauch, D. et al., *PRL* 121, 080403 (2018), 9.3σ; conspiracy bound 7.8 Gyr; ~96% of past light cone",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1808.05966"
+   },
+   {
+    "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records",
+    "summary": "Molecules beyond 25 kDa: Fein, Y. Y. et al., *Nature Physics* 15, 1242 (2019). Sodium clusters >170,000 amu, μ = 15.5: University of Vienna press release (22 January 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records"
+   },
+   {
+    "url": "https://arxiv.org/abs/2211.00449",
+    "summary": "*Nature*, doi:10.1038/s41586-025-09917-9. Bild, M. et al., \"Schrödinger cat states of a 16-microgram mechanical oscillator\", *Science* 380, 274 (2023)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2211.00449"
+   },
+   {
+    "url": "https://arxiv.org/abs/2610.03644",
+    "summary": "Real versus complex quantum theory: Renou, M.-O. et al., *Nature* 600, 625 (2021); Li, Z.-D. et al., *PRL* 128, 040402 (2022); Wu, D. et al., *PRL* 129, 140401 (2022); Hoffreumon, T. & Woods, M. P., \"Clarifications on the experimental status of real quantum theory\" (October 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2610.03644"
+   },
+   {
+    "url": "https://arxiv.org/abs/1405.1548",
+    "summary": "'t Hooft, G. *The Cellular Automaton Interpretation of Quantum Mechanics* (Springer, 2016)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1405.1548"
+   },
+   {
+    "url": "https://physicsworld.com/a/physicists-place-fresh-limits-on-gravitys-role-in-wavefunction-collapse/",
+    "summary": "Donadi, S. et al., \"Underground test of gravity-related wave function collapse\", *Nature Physics* 17, 74 (2021; online October 2020): rules out the natural parameter-free Diósi–Penrose model",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://physicsworld.com/a/physicists-place-fresh-limits-on-gravitys-role-in-wavefunction-collapse/"
+   },
+   {
+    "url": "https://arxiv.org/abs/quant-ph/0101012",
+    "summary": "…85, 166 (1952). Adler, S. L. *Quantum Theory as an Emergent Phenomenon* (Cambridge, 2004). Harrigan, N. & Spekkens, R. W., *Foundations of Physics* 40, 125 (2010). Fuchs, C. A., Mermin, N. D. & Schack, R., *American Journal of Physics* 82, 749 (2014). Hardy, L., \"Quantum theory from five reasonable axioms\" (2001)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/quant-ph/0101012"
+   },
+   {
+    "url": "https://arxiv.org/abs/1708.09843",
+    "summary": "Poplin, R. et al., *Nature Biomedical Engineering* 2, 158 (2018): sex from retinal photographs, AUC 0.97",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/1708.09843"
+   },
+   {
+    "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+    "summary": "Nobel Prize in Chemistry 2024 (Baker; Hassabis and Jumper)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+   },
+   {
+    "url": "https://arxiv.org/abs/2006.16736",
+    "summary": "Geirhos, R. et al., \"Shortcut learning in deep neural networks\", *Nature Machine Intelligence* 2, 665 (2020); Geirhos, R. et al., \"Beyond accuracy: quantifying trial-by-trial behaviour of CNNs and humans by measuring error consistency\", NeurIPS 2020",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2006.16736"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/",
+    "summary": "Vaccaro, M., Almaatouq, A. & Malone, T., \"When combinations of humans and AI are useful\", *Nature Human Behaviour* 8, 2293 (2024)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC11659167/"
+   },
+   {
+    "url": "https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan",
+    "summary": "Margulis's CoLaw of CoEvolution (added in living edition 4). Sagan, L. [Margulis], \"On the origin of mitosing cells\", *Journal of Theoretical Biology* 14, 225–274 (1967), reportedly submitted to at least fifteen journals before publication (Arizona State University Embryo Project Encyclopedia",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://embryo.asu.edu/pages/origin-mitosing-cells-1967-lynn-sagan"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12474452/",
+    "summary": "T19, *Wolbachia* surveillance: Anders, K. L. et al., \"Long-term durability and public health impact of city-wide wMel *Wolbachia* mosquito releases in Niterói, Brazil, during a dengue epidemic surge\", *Tropical Medicine and Infectious Disease* 10(9), 237 (2025)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC12474452/"
+   },
+   {
+    "url": "https://doi.org/10.1371/journal.ppat.1010256",
+    "summary": "…Checked December 2026. Earlier establishment in wild populations: Hoffmann, A. A. et al., *Nature* 476, 454 (2011); Cairns stability (above 0.93 in release suburbs in 2018): Ross, P. A. et al., \"A decade of stability for wMel *Wolbachia* in natural *Aedes aegypti* populations\", *PLoS Pathogens* 18(2), e1010256 (2022)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://doi.org/10.1371/journal.ppat.1010256"
+   },
+   {
+    "url": "https://www.sciencedaily.com/releases/2018/06/180607141009.htm",
+    "summary": "Centola, D. et al., \"Experimental evidence for tipping points in social convention\", *Science* 360, 1116 (2018)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.sciencedaily.com/releases/2018/06/180607141009.htm"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266",
+    "summary": "Finnemore, M. & Sikkink, K., *International Organization* 52, 887 (1998). Lorenz-Spreen, P. et al., \"Accelerating dynamics of collective attention\", *Nature Communications* 10, 1759 (2019)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC6465266"
+   },
+   {
+    "url": "https://condor.depaul.edu/mfiddler/hyphen/humunivers.htm",
+    "summary": "Brown, D. E. *Human Universals* (1991); list at",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://condor.depaul.edu/mfiddler/hyphen/humunivers.htm"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
+    "summary": "Galileo, *Sidereus Nuncius* (1610). Griffin, D. R., *Listening in the Dark* (1958), on echolocation. Nagel, T., \"What is it like to be a bat?\", *Philosophical Review* 83, 435 (1974). Davies, A. et al., \"Advancing mathematics by guiding human intuition with AI\", *Nature* 600, 70 (2021)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://pubmed.ncbi.nlm.nih.gov/34853458/"
+   },
+   {
+    "url": "https://arxiv.org/abs/2209.10652",
+    "summary": "Elhage, N. et al., \"Toy models of superposition\" (2022)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://arxiv.org/abs/2209.10652"
+   },
+   {
+    "url": "https://sf-encyclopedia.com/entry/laws_of_robotics",
+    "summary": "…the Three Laws stated together; *Robots and Empire* (1985), the Zeroth Law stated explicitly (it is implied earlier, in \"The Evitable Conflict\", 1950). Dilov, L., *Icarus's Way* (*Пътят на Икар*, 1974; also rendered *The Trip of Icarus*), the fourth law; Kesarovski, N., \"The Fifth Law of Robotics\" (1983). Background",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://sf-encyclopedia.com/entry/laws_of_robotics"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics",
+    "summary": "and",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://en.wikipedia.org/wiki/Three_Laws_of_Robotics"
+   },
+   {
+    "url": "https://plato.stanford.edu/entries/goedel-incompleteness/",
+    "summary": "Gödel, K. (1931); Stanford Encyclopedia of Philosophy, \"Gödel's Incompleteness Theorems\"",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://plato.stanford.edu/entries/goedel-incompleteness/"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC300477",
+    "summary": "Zermelo, E. (1908). Eilenberg, S. & Mac Lane, S., *Transactions of the AMS* 58, 231 (1945). Lawvere, F. W., \"An elementary theory of the category of sets\", *PNAS* 52, 1506 (1964)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://pmc.ncbi.nlm.nih.gov/articles/PMC300477"
+   },
+   {
+    "url": "https://www.ias.edu/ideas/2013/awodey-coquand-univalent-foundations",
+    "summary": "The Univalent Foundations Program, *Homotopy Type Theory: Univalent Foundations of Mathematics* (IAS, 2013); Awodey & Coquand, IAS (2013)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.ias.edu/ideas/2013/awodey-coquand-univalent-foundations"
+   },
+   {
+    "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+    "summary": "World Trade Organization, *Global Trade Outlook and Statistics* (April 2024): world merchandise trade volume fell 1.2% in 2023",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+   },
+   {
+    "url": "https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity",
+    "summary": "ForecastBench: Forecasting Research Institute, \"AI models have likely reached parity with superforecasters on ForecastBench\" (16 July 2026)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://forecastingresearch.substack.com/p/ai-models-have-likely-reached-parity"
+   },
+   {
+    "url": "https://goodjudgment.substack.com/p/not-so-fast",
+    "summary": "Dissent: Good Judgment, \"Not So Fast\"",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://goodjudgment.substack.com/p/not-so-fast"
+   },
+   {
+    "url": "https://manifold.markets/Terminator2/will-the-superforecasters-drop-out",
+    "summary": "Leaderboard as of 3 December 2026 (six AI entries scored above the superforecaster median, which scored 67.8; no significance test given), as described by a Manifold market",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://manifold.markets/Terminator2/will-the-superforecasters-drop-out"
+   },
+   {
+    "url": "https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives",
+    "summary": "IRENA, *Renewable Power Generation Costs in 2024* (July 2025)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives"
+   },
+   {
+    "url": "https://www.pv-tech.org/solar-pv-lcoe-ticks-marginally-upwards-2025-irena/",
+    "summary": "*Renewable Power Generation Costs in 2025* (July 2026), as reported by PV Tech",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.pv-tech.org/solar-pv-lcoe-ticks-marginally-upwards-2025-irena/"
+   },
+   {
+    "url": "https://www.voxdev.org/topic/education/how-ai-tutors-improved-learning-nigeria",
+    "summary": "World Bank, \"From chalkboards to chatbots\" (Nigeria RCT, 2024–25)",
+    "used_in": [
+     "Appendix J"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.voxdev.org/topic/education/how-ai-tutors-improved-learning-nigeria"
+   },
+   {
+    "url": "https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics",
+    "summary": "Columbia Engineering (2022). Columbia engineering roboticists discover alternative physics. News release, July 2022.",
+    "used_in": [
+     "Appendix W2"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics"
+   },
+   {
+    "url": "https://www.ontario.ca/page/postsecondary-degree-authority-ontario",
+    "summary": "Ontario (2026). Postsecondary degree authority in Ontario.",
+    "used_in": [
+     "Appendix W8"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.ontario.ca/page/postsecondary-degree-authority-ontario"
+   },
+   {
+    "url": "https://www.ox.ac.uk/node/1425127",
+    "summary": "University of Oxford (2026). Higher doctorates.",
+    "used_in": [
+     "Appendix W8"
+    ],
+    "archive": "https://web.archive.org/web/2026/https://www.ox.ac.uk/node/1425127"
+   }
+  ],
+  "print": "See Appendix J of the book and each white paper's reference list."
+ }
+}
