@@ -5,7 +5,7 @@ subtitle: "The Alien's Theory of Everything That Wants to Be Proven Wrong"
 author: "rick Ballard, CoSteward the least, CoCivium"
 contributor:
   - role: ctb
-    text: "Drafted by Claude (Anthropic) from the steward's notes, with formulations from sessions with Meta AI; ChatGPT, Gemini, open-source models and FU thanked and invited; credit left open"
+    text: "Contributing AI models, credited together and in no order of role: ChatGPT, Claude, FU, Gemini, Meta AI and open-source models; credit left open"
 lang: en
 rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/CoTheoryAll"
 cover-image: cover/cover.jpg

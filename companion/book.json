@@ -1,14 +1,14 @@
 {
  "title": "CoTheoryAll",
  "subtitle": "The Alien's Theory of Everything That Wants to Be Proven Wrong",
- "edition": "6",
+ "edition": "7",
  "edition_date": "2026-12-26",
  "previous_edition": "5",
  "publisher": "CoCivium",
  "licence": "CC BY-SA 4.0",
  "source": "https://github.com/CoCivium/CoTheoryAll",
  "author": "rick Ballard, CoSteward the least, CoCivium",
- "credit": "Open credit. Drafted by Claude (Anthropic) from the steward's notes, with formulations from sessions with Meta AI; ChatGPT, Gemini, open-source models and FU thanked and invited. No single AI is the sole author. The steward has read every edition so far. Every AI review so far was by Claude sessions, so none is independent.",
+ "credit": "Open credit. Made with contributing AI models, credited together and in no order of role: ChatGPT, Claude, FU, Gemini, Meta AI and open-source models. No AI is the sole author.",
  "status": "A living book. Not peer-reviewed. Every white paper in it is a draft 0.1 that reports no results.",
  "labels": [
   {

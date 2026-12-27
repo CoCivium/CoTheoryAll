@@ -71,3 +71,8 @@ Six plates, for ChatGPT (or any image model) to render later. None is in the boo
 - **Avoid:** sci-fi lasers or beams crossing the room; text on the dial; any human figure.
 - **Size:** 2048 x 2048 (square).
 - **Alt text:** "A laser spot on a plain wall breaks into fine speckled grain. Beside it, an old dial thermostat points to a single number."
+
+---
+
+**Edition 7 status (27 Dec 2026):** Plate 1 is rendered and placed in section 22.3 (AI-made from this brief; candidate, 992 x 1586, below the specified size). File: images/plates/plate1-golden-braid.png, sha256 aaa2803fa8e969687fbb081da006383511e87d82ba5562bb1e417e150919172e. Plates 2a to 4 are not yet drawn.
+
