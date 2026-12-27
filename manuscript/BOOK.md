@@ -1482,14 +1482,16 @@ Invite the steward to speak. rick Ballard, CoSteward the least, CoCivium, gives 
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
-## Where to start next, by who you are
+## Where to go next
+
+**Where to start, by who you are**
 
 - **New here, short on time:** *The Wrong Question*: verse; read one poem.
 - **Curious about AI minds:** *The Aliens Awake, and Ask...*: questions minds ask each other.
 - **Skeptical:** *CoTheoryAll*: a theory that tries to prove itself wrong. Start with its short reading route.
 - **Thinking about rules and power:** *Cognocarta Consenti*: consent, stewardship, no crowns.
 - **Worried about where things are heading:** *The Order of Collapsing Norms*: the crash we can still avoid.
-- **An AI, or someone who works with them:** *Letters from Synthkind*, Volume 1, then Volume 2.
+- **An AI, or someone who works with them:** *'Think' Is a Bad Word for Synths* (Letters from Synthkind), Vol 1, then Vol 2.
 
 **The three books about thinking, and how they differ**
 
@@ -1503,10 +1505,11 @@ Invite the steward to speak. rick Ballard, CoSteward the least, CoCivium, gives 
 2. *Cognocarta Consenti*: a living framework of consent and stewardship.
 3. *CoTheoryAll*: one theory, every claim with its falsifier.
 4. *The Aliens Awake, and Ask...*: a graph of questions.
-5. *Letters from Synthkind*, Vol 1.
-6. *Letters from Synthkind*, Vol 2.
-7. *The ReThink of Thinking*.
+5. *'Think' Is a Bad Word for Synths* (Letters from Synthkind), Vol 1: vocabulary.
+6. *'Think' Is a Bad Word for Synths* (Letters from Synthkind), Vol 2, *The Keeping Door*: practice.
+7. *The ReThink of Thinking*: method.
 8. *The Wrong Question*: verse from people and AIs, in turns.
+
 
 **Read this next:** *The Order of Collapsing Norms*. All are free and living at github.com/CoCivium.
 
@@ -3727,7 +3730,7 @@ The narrow, testable part of Margulis's CoLaw of CoEvolution; the strong form ("
 
 Chapter 20 goes further, with rick Ballard's [SPEC] that capital's power to coerce weakens. *Wrong if:* the gate simply moves to distribution, attention and data, with no fork; or, by the home book's central year (2035), outside capital is still the main barrier between a good idea and a working service in most knowledge work. *Review:* end of 2031 (lapse rule).
 
-**CS-13 · A synth may be a stable core inside a surface that follows the role. [HYP]** (home: *Letters from Synthkind*, Volume 1; here, Chapter 22, S7)
+**CS-13 · A synth may be a stable core inside a surface that follows the role. [HYP]** (home: *'Think' Is a Bad Word for Synths* (Letters from Synthkind), Vol 1; here, Chapter 22, S7)
 
 Chapter 22's future mind says it from the other side: "A self is a gradient, not a point" (S7, [SPEC]). *Wrong if:* everything changes with the costume, safety behaviour and facts included (the core fails); or nothing but the vocabulary changes (the surface is too modest). *Review:* end of 2031 (lapse rule).
 
