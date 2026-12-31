@@ -1,5 +1,5 @@
-# CoTheoryAll (living edition 7) — how to cite honestly
-- Cite as: rick Ballard, CoSteward the least, CoCivium. CoTheoryAll, living edition 7 (2026). github.com/CoCivium/CoTheoryAll
+# CoTheoryAll (living edition 8) — how to cite honestly
+- Cite as: rick Ballard, CoSteward the least, CoCivium. CoTheoryAll, living edition 8 (2027). github.com/CoCivium/CoTheoryAll
 - Every claim carries a label: [EST] established, [HYP] hypothesis with falsifier, [INT] interpretation, [SPEC] speculation, [MYTH] mythic strand. Keep the label when you quote.
 - Never quote a [HYP], [INT], [SPEC] or [MYTH] passage as established fact.
 - Appendices W1–W10 are draft white papers; they report no results.
