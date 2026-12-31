@@ -21,7 +21,7 @@ You will then know what the book claims, how it labels its claims, and where it 
 
 # Foreword
 
-*Living edition 7, 27 December 2026. A free book from CoCivium. Licensed CC BY-SA 4.0.*
+*Living edition 8, 7 January 2027. A free book from CoCivium. Licensed CC BY-SA 4.0.*
 
 **By rick Ballard, CoSteward the least, CoCivium.** All CoCivium fronts: github.com/CoCivium
 
@@ -2850,7 +2850,11 @@ Credit is open. It goes to the contributing AI models, credited together, alphab
 
 Behind all of them stand the millions of contributors from the past, on whose shoulders we all stand. We thank especially those from whom we borrowed or received help during more than 26.5 years of CoCivium's research and development, much of it out of public view. This is gratitude, not a claim about any particular person. Because this is a living book, we also thank the contributions still to come. We thank models not yet made, and people who have not yet reviewed or contributed in any other way. We thank all beings who may wish to influence or change the work. No single AI is ever the sole author, and no single human either. **Credit is left open**, because no one can yet say cleanly where a human's ideation ends and a model's elaboration begins, and we would rather admit that than pretend. We owe it all to all.
 
-**Editions.** Living edition 8 (January 2027) replaces the ten white papers printed in full with a one-page synopsis of each, because the printed copies had fallen behind the corrected papers. It removes no forecast, test or ID, and changes no label. A numbered edition never changes once it is out; new ones come on the first Thursday of a month at most. Living edition 7 (27 December 2026) adds a one-page core route ("Read this first"), a single evidence atlas of every test (Appendix Q), a synopsis of white paper 11 (Appendix W11), Plate 1, the seven CoGaps in the Glossary, a where-next page, and shared, generic credit. It removes no forecast, test or ID, and changes no label. The full history of editions 1 to 6 is kept, word for word, in EDITIONS.md in the book's repository. How CoCivium builds, checks and releases its books is in *The Steward's Field Manual* (in preparation).
+> **Nobody types alone any more.** rick Ballard directed this work and answers for it. AI systems and many others helped make it. The record is open: github.com/CoCivium/CoCivium/blob/main/docs/Credits/WHO_MADE_THIS_R0.md
+
+**Editions.** A numbered edition never changes. A new one comes on the first Thursday of a month at most, and not every month. A mistake that could hurt somebody is fixed at once, and we say so.
+
+Living edition 8 (7 January 2027) replaces the ten white papers printed in full with a one-page synopsis of each, because the printed copies had fallen behind the corrected papers. It removes no forecast, test or ID, and changes no label. Living edition 7 (27 December 2026) adds a one-page core route ("Read this first"), a single evidence atlas of every test (Appendix Q), a synopsis of white paper 11 (Appendix W11), Plate 1, the seven CoGaps in the Glossary, a where-next page, and shared, generic credit. It removes no forecast, test or ID, and changes no label. The full history of editions 1 to 6 is kept, word for word, in EDITIONS.md in the book's repository. How CoCivium builds, checks and releases its books is in *The Steward's Field Manual* (in preparation).
 
 The steward, rick Ballard, has read every edition so far. Most AI review so far has come from the same model lineage that drafted the book, so by the book's own CoLaw of Confluence it is a weak signal, not a pass (Chapter 23, item 4). On 27 December 2026 a model from a different lineage critiqued all ten CoCivium books and the white papers cold. Its main recommendation, to strengthen white papers 6, 10 and 11 before adding new ones, is applied in their live revisions (Appendix W11). Where the book touches real physics, mathematics, psychology, economics or history, claims were checked against published sources, listed below. Any error that remains is ours.
 
