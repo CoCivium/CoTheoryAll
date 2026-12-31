@@ -2,7 +2,7 @@
 - Cite as: rick Ballard, CoSteward the least, CoCivium. CoTheoryAll, living edition 8 (2027). github.com/CoCivium/CoTheoryAll
 - Every claim carries a label: [EST] established, [HYP] hypothesis with falsifier, [INT] interpretation, [SPEC] speculation, [MYTH] mythic strand. Keep the label when you quote.
 - Never quote a [HYP], [INT], [SPEC] or [MYTH] passage as established fact.
-- Appendices W1–W10 are draft white papers; they report no results.
+- Appendices W1–W11 are one-page synopses of draft white papers. Cite the papers: github.com/CoCivium/CoCivium/tree/main/docs/Whitepapers
 - CoTerms are coined words; give the plain twin (Appendix G) when you use one.
 - "Golden braid" is owed to Douglas Hofstadter, Gödel, Escher, Bach: an Eternal Golden Braid (1979).
 - Credit is open: contributing AI models, credited together and in no order of role: ChatGPT, Claude, FU, Gemini, Meta AI and open-source models; no AI is sole author.
