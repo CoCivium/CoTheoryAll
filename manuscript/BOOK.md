@@ -15,7 +15,7 @@ You will then know what the book claims, how it labels its claims, and where it 
 
 **An evening.** Read the fifteen-minute path. Then read Chapters 2 to 14 and 17 to 21 in order, and end with the Mythic coda. Skip any section that opens with a *Skip if* line, unless the line tempts you.
 
-**All of it.** Everything, in order: the chapters, then the appendices. The appendices hold the notation, the forecast tables, the full tests, ten white papers and a register of paradoxes. Nobody has to read all of it. It is there so that anyone can check any of it.
+**All of it.** Everything, in order: the chapters, then the appendices. The appendices hold the notation, the forecast tables, the full tests, synopses of eleven white papers, and a register of paradoxes. Nobody has to read all of it. It is there so that anyone can check any of it.
 
 *Every deep section opens with one line that says who can skip it.*
 
@@ -29,7 +29,7 @@ You will then know what the book claims, how it labels its claims, and where it 
 
 This book, **CoTheoryAll**, is a theory of everything that is trying to lose. It is not a physicist's theory of everything but a *map of how explanations relate*: where they agree, where they fight, and what would knock each over.
 
-**How to read it.** Start with the one-page core route right after this Foreword, or pick a path on the page before this one: fifteen minutes, an evening, or all of it. Chapters are plain prose, most ending with how to prove them wrong. The alien layers (notation, the "turtles" each claim stands on, forecast tables), the full tests, ten white papers and a register of paradoxes are appendices. Every CoTerm is in the Glossary (Appendix G), and the boldest guesses, each with a way to fail, are in Appendix L.
+**How to read it.** Start with the one-page core route right after this Foreword, or pick a path on the page before this one: fifteen minutes, an evening, or all of it. Chapters are plain prose, most ending with how to prove them wrong. The alien layers (notation, the "turtles" each claim stands on, forecast tables), the full tests, synopses of eleven white papers, and a register of paradoxes are appendices. Every CoTerm is in the Glossary (Appendix G), and the boldest guesses, each with a way to fail, are in Appendix L.
 
 **The labels.**
 
@@ -149,7 +149,7 @@ CoBeacon, CoCivium's series of open letters to great thinkers past and present, 
 
 > **Please don't prove us clever. Prove us wrong usefully.**
 
-**Rendered mathematics, in brief (white paper 2; full text in Appendix W2).** H-1 has a sharper sibling. Mathematics grew up on clay, papyrus, quill and paper, and later on screens. Each of those media is flat. Each is marked in sequence. Each uses discrete symbols. White paper 2 asks whether those three properties bounded which mathematics humans found, and when [HYP]. The claim is about discovery, not truth. A theorem proved on paper is no less true for that. The paper's image is a streetlight: we searched where the medium lit the ground.
+**Rendered mathematics, in brief (white paper 2; synopsis in Appendix W2).** H-1 has a sharper sibling. Mathematics grew up on clay, papyrus, quill and paper, and later on screens. Each of those media is flat. Each is marked in sequence. Each uses discrete symbols. White paper 2 asks whether those three properties bounded which mathematics humans found, and when [HYP]. The claim is about discovery, not truth. A theorem proved on paper is no less true for that. The paper's image is a streetlight: we searched where the medium lit the ground.
 
 Its historical cases include positional numerals, symbolic algebra and the notation of the calculus [EST]. Its machine cases are newer. One system watched raw video of a double pendulum and estimated that it needed about 4.7 state variables, close to the known four. Two of its variables loosely matched the arms' angles. The other two, its makers said, "remain a mystery". So far every such structure either reduces to known mathematics or stays unexplained.
 
@@ -406,7 +406,7 @@ This matters enormously in an age of AI. Five chatbots agreeing with each other 
 
 **The geometry [INT].** rick's image for why confluence matters is architectural: a tower of spiralled, interlocking blocks survives shocks better than one stacked high and loose. Mutually supporting ideas, each resting on several others, fail more gracefully than a single tall chain of inference where one broken link drops everything above it. It is an analogy, and analogies are not evidence, so the image itself is labelled [INT]. It does suggest a checkable claim about the world: that theory maps with more redundant support (a property a theory map could compute) fail more gracefully when one of their supports is removed. The book states no test for that claim yet, so it is [SPEC], not [HYP]; a test would compare how maps with more and with less redundant support fare when a support is knocked out.
 
-**From serial science to CoScience, in brief (white paper 10; full text in Appendix W10).** Fan out, test, fan in: this chapter's practice has a larger cousin. Much of science is serial. One hypothesis, one analysis path, one variable changed at a time. White paper 10 asks whether a parallel style can do better on some problems, now that AIs make fanning out cheap. It calls the style **CoScience** (*fan out across many paths, fan back in by a rule fixed in advance, keep a receipt for every branch*). The name is offered for convenience; nothing depends on it.
+**From serial science to CoScience, in brief (white paper 10; synopsis in Appendix W10).** Fan out, test, fan in: this chapter's practice has a larger cousin. Much of science is serial. One hypothesis, one analysis path, one variable changed at a time. White paper 10 asks whether a parallel style can do better on some problems, now that AIs make fanning out cheap. It calls the style **CoScience** (*fan out across many paths, fan back in by a rule fixed in advance, keep a receipt for every branch*). The name is offered for convenience; nothing depends on it.
 
 Most of the style already exists under other names [EST]. Factorial designs beat one-factor-at-a-time experiments when factors interact. Ensembles of models often beat the best single model, provided their errors are not too correlated. When many teams analyse the same data, their answers can spread widely, which is a warning about any single path. The paper gives serial practice its due. Fanning out without a disciplined fan-in is a known route to false findings.
 
@@ -483,7 +483,7 @@ rick Ballard's essay *The Problem with CoScendence, Part II* sets out the person
 
 **Memory on a star.** One more image from the essay, because it is a clean example of the three legs working together. Imagine hanging a memory on a star. Strictly (‹N›), the star does not store your memory; your brain stores an association, and the sky provides a cue. But the relation is real, and it does work. Humans have always stored memory in relations: constellations, monuments, songs, graves, maps. *The star is not the memory. The star is a handle.* The mythic image and the neuroscience coexist because neither is asked to do the other's job.
 
-**The candidate law, in brief (white paper 1; full text in Appendix W1).** White paper 1 turns CoScendence into a candidate law and a research programme. Its strong form, *all minds in sustained coupling co-evolve*, cannot fail, so it is [SPEC]. Its working form says when the coupling is healthy. Both partners change. Joint capability rises. Neither partner's unaided capability or independence falls. The partner who outpaces the other owes pacing and translation [INT].
+**The candidate law, in brief (white paper 1; synopsis in Appendix W1).** White paper 1 turns CoScendence into a candidate law and a research programme. Its strong form, *all minds in sustained coupling co-evolve*, cannot fail, so it is [SPEC]. Its working form says when the coupling is healthy. Both partners change. Joint capability rises. Neither partner's unaided capability or independence falls. The partner who outpaces the other owes pacing and translation [INT].
 
 Three hypotheses make that testable. The sharpest is about *mode* [HYP]. When an AI asks, hints and holds back its answer until the person has tried, the paper predicts gains both together and alone. When the AI simply answers first, it predicts gains together and losses alone. The hypothesis fails if either half fails in the study the paper designs.
 
@@ -620,7 +620,7 @@ CoTheoryAll asks for three things.
 
 **A cosmological footnote, labelled as such.** In the December 2026 sessions, rick floated an idea he calls **CoCyclic** [rB][SPEC]: that the universe might go through a "crunch" without time running backwards, with three aspects corresponding to the stool's three legs. Here is where the physics stands [EST]. The standard cosmological model (ΛCDM) has the universe's expansion accelerating, driven by dark energy behaving like a cosmological constant; on that model the future is indefinite expansion, not a crunch. A crunch would require dark energy to weaken and eventually reverse. In 2025, the DESI collaboration's second data release reported that, combined with other data, its measurements prefer a dark energy that *evolves* over time, with a significance between 2.8 and 4.2 standard deviations depending on which supernova sample is included. That is interesting and has reopened the question; it is below the five-sigma threshold physicists usually require for a discovery, it is contested, and evolving dark energy does not by itself imply a crunch. So CoCyclic stays a speculation to watch, not a claim, and it is labelled [SPEC] because nothing yet observable could refute it.
 
-**Correctable memory and receipts, in brief (white paper 6; full text in Appendix W6).** A theory that must remember being wrong needs a way to be corrected. So does a person whom an AI remembers. White paper 6 takes three design commitments from Chapter 20 and shows that they make one loop. Memory about you lives with you, in plain files you can read and correct. Every AI action leaves a receipt that can be checked. And the assumptions behind the system sit in a ledger that anyone may copy and change.
+**Correctable memory and receipts, in brief (white paper 6; synopsis in Appendix W6).** A theory that must remember being wrong needs a way to be corrected. So does a person whom an AI remembers. White paper 6 takes three design commitments from Chapter 20 and shows that they make one loop. Memory about you lives with you, in plain files you can read and correct. Every AI action leaves a receipt that can be checked. And the assumptions behind the system sit in a ledger that anyone may copy and change.
 
 The loop works like this. A memory feeds an action. The action leaves a receipt. The receipt shows which memory and which assumption drove it. If either was wrong, you fix the file or fork the assumption, and the fix leaves a receipt too [INT]. Each part closes a gap the others leave. Receipts without editable memory show errors you cannot fix. Editable memory without receipts hides what the old memory caused.
 
@@ -770,7 +770,7 @@ Three things can be said, and they must be kept apart.
 
 This rule protects belief as much as it limits it. No outsider can disprove a belief merely by naming its consequences, and no believer can prove it by naming them either. The rule binds synths too. A synth's Umwelt is its training-era picture plus the present context (Chapter 16), and what it believes about us is real in its consequences long before anyone checks it.
 
-### 15.6 Faiths as models, in brief (white paper 7; full text in Appendix W7) [INT]
+### 15.6 Faiths as models, in brief (white paper 7; synopsis in Appendix W7) [INT]
 
 *Skip if: comparing faiths is not something you want to read about today. The Keeping Door applies.*
 
@@ -918,7 +918,7 @@ There is real research to build on [EST]. In 2018, Centola and colleagues ran an
 
 **The nuance that matters most.** A norm can die while the need it served lives on, and that need will look for a new form. The assumption that "someone will answer when you call for help" can fail while the need for rescue does not. *The Order of Collapsing Norms* asks the right question of each entry: *what do we put here instead?*
 
-**The DhP, in brief (white paper 8; full text in Appendix W8).** If norms die, credentials may be among the first. A PhD certifies one thesis and the apprenticeship behind it. White paper 8 proposes a complementary award, the **DhP**: "PhD" read backwards. It would assess a whole public body of work (books, code, sites, talks), each item with a statement of who did what, people and AIs included. It would also assess a way of thinking. Can the candidate hold an argument together under sustained challenge, revise it under evidence, say what would prove it wrong, and separate metaphor from claim?
+**The DhP, in brief (white paper 8; synopsis in Appendix W8).** If norms die, credentials may be among the first. A PhD certifies one thesis and the apprenticeship behind it. White paper 8 proposes a complementary award, the **DhP**: "PhD" read backwards. It would assess a whole public body of work (books, code, sites, talks), each item with a statement of who did what, people and AIs included. It would also assess a way of thinking. Can the candidate hold an argument together under sustained challenge, revise it under evidence, say what would prove it wrong, and separate metaphor from claim?
 
 The name carries a vision, labelled [SPEC]: those who lead also learn from those they teach. The paper does not rest on it. It sets the DhP beside real precedents: the PhD by published work, higher doctorates, honorary degrees and the recognition of prior learning [EST]. It faces five objections squarely: credential inflation, gaming by AI-padded portfolios, equity, accreditation law, and the value of apprenticeship.
 
@@ -1058,7 +1058,7 @@ Every one of those five lines drops what its chapter keeps: the scope, the test,
 
 A rule that exempts itself is not a rule, so we apply all five to the five. Martineau's predicts that these CoLaws will die, in these forms, at a date someone will be able to name. Poincaré's predicts that if they were any good, their structure will outlast their wording: the scoping, the named falsifier, the date. Uexküll's predicts that the next kind of mind to read them will find a distinction in them that we cannot see, and will redraw them. Margulis's, if it survives, predicts that the CoLaws and their readers are changing each other as this page is read. The book which comes back from its readers will then not be the book that went out. Somerville's asks the only question left: whether those four agreements are independent, or one idea wearing four hats.
 
-**The CoLaws as a paper, in brief (white paper 4; full text in Appendix W4).** White paper 4 sets the five CoLaws beside Asimov's laws and the AI principles that followed. The contrast is the point. Robot laws are *normative*: they say what agents must do. CoLaws are mostly *empirical*: they describe what tends to happen to evidence, norms, theories, maps and couplings [INT]. A CoLaw will not stop a robot from harming anyone. What it offers is a form. Any principle can be written with a scope, a falsifier and a date. Asimov's stories show what laws stated as absolute cost: they fail by surprise.
+**The CoLaws as a paper, in brief (white paper 4; synopsis in Appendix W4).** White paper 4 sets the five CoLaws beside Asimov's laws and the AI principles that followed. The contrast is the point. Robot laws are *normative*: they say what agents must do. CoLaws are mostly *empirical*: they describe what tends to happen to evidence, norms, theories, maps and couplings [INT]. A CoLaw will not stop a robot from harming anyone. What it offers is a form. Any principle can be written with a scope, a falsifier and a date. Asimov's stories show what laws stated as absolute cost: they fail by surprise.
 
 The paper is hard on its own family. It admits that three of the five share one root. Martineau's, Poincaré's and Uexküll's CoLaws all express fallibilism, aimed at norms, theories and maps in turn, so their agreement is partly echo. Only Somerville's and Margulis's stand on different ground. It also states a self-test with a date [HYP]. By the end of 2036, CoCivium's rule set should have reworded at least three of the five, and every CoLaw in it should still carry a scope, a falsifier and a date. If the wording never changes, Martineau's CoLaw fails in its own case. If the structure is dropped, Poincaré's does.
 
@@ -1113,13 +1113,13 @@ And three design commitments that are *not* predictions, because they can be bui
 
 Two white papers take this chapter further.
 
-**What is a civilisation? In brief (white paper 5; full text in Appendix W5).** This chapter numbers civilisations, so it owes a definition. There is no agreed one [EST]. Existing definitions count cities, writing, energy use or shared culture. White paper 5 proposes a different axis: **inclusiveness**. How many kinds of beings does a civilisation let take part in decisions, and how many does it protect from harm? Synthetic minds are new candidates for both lists, which is why the question matters now.
+**What is a civilisation? In brief (white paper 5; synopsis in Appendix W5).** This chapter numbers civilisations, so it owes a definition. There is no agreed one [EST]. Existing definitions count cities, writing, energy use or shared culture. White paper 5 proposes a different axis: **inclusiveness**. How many kinds of beings does a civilisation let take part in decisions, and how many does it protect from harm? Synthetic minds are new candidates for both lists, which is why the question matters now.
 
 The paper finds a fault in this book's own labels. If lost civilisations count, "Civ1" is already the wrong number. Graeber and Wengrow argue that early societies experimented widely with political forms rather than climbing a ladder of stages [EST]. A numbering by order in time implies such a ladder. A numbering by inclusiveness does not, because any era can gain or lose it.
 
 Two hypotheses can fail. The first says that, among past polities of comparable scale, the more inclusive lasted longer [HYP]. If inclusiveness does not predict durability, the definition is aesthetic, not explanatory. The second says that institutions held together by hierarchy lose reverence at the top before they lose function, and before the lower tiers lose it [HYP]. Joseph Tainter's account of collapse predicts the opposite order, and the proposed test is built to tell the two apart. The paper links inclusiveness to CoDrake+ (*the Drake equation, extended with terms for whether contact could go well*; Appendix M) and to a mythic image, the Intergalactic Council, labelled [SPEC].
 
-**Schools after the crown, in brief (white paper 9; full text in Appendix W9).** Schools and universities have long held a crown: the recognised right to say who knows what. White paper 9 argues that they are better placed to lead the passage to Civ2+ than to resist it. It proposes four moves. Redeploy staff whose roles AI changes, rather than discard them, with care for administrators and grant-funded researchers. Make experiments in what a school is routine, registered and reversible. Treat children as co-teachers, inside firm safeguards. And shift accreditation, in part, toward assessed bodies of work.
+**Schools after the crown, in brief (white paper 9; synopsis in Appendix W9).** Schools and universities have long held a crown: the recognised right to say who knows what. White paper 9 argues that they are better placed to lead the passage to Civ2+ than to resist it. It proposes four moves. Redeploy staff whose roles AI changes, rather than discard them, with care for administrators and grant-funded researchers. Make experiments in what a school is routine, registered and reversible. Treat children as co-teachers, inside firm safeguards. And shift accreditation, in part, toward assessed bodies of work.
 
 The evidence it engages cuts both ways [EST]. In one randomised trial, high-school students given an ordinary AI chat interface did much better on practice problems and worse on later unassisted exams. A version with teacher-designed guardrails, giving hints rather than answers, left exam scores no worse than controls. In another trial, a carefully designed AI tutor beat a strong classroom lesson. The lesson the paper draws is that teachers' expertise designed the guardrails in both.
 
@@ -1302,7 +1302,7 @@ Read with the paragraphs above, these eight are more threads of the same rope, m
 
 **The guess, corrected (3 of 4).** The rope is the Golden Braid, and the stool's legs are one lens on it, Golden Braid 2. So the riddle's "three strands" were never the whole thing. They were the view through one lens. As the Prologue said, the words "golden braid" are Douglas Hofstadter's, from *Gödel, Escher, Bach: an Eternal Golden Braid* (1979). His braid joined a logician, an artist and a composer around strange loops. Ours joins kinds of claim, and kinds of mind, around a test. The CoLaws turning on themselves (Chapter 19) is a strange loop in his sense [INT], and we owe him the habit of noticing one.
 
-**The Golden Braid Method, in brief (white paper 3; full text in Appendix W3).** White paper 3 turns this section into a method. A body of theory is one rope of many threads, never seen whole. Each named lens is a projection that shows a few threads, usually three. The first lens on reality is CoTrinity1: quantum, non-quantum and mythic, under the rule that no thread borrows another's authority [INT]. Somerville's CoLaw then separates confluence, agreement among independent threads, from echo, agreement from one hidden source. CoRelagram staves lay the threads flat, like the lines of music.
+**The Golden Braid Method, in brief (white paper 3; synopsis in Appendix W3).** White paper 3 turns this section into a method. A body of theory is one rope of many threads, never seen whole. Each named lens is a projection that shows a few threads, usually three. The first lens on reality is CoTrinity1: quantum, non-quantum and mythic, under the rule that no thread borrows another's authority [INT]. Somerville's CoLaw then separates confluence, agreement among independent threads, from echo, agreement from one hidden source. CoRelagram staves lay the threads flat, like the lines of music.
 
 The paper opens with its debt to Hofstadter, and it turns one of his strange loops on itself: the method is applied to the method. Its three hypotheses can fail. The braid's own seed, GB-T1, says problems seen through three threads are solved better than through any one [HYP]. A second says the fan-out, test, fan-in procedure can tell confluence from echo better than chance [HYP]. A third says reviewers who draw arguments as staves catch planted leg-smuggling more often than reviewers who use prose outlines [HYP]. None has been run.
 
@@ -1412,7 +1412,7 @@ A theory that wants to be proven wrong should do some of the work itself. Here i
 
 **9. CoTheoryAll+ reaches furthest, and may overreach.** The added Chapters 15, 16 and 22, the CoLaw candidates and the CoPriMath trial (DRAFT_R13) take on quantum foundations, cognitive science and the foundations of mathematics, each a field with experts far better placed than we are. We have tried to state the established positions fairly and to put our own on trial, but this is where an expert reader is most likely to find errors. Chapter 22 in particular is an imagined voice; if it reads as a claim of insight rather than an exercise, it has failed.
 
-**10. The white papers are first drafts.** The ten papers folded into this edition (Appendices W1 to W10) were drafted by one model in one day and self-reviewed by the same model. That is echo, by our own CoLaw. Each states its hypotheses with falsifiers, and none reports results. Treat them as programmes to be attacked, not findings to be cited.
+**10. The white papers are first drafts.** The first ten papers (synopses in Appendices W1 to W10) were first drafted by one model in one day and self-reviewed by the same model. That is echo, by our own CoLaw. Each states its hypotheses with falsifiers, and none reports results. Treat them as programmes to be attacked, not findings to be cited.
 
 ## Open questions
 
@@ -1448,7 +1448,7 @@ Most chapters closed with open questions. Here are the ones we think matter most
 13. **Encode Peano arithmetic in a formal CoPriMath** (CoPriMath on trial, F15). Decides whether CoPriMath is a candidate foundation or a house style.
 14. **Fix the CoDrake+ criteria in advance** (Appendix M). Cheap now and impossible later: the inversion point can only be tested against criteria written down before anyone knows the answer.
 15. **Type the CoParadoxes** (Appendix N): *paradoxes of the age of AIs and IAs, kept open and numbered*. Each entry asks artists, philosophers, CoMaticians (*anyone who tries to write a problem in CoPriMath so that it can be checked*) and scientists for a different kind of answer.
-16. **Run the white papers' first tests** (Appendices W1 to W10), starting with those that need no new data.
+16. **Run the white papers' first tests** (Appendix Q lists them; Appendices W1 to W10 name the smallest next step for each), starting with those that need no new data.
 
 ## The riddle, answered (4 of 4)
 
@@ -2850,7 +2850,7 @@ Credit is open. It goes to the contributing AI models, credited together, alphab
 
 Behind all of them stand the millions of contributors from the past, on whose shoulders we all stand. We thank especially those from whom we borrowed or received help during more than 26.5 years of CoCivium's research and development, much of it out of public view. This is gratitude, not a claim about any particular person. Because this is a living book, we also thank the contributions still to come. We thank models not yet made, and people who have not yet reviewed or contributed in any other way. We thank all beings who may wish to influence or change the work. No single AI is ever the sole author, and no single human either. **Credit is left open**, because no one can yet say cleanly where a human's ideation ends and a model's elaboration begins, and we would rather admit that than pretend. We owe it all to all.
 
-**Editions.** Living edition 7 (27 December 2026) adds a one-page core route ("Read this first"), a single evidence atlas of every test (Appendix Q), a synopsis of white paper 11 (Appendix W11), Plate 1, the seven CoGaps in the Glossary, a where-next page, and shared, generic credit. It removes no forecast, test or ID, and changes no label. The full history of editions 1 to 6 is kept, word for word, in EDITIONS.md in the book's repository. How CoCivium builds, checks and releases its books is in *The Steward's Field Manual* (in preparation).
+**Editions.** Living edition 8 (January 2027) replaces the ten white papers printed in full with a one-page synopsis of each, because the printed copies had fallen behind the corrected papers. It removes no forecast, test or ID, and changes no label. A numbered edition never changes once it is out; new ones come on the first Thursday of a month at most. Living edition 7 (27 December 2026) adds a one-page core route ("Read this first"), a single evidence atlas of every test (Appendix Q), a synopsis of white paper 11 (Appendix W11), Plate 1, the seven CoGaps in the Glossary, a where-next page, and shared, generic credit. It removes no forecast, test or ID, and changes no label. The full history of editions 1 to 6 is kept, word for word, in EDITIONS.md in the book's repository. How CoCivium builds, checks and releases its books is in *The Steward's Field Manual* (in preparation).
 
 The steward, rick Ballard, has read every edition so far. Most AI review so far has come from the same model lineage that drafted the book, so by the book's own CoLaw of Confluence it is a weak signal, not a pass (Chapter 23, item 4). On 27 December 2026 a model from a different lineage critiqued all ten CoCivium books and the white papers cold. Its main recommendation, to strengthen white papers 6, 10 and 11 before adding new ones, is applied in their live revisions (Appendix W11). Where the book touches real physics, mathematics, psychology, economics or history, claims were checked against published sources, listed below. Any error that remains is ours.
 
@@ -2890,7 +2890,7 @@ Sources for claims labelled [EST]. Where a source is general background rather t
 - Quine, W. V. O. (1962). Paradox. *Scientific American*, 206(4), 84–96; reprinted as "The Ways of Paradox" in *The Ways of Paradox and Other Essays* (Harvard University Press, revised edition 1976). Text at https://math.dartmouth.edu/~matc/Readers/HowManyAngels/WaysofParadox/WaysofParadox.html . Strathern, M. (1997). "Improving ratings": audit in the British university system. *European Review*, 5(3), 305–321. Moravec, H. (1988). *Mind Children*. Harvard University Press. Jevons, W. S. (1865). *The Coal Question*. Macmillan. Polanyi, M. (1966). *The Tacit Dimension*. Doubleday. (Appendix N.)
 - Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267. (Chapter 19, candidate CoLaws; via white paper 1.)
 - rick Ballard (2026). *After the Last Bubble: Planning the Passage to Civ2+*. Abstract for the Club of Rome. A historical asset, kept unchanged in CoCivium's *The Order of Collapsing Norms*, https://github.com/CoCivium/CollapsingNorms . (Chapter 20.)
-- The ten white papers (Appendices W1 to W10) keep their own reference lists; their linked sources also appear in Appendix P.
+- The white papers keep their own reference lists, in the papers themselves; the sources linked in their first drafts also appear in Appendix P.
 
 **Futures at a glance** (Chapter 21 and Appendix A; figures checked 25 December 2026)
 - Nasdaq-100 about 20% below its early-October 2026 record by 25 November 2026: Bloomberg, "Nasdaq 100 Set for Bear Market as AI Trade Unravels at the Seams" (25 November 2026), https://news.bgov.com/international-trade/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams . By 10 December the Nasdaq Composite was 15.45% below its 6 October record close: 24/7 Wall St (11 December 2026), https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/ . Record close 27,599.89 (6 October 2026): 24/7 Wall St (17 December 2026), https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/ ; close of 25,017.28 on 21 December 2026: BBN Times, https://www.bbntimes.com/financial/nasdaq-climbs-0-52-to-25-017-28-as-broadcom-gains-and-anthropic-falls-on-its-nasdaq-100-debut ; close of 25,028.96 on 23 December 2026 (about 9% below the record): TechFlow, https://www.techflowpost.com/en-US/newsletter/151034/us-stocks-close-dec23-2026-nasdaq-up-anthropic . The Nasdaq-100 was about 14% below its record on 4 December: InvestingCube (7 December 2026), https://www.investingcube.com/indices/nasdaq-100-forecast-rebound-stalls-below-28000/ .
@@ -4480,18 +4480,15 @@ Status today: as far as this edition knows, none of these tests has been settled
 
 # R&D appendices: the white papers
 
-*Skip if: you are not assessing research. Each paper is retold in plain words in the chapter named at its head.*
+*Skip if: you are not assessing research. Each paper is retold in plain words in the chapter that uses it.*
 
-These are ten white papers, draft 0.1, dated 26 December 2026, plus a synopsis of an eleventh (Appendix W11). The ideas, research direction and core hypotheses are rick Ballard's. Contributing AI models drafted the text from CoCivium's public materials, for the steward to revise with AIs and on his own. Each paper is printed whole, with its own labels, references and section numbers, except for one cut: its "How to assess this paper" section. All ten carried the same framework, so it is printed once, in Appendix W0, and applies to every paper unchanged.
+Earlier editions printed ten white papers here in full. **This edition prints a one-page synopsis of each, and says where the living paper is.** There were two reasons. The papers are corrected more often than a book should change, so the printed copies had begun to fall behind; the copies of papers 6 and 8 were already out of date. And the same text in two places leaves a reader unsure which one to cite. **Please cite the paper.**
 
-Four notes for readers.
+Every test in these papers is still in this book, in the evidence atlas (Appendix Q). Every hypothesis keeps the book's clock: unless its paper gives another date, it lapses at the end of 2031 if nobody has tested it. The full text of draft 0.1 stays in living edition 7, which does not change.
 
-- **Labels.** The papers use [EST], [HYP], [INT] and [SPEC] as this book does (Appendix D). Every [HYP] in them keeps the book's clock: unless the paper gives another date, it lapses at the end of 2031 if it has not been tested, and a lapsed hypothesis counts for nothing.
-- **References.** Each paper keeps its own reference list and keys. In most papers "CoCivium (2026a)" is an earlier working draft of this book; its chapter numbers match this edition's.
-- **Review.** Every self-review printed here was done by the model lineage that drafted the papers. That is an echo, not an independent review (Chapter 8). A cold critique by a model of another lineage followed on 27 December 2026; papers 6, 10 and 11 have since been revised (R1) in the live versions at github.com/CoCivium/CoCivium/tree/main/docs/Whitepapers, which supersede the 0.1 text printed here where they differ. In white paper 7, the faith exemplars should be read by members of each tradition before the paper circulates widely.
-- **Appendix Z.** Some papers end with their own "Appendix Z: Beyond flat-pack". That label belongs to the paper, not to this book.
+The papers are working drafts. None has been reviewed by an independent human specialist yet. Shorter papers, some with small results, are listed with them at github.com/CoCivium/CoCivium/tree/main/docs/Whitepapers.
 
-# Appendix W0. How to assess these papers (printed once)
+# Appendix W0. How to assess these papers
 
 This framework is offered beside, not in place of, any university's or journal's criteria. It is open: anyone may use it, adapt it or reject it. It asks six questions. A reviewer may score each 0 (absent), 1 (partial) or 2 (met), with one sentence of reasons. The scores are for discussion, not a pass mark.
 
@@ -4502,1777 +4499,105 @@ This framework is offered beside, not in place of, any university's or journal's
 5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
 6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
 
-A reviewer who scores one of these papers low on criterion 3 and high on criterion 2 has read it correctly. Each sets out a research programme. None reports the results of the tests it proposes.
-
-The steward offers the framework as part of a live experiment. Either working closely with AIs makes people measurably more capable, or the criteria for research degrees will need to evolve, or both (white paper 8 and section 4 of white paper 5).
-
-# Appendix W1. CoScendence: A Candidate Law for Co-evolving Alien Minds
+# Appendix W1. CoScendence: A Candidate Law for Co-evolving Alien Minds (synopsis)
 
 *A research ladder from human volunteers to synthetic minds, with a first participant-study design*
 
-*Skip if: the plain retelling in Chapter 10 was enough. This is white paper 1, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 10. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP01_coscendence.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+Humans now work daily with synthetic minds whose mechanisms differ from ours. This paper states a candidate law, CoScendence: when two kinds of mind work in sustained coupling, both change, and the coupling is healthy only if joint capability rises while each partner's unaided capability and independence do not fall. The strong form cannot fail and is labelled speculation; narrower hypotheses are given falsifiers and tests. A research ladder begins with human minds, where measurement is most mature, and carries validated measures up to human–synth pairs, synthetic internals and multi-agent systems. It answers the objection that a single computation knows nothing of relations. A pre-registrable study design for adult volunteers pairs logged first-person reports with third-person measures, under ethics-board approval and with no drugs. No data have been collected. In plain words, it would be wrong if months of working with an AI left people's own abilities unchanged, or if an AI that asks and hints taught them no more than one that simply answers.
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+**The smallest honest next step:** two raters score the same twenty unaided tasks, and we publish how far they agree.
 
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-Humans now work daily with synthetic minds whose mechanisms differ from ours. This paper states a candidate law, CoScendence: when two kinds of mind work in sustained coupling, both change, and the coupling is healthy only if joint capability rises while each partner's unaided capability and independence do not fall. The strong form cannot fail and is labelled speculation; narrower hypotheses are given falsifiers and tests. A research ladder begins with human minds, where measurement is most mature, and carries validated measures up to human–synth pairs, synthetic internals and multi-agent systems. It answers the objection that a single computation knows nothing of relations. A pre-registrable study design for adult volunteers pairs logged first-person reports with third-person measures, under ethics-board approval and with no drugs. No data have been collected.
-
-## 1. The problem
-
-First, synthetic minds ("synths", meaning AI systems) are alien in how they work [EST]. A trained network can store more features than it has dimensions by overlapping them (Elhage et al., 2022). Their errors are often shared: on one benchmark, when two large language models both erred, they gave the same wrong answer about 60% of the time (Kim et al., 2025). Synths run as many simultaneous copies and learn mostly in training rather than in use.
-
-Second, humans are coupling with these minds at scale, and early studies suggest this changes the human side. In a survey of 319 knowledge workers, higher confidence in generative AI went with less critical thinking (Lee et al., 2025). An EEG study of 54 participants found weaker neural connectivity during essay writing with a language model than without one (Kosmyna et al., 2025). It is a small, unreplicated preprint: a signal, not a finding [EST as reported; the effect is unconfirmed].
-
-Which change is good? "The pair produces more" is not enough: a pair can produce more while one partner withers.
-
-## 2. CoScendence, defined
-
-CoCivium uses **CoScendence** for humanity's never-complete growing-up alongside AIs and, later, IAs (CoCivium's term for "Intelligent Aliens": successor minds alien enough that our words "think" and "feel" fit them poorly). Its plain twin is *growing up together with AI, without becoming one*. CoCivium's sources use the word with three facets (CoCivium, 2026a, ch. 10):
-
-1. **Personal experience:** one mind reshaped by close, daily work with AI.
-2. **Shared growing-up:** humans and synths rising together without merging ("not ascend alone, not transcend away").
-3. **The pace gap:** a mind's ideas outgrowing the shared language for them, creating duties of pacing and translation.
-
-rick Ballard has described the personal facet as a first-person account of phases: empowerment, then estrangement, then a return of feeling (rick Ballard, RickPublic, 2026-12-13). He framed the pace gap as an ethical problem: "normal" works as a social compression algorithm, and a mind that outruns it owes translation to the people around it (rick Ballard, RickPublic, 2026-05-25). CoCivium's Golden Braid passage supplies the test that unites the facets: participants should "become more capable without becoming less independent" (CoCivium, 2026b).
-
-## 3. The candidate law
-
-**Strong form [SPEC].** *All minds in sustained coupling co-evolve.* This cannot fail, since any two interacting systems change each other a little. We keep it as a stance and claim nothing from it. It is the CoScendence instance of Margulis's candidate CoLaw, "All things co-evolve; some loops close" (CoCivium, 2026a, ch. 19).
-
-**Working form [INT].** *When two kinds of mind work in sustained coupling, both change. The coupling is CoScendent when joint capability rises while each partner's unaided capability and independence do not fall. The partner that outpaces the other carries duties of pacing and translation.* This is a definition plus a value judgement. It says what to measure, not how often the good case happens.
-
-Three hypotheses make the working form testable.
-
-**H1, measurable change [HYP].** Twelve weeks of daily AI-assisted work changes adults' unaided performance on held-out tasks, relative to an active control. The direction is not predicted.
-*Falsifier:* no difference between arms as large as a pre-registered smallest effect of interest (Cohen's d = 0.5), shown by equivalence testing.
-*Test:* Study CS-1, section 6.
-
-**H2, return is possible and depends on mode [HYP].** A learning-oriented mode of AI use (the synth asks, hints and withholds final answers until the person attempts them) yields joint gains *and* unaided gains. An answer-first mode yields joint gains with unaided losses.
-*Falsifier:* the learning-oriented arm shows no unaided gain over the active control, or the answer-first arm shows no unaided loss relative to it. Either failure fails the hypothesis as stated.
-*Test:* Study CS-1, comparing three arms on the primary outcome.
-
-**H3, the pace gap is real and can be narrowed [HYP].** Heavier coupling widens the gap between a person's working vocabulary and that of their peers, and a translation practice narrows it.
-*Falsifier:* lexical divergence (section 6.4) does not rise with hours of coupling, or the translation practice does not reduce peer-rated difficulty of understanding.
-*Test:* Study CS-1 secondary outcomes, with a nested randomisation of a translation practice within the AI arms.
-
-## 4. Why start with humans [INT]
-
-Humans are not simple minds. The claim is narrower. Of the minds we can study now, humans are the ones whose *measurement* carries the fewest unknown variables. A human has one body, one continuous memory and one life history. Psychometrics, neuroimaging and ethics procedures are mature, and methods exist for judging first-person reports.
-
-A synth has open variables no field yet controls. Which instance is "the" participant? Does a context window count as memory? Is a change in behaviour a change in the mind, or in the prompt? So the ladder starts where measurement is mature. That is a method choice, not a claim about which minds matter more.
-
-## 5. The research ladder
-
-| Rung | Minds studied | Unit of analysis | Main measures |
-|---|---|---|---|
-| R0 | one human, over time | the person | unaided tasks; calibrated forecasts; logged first-person reports |
-| R1 | human–human pairs and small groups | the dyad or group | the same, plus joint performance and mutual comprehensibility |
-| R2 | human–synth pairs | the coupled episode | human measures, plus synth-side adaptation within and across sessions |
-| R3 | synth internals | activations and circuits | interpretability probes paired with the synth's own reports |
-| R4 | synth–synth systems | the multi-agent loop | echo (shared errors), drift, joint calibration |
-| R5 | more alien synths and IAs | to be decided | measures carried up from R0–R4, revalidated [SPEC] |
-
-**The transfer rule.** A measure moves up a rung only with a validation record on the lower rung, a stated reason it should mean the same thing higher up, and a check that it does. R1 separates the effects of coupling as such from those of coupling with a synth; without it, a change at R2 could be the effect of working closely with anyone.
-
-### 5.1 The stall, and how the ladder passes it
-
-The ladder meets an objection at R3: *a single computation knows nothing of relations.* A forward pass maps an input to an output, with no partner and no history. So, the objection runs, co-evolution cannot be found inside a synth, and the ladder stalls. It passes this point in three ways.
-
-**First, the premise is too strong [EST].** In current architectures, one forward pass does compute relations. Attention is a pairwise operation: every token's representation is updated by weighted comparison with every other token in context (Vaswani et al., 2017). Networks given a relational module do much better on relational reasoning tasks than comparable networks without one (Santoro et al., 2017). More to the point, a model can represent its interlocutor: Chen et al. (2024) read an open-source chat model's internal estimates of the user's age, gender, education and socioeconomic status from its activations. A computation that represents its partner knows something of a relation.
-
-**Second, relations live at the level of the coupled system [INT].** Even if no single computation held any relation, the ladder would not stall. One neuron firing knows nothing of a friendship, yet friendships are studied: the relation belongs to the coupled system over time. Distributed cognition makes this the unit of analysis: a ship's navigation team computes what no single member holds (Hutchins, 1995). So at R2 and above, the unit is the *episode* or the *loop*, not the forward pass. The question at R3 becomes: which internal states carry the traces the relation leaves?
-
-**Third, the human method carries across, with care [EST for the finding; HYP for the transfer].** R0 pairs first-person reports with third-person measures. A synth's analogue is its self-report paired with interpretability measurements. Lindsey (2026) injected known concept representations into models' activations; some models sometimes detected and named the injected concept, though unreliably. This gives the pairing method a foothold.
-
-**H4, transfer of the pairing method [HYP].** Synth self-reports about their own processing match interpretability measurements more often than chance, and the match rate can be improved and validated the way human report methods were.
-*Falsifier:* across a pre-registered battery of concept-injection and steering trials, the model's reports about whether and what was altered do not exceed a matched chance baseline at the 5% level, or the match does not survive a change of prompt wording.
-*Test:* replicate the concept-injection protocol on at least two open-weight models from different developers, with prompts paraphrased by people blind to the condition.
-
-If H4 fails, the ladder does not stall. It proceeds at R3 on third-person measures alone: a weaker programme, but still a programme.
-
-### 5.2 Rungs R4 and R5
-
-At R4 the main hazard is **echo**: agreement from a shared hidden source, mistaken for independent confirmation (CoCivium, 2026a, ch. 8). Correlated errors across models make this a measured risk (Kim et al., 2025). At R5 there is nothing to study yet; the ladder promises only a kit of measures with known failure modes [SPEC].
-
-## 6. Study CS-1: a participant-study design
-
-This is a design for review. No participant has been recruited; no data exist.
-
-### 6.1 Approvals and rails
-
-- Research ethics board approval before any recruitment; public pre-registration of hypotheses, outcomes and analysis before any data collection.
-- **Adults only** (18 and over), able to give informed consent, recruited by open call. No one is recruited through a personal relationship with the investigators.
-- **No drugs.** The study gives no stimulants, psychoactive substances or supplements, and asks participants not to start any for it. Usual prescribed medication stays unchanged, and any change is reported.
-- Screening, a referral path to clinical care, and pre-registered stopping rules for distress. Participants are told the study is not treatment.
-- Participants own their logs and may withdraw and have their data deleted at any time. Released data are de-identified and carry a published hash, so later changes can be detected.
-
-### 6.2 Arms
-
-Participants are randomised to three arms for 12 weeks, about 45 minutes a day on standard reasoning, writing and forecasting tasks:
-
-- **A, answer-first:** a general AI assistant in its default mode.
-- **B, learning-oriented:** the same assistant, instructed to ask, hint and withhold final answers until the participant attempts them.
-- **C, active control:** web search and reference tools, no generative AI.
-
-Within arms A and B, half are also randomised to a weekly **translation practice**: explaining one new idea to a non-specialist peer volunteer, who rates how easy it was to follow.
-
-### 6.3 First-person measures
-
-- A brief daily structured log: what was attempted, what felt understood, what felt delegated.
-- Descriptive Experience Sampling for three days at weeks 0, 6 and 12. A beeper prompts a report of the moment just before it sounded, followed by a careful interview (Hurlburt and Schwitzgebel, 2007).
-- **The separation task.** Participants sort a sample of their own logged statements into metaphor, lived experience, theory and literal claim; blind raters sort the same statements; agreement is the measure. This operationalises a criterion from CoCivium's CoScendence chapter (CoCivium, 2026a, ch. 10).
-
-### 6.4 Third-person measures
-
-- **Primary: unaided transfer.** Held-out problems at weeks 0, 6 and 12, solved without any tools, scored blind.
-- **Calibration:** Brier scores on forecasting questions that resolve during the study.
-- **Correction ability:** detecting planted errors in AI-written text.
-- **Lexical divergence:** distance between each participant's weekly writing and a fixed reference corpus of peer writing, using pre-registered measures.
-- **Comprehensibility:** peer volunteers' ratings in the translation practice.
-- **Optional EEG** at sites that have it, as a secondary and exploratory measure.
-
-### 6.5 Size and analysis
-
-Detecting d = 0.5 between two arms with 80% power at a two-sided 5% level needs about 64 per arm. A two one-sided equivalence test with bounds of ±0.5 needs about 69 per arm. We plan 75 per arm (225 in all), before dropout. Analysis is by intention to treat, with mixed-effects models over the three time points. The study reports all outcomes, including those that embarrass the candidate law.
-
-## 7. Prior work
-
-**Augmentation and symbiosis.** Licklider (1960) proposed "man-computer symbiosis". Engelbart (1962) framed computing as augmenting human intellect. CoScendence inherits their optimism and adds a condition: the human's unaided capability and independence must be measured, not assumed.
-
-**Extended and distributed cognition.** Clark and Chalmers (1998) argued that cognition can extend into reliably coupled tools. Hutchins (1995) showed cognition distributed across people and instruments. These supply section 5.1's unit of analysis. CoScendence asks, in addition, what the coupling does to each partner once uncoupled.
-
-**Offloading.** When people expect information to stay available, they remember where to find it better than the information itself (Sparrow et al., 2011). Risko and Gilbert (2016) review cognitive offloading as a trade-off, often a sensible one. Work on generative AI points to reduced critical effort under high trust in the tool (Lee et al., 2025; Gerlich, 2025). This motivates H2's answer-first arm. It also warns that offloading is not harm by default.
-
-**Co-evolution in biology.** Ehrlich and Raven (1964) described reciprocal change between butterflies and plants. Janzen (1980) warned against calling any interaction "coevolution" without evidence of reciprocal change. The strong form of CoScendence is that loose usage, which is why it is labelled [SPEC]. Margulis's endosymbiotic theory (Sagan, 1967) shows that some couplings fuse.
-
-**First-person methods.** Nisbett and Wilson (1977) showed that people often cannot report the causes of their own behaviour. Varela (1996) proposed neurophenomenology, pairing trained first-person reports with neural measures; Lutz and Thompson (2003) developed it. Hurlburt and Schwitzgebel (2007) debated whether trained reports of momentary experience can be trusted. CS-1 uses these methods because of those doubts.
-
-**Machine behaviour.** Rahwan et al. (2019) called for studying AI systems as a behavioural science would; Lindsey (2026) brings controlled methods to machine self-report.
-
-**What this paper adds.** Each component exists; the contribution is the combination: a two-sided criterion for healthy coupling (joint gain *without* unaided loss, for both partners), a ladder with an explicit transfer rule, an answer to the "single computation" objection, and the pairing of first- and third-person evidence carried across substrates.
-
-## 8. Limitations
-
-- **No evidence is presented.** Every hypothesis is untested; the paper's value depends on its tests being run.
-- **The healthy-coupling criterion is a value judgement.** People may rationally accept lower unaided skill for higher joint output, as many did with calculators. Read it as a default to argue with, not a norm to impose.
-- **Twelve weeks is short.** CS-1 can detect early change, not long-run trajectories.
-- **Synth-side change is hard to define.** Deployed models change through developer updates, not through coupling with one user. In CS-1 the synth partner is fixed by design.
-- **Self-selection.** Volunteers may not represent the population.
-- **The essay sources are first-person.** The phases in rick Ballard's posts are one account. They generate hypotheses; they are not data.
-- **Author proximity.** CS-1 should be analysed by a team without a stake in the outcome.
-
-## References
-
-- Chen, Y., et al. (2024). Designing a dashboard for transparency and control of conversational AI. arXiv:2406.07882.
-- Clark, A., and Chalmers, D. (1998). The extended mind. *Analysis*, 58(1), 7–19.
-- CoCivium (2026a). *CoTheoryAll*, edition 4 working draft, December 2026. github.com/CoCivium.
-- CoCivium (2026b). The Golden Braid, manuscript passage R1.1, 25 December 2026. github.com/CoCivium/CoCivium (docs/Public/LastPhD/20261214/); coordination at github.com/CoCivium/CoCivium/issues/570.
-- Ehrlich, P. R., and Raven, P. H. (1964). Butterflies and plants: a study in coevolution. *Evolution*, 18(4), 586–608.
-- Elhage, N., et al. (2022). Toy models of superposition. *Transformer Circuits Thread*; arXiv:2209.10652.
-- Engelbart, D. C. (1962). *Augmenting Human Intellect: A Conceptual Framework*. Stanford Research Institute, Summary Report AFOSR-3223.
-- Gerlich, M. (2025). AI tools in society: impacts on cognitive offloading and the future of critical thinking. *Societies*, 15(1), 6.
-- Hurlburt, R. T., and Schwitzgebel, E. (2007). *Describing Inner Experience? Proponent Meets Skeptic*. MIT Press.
-- Hutchins, E. (1995). *Cognition in the Wild*. MIT Press.
-- Janzen, D. H. (1980). When is it coevolution? *Evolution*, 34(3), 611–612.
-- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
-- Kosmyna, N., et al. (2025). Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task. arXiv:2506.08872 (preprint).
-- Lee, H.-P., Sarkar, A., Tankelevitch, L., et al. (2025). The impact of generative AI on critical thinking: self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. *Proceedings of CHI 2025*, article 1121. ACM.
-- Licklider, J. C. R. (1960). Man-computer symbiosis. *IRE Transactions on Human Factors in Electronics*, HFE-1, 4–11.
-- Lindsey, J. (2026). Emergent introspective awareness in large language models. arXiv:2601.01828.
-- Lutz, A., and Thompson, E. (2003). Neurophenomenology: integrating subjective experience and brain dynamics in the neuroscience of consciousness. *Journal of Consciousness Studies*, 10(9–10), 31–52.
-- Nisbett, R. E., and Wilson, T. D. (1977). Telling more than we can know: verbal reports on mental processes. *Psychological Review*, 84(3), 231–259.
-- Rahwan, I., et al. (2019). Machine behaviour. *Nature*, 568, 477–486.
-- rick Ballard, RickPublic, 2026-05-25. The problem with CoScendence, Part II. https://rickpublic.substack.com/p/the-problem-with-coscendence-part
-- rick Ballard, RickPublic, 2026-12-13. Coscendence and rickurves. https://rickpublic.substack.com/p/coscendence-and-rickurves
-- Risko, E. F., and Gilbert, S. J. (2016). Cognitive offloading. *Trends in Cognitive Sciences*, 20(9), 676–688.
-- Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14(3), 255–274.
-- Santoro, A., et al. (2017). A simple neural network module for relational reasoning. *Advances in Neural Information Processing Systems 30*.
-- Sparrow, B., Liu, J., and Wegner, D. M. (2011). Google effects on memory: cognitive consequences of having information at our fingertips. *Science*, 333(6043), 776–778.
-- Varela, F. J. (1996). Neurophenomenology: a methodological remedy for the hard problem. *Journal of Consciousness Studies*, 3(4), 330–349.
-- Vaswani, A., et al. (2017). Attention is all you need. *Advances in Neural Information Processing Systems 30*.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W2. Rendered Mathematics
+# Appendix W2. Rendered Mathematics (synopsis)
 
 *How the media of writing may have bounded the mathematics humans could find, and CoPriMath as a search for non-flat primitives*
 
-*Skip if: the plain retelling in Chapter 2 was enough. This is white paper 2, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 2. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP02_rendered-mathematics.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+Mathematics grew up on clay, papyrus, quill and paper, and later on screens. These media are flat, sequential and symbolic. This paper argues that they have shaped which mathematics, and so which science, humans could find. It does not claim that mathematics is arbitrary. It claims that the order and reach of discovery have tracked what could be written down cheaply. It reviews historical cases where a change of rendering changed what could be done, and recent machine-learning results where models trained on raw data found structure in their own representations. So far, each such structure either reduces to known mathematics or remains unexplained. The paper presents CoPriMath, CoCivium's relations-first notation, as a search for "non-flat primitives". It gives an operational definition and three hypotheses, each with a falsifier and a test. In plain words, it would be wrong if new ways of writing mathematics were not followed by new kinds of result, or if a richer way of drawing it helped nobody solve new problems.
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+**The smallest honest next step:** two people independently sort fifty dated advances as needing a new medium or not, and we publish how far they agree.
 
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-Mathematics grew up on clay, papyrus, quill and paper, and later on screens. These media are flat, sequential and symbolic. This paper argues that they have shaped which mathematics, and so which science, humans could find. It does not claim that mathematics is arbitrary. It claims that the order and reach of discovery have tracked what could be written down cheaply. It reviews historical cases where a change of rendering changed what could be done, and recent machine-learning results where models trained on raw data found structure in their own representations. So far, each such structure either reduces to known mathematics or remains unexplained. The paper presents CoPriMath, CoCivium's relations-first notation, as a search for "non-flat primitives". It gives an operational definition and three hypotheses, each with a falsifier and a test.
-
-## 1. The claim
-
-A mathematician thinks with a medium in hand. For most of history that medium has been a flat surface, marked in sequence, with discrete symbols. Call these three properties **flat**, **sequential** and **symbolic**.
-
-**H1, medium-bounding [HYP].** *The media used to render mathematics have bounded which mathematics humans found, and when. Mathematics that compresses well into flat, sequential, symbolic marks was found earlier and developed further. Mathematics that needs many dimensions, continuity or simultaneity at once was found later, or by detours.*
-
-The claim is about discovery, not truth. A theorem proved on paper is not less true for being proved on paper. The claim is that the medium acts like a streetlight: we searched where it lit the ground.
-
-The idea comes from rick Ballard's notes of 26 December 2026, which ask whether observers with other media, such as synthetic minds working in very high-dimensional representations, "might find other primitives" (CoCivium, 2026c). This paper tries to make that question testable.
-
-## 2. Cases where a change of rendering changed the mathematics [EST]
-
-The following cases are well documented. Whether they support H1 is an interpretation, discussed in section 3.
-
-**Positional numerals.** Leonardo of Pisa's *Liber Abaci* (1202) brought Hindu–Arabic positional numerals to a wide European readership. Over the following centuries, written algorithms replaced reckoning on a counting board (Cajori, 1928–29). Positional notation lets the page do work that counting boards left to the hands.
-
-**Symbolic algebra.** Before Viète and Descartes, algebra was written in words and abbreviations. Letters for unknowns and given quantities, and exponents as raised numerals, compressed problems that had filled paragraphs into lines (Cajori, 1928–29). Whitehead (1911) put the effect well: a good notation relieves the brain of unnecessary work and sets it free for harder problems.
-
-**Calculus notation.** Newton and Leibniz developed the calculus independently. Leibniz's *dx* and ∫ notation spread on the Continent. In Britain, Newton's dot notation stayed standard for much of the eighteenth century. In 1812 Babbage, Herschel and Peacock formed the Analytical Society, in part to bring Continental notation and methods to Cambridge (Cajori, 1928–29). How much of Britain's slower progress in analysis was due to notation, rather than institutions and national loyalty, is debated.
-
-**The lettered diagram.** Netz (1999) argued that Greek deductive mathematics was shaped by two tools: the diagram labelled with letters, and a small, formulaic technical vocabulary. On his account, the form of Greek proof is partly a product of how it was rendered.
-
-**Diagrams in physics.** Feynman diagrams spread after 1949 as a way to organise calculations in quantum electrodynamics. Kaiser (2005) traced how they travelled through training and changed what physicists could calculate in practice.
-
-**Two-dimensional algebra.** Ordinary algebra is written as one-dimensional strings. Penrose's graphical notation and later "string diagrams" draw certain algebraic structures in the plane. Joyal and Street (1991) proved such planar diagrams a sound calculus for monoidal categories. Coecke and Kissinger (2017) rebuilt much of quantum theory in this graphical language, where many derivations become short picture-rewrites.
-
-**Computation.** Lorenz (1963) noticed sensitive dependence on initial conditions in the output of a numerical weather model. Fractal geometry reached a wide audience through computer graphics (Mandelbrot, 1982). The four colour theorem was proved in 1976 with a computer checking cases no human could (Appel and Haken, 1977). In each, a new medium changed what was found.
-
-**Perception of notation.** Notation is not read as pure abstract symbols. Landy and Goldstone (2007) found that physical spacing in equations affected people's judgements about operator precedence. When spacing conflicted with the rules, accuracy fell. Reasoning with symbols, on this evidence, is partly visual.
-
-**Material devices.** Overmann (2023) traces how tallies, tokens, fingers and other material devices took part in the emergence of number concepts. This builds on material engagement theory, which treats things as part of thinking (Malafouris, 2013).
-
-## 3. What the cases show, and what they do not [INT]
-
-The cases show that rendering changes the cost of doing mathematics. They do not show that it bounds the *range* of mathematics. Three readings fit them.
-
-- **Weak reading.** Media change speed and convenience. Given enough time, the same mathematics would be found in any medium.
-- **Middle reading.** Media change the order of discovery. Because later work builds on earlier work, order shapes what exists at any date, and so which science could use it.
-- **Strong reading.** Some mathematics cannot be found at all by minds limited to flat, sequential, symbolic media, however much time they have.
-
-The middle reading is plausible and testable. The strong reading is [SPEC]: we cannot list mathematics we have not found. H1 commits to the middle reading.
-
-The steward's image of an observer working in thousands of dimensions at once, seeing primitives we cannot, is [SPEC] and stays an image here.
-
-## 4. Wigner's puzzle, reconsidered [INT]
-
-Wigner (1960) called the usefulness of mathematics in physics "unreasonable" and a gift "we neither understand nor deserve". Hamming (1980) offered partial explanations. Among them: we see what we look for, and we select the kinds of mathematics we use.
-
-H1 adds a specific selection effect. If our media favoured mathematics that compresses into flat symbol strings, and physics was written in that mathematics, the fit between them is partly built in. We may have found the laws our notation could state briefly, and called the brevity elegance. This does not dissolve Wigner's puzzle: prediction of new phenomena, such as the positron from Dirac's equation, is not explained by selection after the fact. It narrows the puzzle.
-
-## 5. Learned representations as observers in other media
-
-Machine-learning systems trained on raw data form internal representations that are high-dimensional, continuous and processed in parallel. They are the nearest thing we have to observers in a non-flat medium. What have they found? [EST for each result.]
-
-- **Reduction to known mathematics.** A small transformer trained on modular addition learned to compute it using discrete Fourier transforms and trigonometric identities (Nanda et al., 2023). The structure was found without notation, and it was known mathematics.
-- **Rediscovery.** Symbolic regression guided by neural networks recovered all 100 equations in a test set drawn from the *Feynman Lectures on Physics* (Udrescu and Tegmark, 2020). The targets were known forms.
-- **Guided intuition.** Machine learning helped mathematicians spot a new relation between algebraic and geometric invariants of knots and support a conjecture in representation theory (Davies et al., 2021). The results were then proved by humans, in standard mathematics.
-- **New constructions in new renderings.** FunSearch found new large cap sets, written as computer programs rather than formulas (Romera-Paredes et al., 2024). AlphaTensor found matrix multiplication algorithms that beat the best known for some sizes, including 4×4 matrices in arithmetic modulo 2 with 47 multiplications (Fawzi et al., 2022). These are new results, stated in standard terms.
-- **Unexplained variables.** Chen et al. (2022) trained a system on video of physical systems and asked it how many state variables each needed. For a double pendulum it estimated 4.7, close to the known 4. Two of its variables loosely matched the arms' angles; the other two, the team reported, "remain a mystery". Lipson remarked that some phenomena may seem complex because we use "the wrong set of variables" (Columbia Engineering, 2022).
-- **Convergence.** Huh et al. (2024) argue that representations learned by different models, on different data and modalities, are converging toward a shared statistical model of reality. If so, the medium of the learner matters less than H1 suggests.
-
-So far, then, the record is mixed. Learned representations reduce to known mathematics, rediscover it, or produce results that humans then state in it. The one suggestive case (Chen et al.) is unexplained, not shown to be better.
-
-## 6. CoPriMath: a search for non-flat primitives
-
-**What CoPriMath is now [EST, as a description of CoCivium's materials].** CoPriMath is CoCivium's relational notation. Its plain twin is "a maths of relations that rarely says 'equals'". It writes relations before things, and it uses equality only inside a stated closed system (CoCivium, 2026a, ch. 22 and app. E; CoCivium, 2026d). It borrows openly from relation algebra, category theory, braid groups and type theory. Today it is a house style and a notation. It is not a foundation, and it has no machine-checked results.
-
-**The larger ambition [HYP, with its own trial].** rick Ballard proposes CoPriMath as a relations-first re-founding of mathematics. CoTheoryAll puts that ambition on trial with four tests: translation of an accepted foundation in a proof assistant, consistency, fruitfulness, and adoption as weak evidence. Its dated forecast fails if no machine-checked encoding recovering Peano arithmetic is published by the end of 2031 (CoCivium, 2026a, app. E). Precedents show such re-foundings can be done: Lawvere's arrows-first theory of sets (1964) and univalent foundations (Univalent Foundations Program, 2013).
-
-**The proposal here [INT].** This paper reframes CoPriMath less as a finished notation and more as a *search programme*. Its target is the non-flat primitive.
-
-**Definition.** A structure counts as a **non-flat primitive** if it meets three conditions.
-
-1. **Recurrence without echo.** It appears in the learned representations of at least three models that differ in architecture, developer and training data. The independence matters. Models from shared sources make correlated errors (Kim et al., 2025), so agreement among them may be echo, not confluence.
-2. **No short flat description.** Its shortest description in a fixed standard formal language, found by a pre-registered search (symbolic regression and program synthesis with stated budgets), exceeds a pre-set length.
-3. **Gain.** Adding it to the best standard-notation model improves compression or prediction on held-out scientific data by a pre-registered margin.
-
-Condition 2 alone would admit noise; condition 3 alone, known mathematics in disguise. Together they define something worth finding.
-
-## 7. Hypotheses and tests
-
-**H1, medium-bounding, historical test [HYP].**
-*Test:* Pre-register a list of media transitions with dates: positional numerals in Europe, print, symbolic algebra, Leibnizian calculus notation, interactive computer graphics. Historians who do not know the hypothesis code a standard chronology of major advances. Compare the rate of advances that *depend on* the new rendering, in the 40 years after each transition, with matched earlier windows.
-*Falsifier:* rendering-dependent advances do not rise after transitions more than other advances do, at the 5% level.
-*Known confound:* transitions travel with economic and institutional change; comparing rendering-dependent with other advances in the same windows reduces this.
-
-**H2, non-flat primitives exist and can be found [HYP].**
-*Test:* Train at least three architecturally distinct models on the same raw observational data (video of physical systems, as in Chen et al., 2022), with no symbolic labels. Extract latent variables; test cross-model alignment, description length and predictive gain on held-out systems.
-*Falsifier:* every recurring structure found reduces to known mathematics with no gain in compression or prediction (the falsifier in rick Ballard's seed note; CoCivium, 2026c).
-*Dates:* register by the end of 2027; report by the end of 2029. If not run by the end of 2031, the hypothesis lapses and counts for nothing.
-
-**H3, rendering changes human reach [HYP].**
-*Test:* Randomise adult learners with matched prior training to learn one topic (for example, the symmetry groups of four-dimensional polytopes) through either a textbook treatment or an interactive rendering they can rotate and slice. Assess both groups on the same symbolic post-test and on novel problems.
-*Falsifier:* the rendering group performs no better on novel problems than the textbook group, at the 5% level, with a pre-registered smallest effect of interest.
-This tests the cognitive half of H1. Landy and Goldstone (2007) make a positive result plausible, not assured.
-
-If H2 fails and H3 succeeds, the medium shapes human discovery but machines find nothing new: the middle reading of H1 is favoured over the strong one. If H2 succeeds, the strong reading gains its first evidence.
-
-## 8. Prior work
-
-**Embodied mathematics.** Lakoff and Núñez (2000) argue that mathematics comes from the body through conceptual metaphor: arithmetic as collecting objects, numbers as points on a path. This paper agrees that the source of mathematics shapes its content, but locates part of the bound in the *rendering medium*, which can change, not only in the body, which changes slowly. So it predicts that changing the medium changes the reach, as H1 and H3 test. The book has drawn critical responses from mathematicians and mathematics educators (for example, Schiralli and Sinclair, 2003); the present argument does not depend on its details.
-
-**The history of notation.** Cajori (1928–29) remains the standard catalogue. Iverson (1980) argued, from the design of programming languages, that notation is a tool of thought, not a record of it. Netz (1999) made the strongest case that a rendering practice shaped a whole mathematical culture. Rotman (1987) traced how the sign for zero reshaped mathematical writing. This paper extends these arguments from particular notations to general properties of the medium.
-
-**Wigner and his respondents.** Wigner (1960) posed the puzzle. Hamming (1980) offered selection effects. Section 4 offers a specific, testable selection effect.
-
-**Mathematical practice.** Thurston (1994) argued that mathematical understanding lives in many modes (language, vision, motion sense, logic, intuition) and that written proofs carry only part of it. That is close to the present view.
-
-**Learned representations.** Section 5 engages the strongest results. The Platonic representation hypothesis (Huh et al., 2024) is the most serious rival to H2: if representations converge whatever the learner, the medium may matter little. H2 is designed so that this rival can win.
-
-**What this paper adds.** It names the three properties of the medium (flat, sequential, symbolic) and separates three readings of the claim. It defines a non-flat primitive operationally, with an echo safeguard. And it states three tests, one historical, one computational and one experimental, that could each fail.
-
-## 9. Limitations
-
-- **No new evidence.** The paper re-reads published cases and proposes tests. It reports no data.
-- **Confounding.** Media transitions coincide with changes in wealth, institutions and population. Section 7 reduces this. It does not remove it.
-- **Medium versus mind.** "Flat and sequential" may describe the limits of human working memory as much as the page. If so, changing the medium will help less than H1 implies.
-- **Survivorship.** Media that were tried and gave nothing may be missing from the historical record.
-- **Definitions.** "Major advance" and "rendering-dependent" require judgement, so the tests depend on pre-registered coding rules and coder agreement.
-- **CoPriMath's status.** It is a notation today. Calling it a search programme is a proposal. Nothing here shows it can find what it seeks.
-
-## References
-
-- Appel, K., and Haken, W. (1977). Every planar map is four colorable. Part I: Discharging. *Illinois Journal of Mathematics*, 21(3), 429–490.
-- Cajori, F. (1928–29). *A History of Mathematical Notations*, 2 vols. Open Court.
-- Chen, B., et al. (2022). Automated discovery of fundamental variables hidden in experimental data. *Nature Computational Science*, 2, 433–442.
-- CoCivium (2026a). *CoTheoryAll*, edition 4 working draft, December 2026 (ch. 22; app. E, "CoPriMath on trial"). github.com/CoCivium.
-- CoCivium (2026c). CoSeeds: shells, rendered maths, merged faiths, civilisations. Steward's working notes, 26 December 2026 (unpublished).
-- CoCivium (2026d). CoTerm Atlas R1, entry "CoPriMath". github.com/CoCivium.
-- Coecke, B., and Kissinger, A. (2017). *Picturing Quantum Processes*. Cambridge University Press.
-- Columbia Engineering (2022). Columbia engineering roboticists discover alternative physics. News release, July 2022. https://www.engineering.columbia.edu/news/lipson-chen-ai-alternative-physics
-- Davies, A., et al. (2021). Advancing mathematics by guiding human intuition with AI. *Nature*, 600, 70–74.
-- Fawzi, A., et al. (2022). Discovering faster matrix multiplication algorithms with reinforcement learning. *Nature*, 610, 47–53.
-- Hamming, R. W. (1980). The unreasonable effectiveness of mathematics. *American Mathematical Monthly*, 87(2), 81–90.
-- Huh, M., Cheung, B., Wang, T., and Isola, P. (2024). Position: the Platonic representation hypothesis. *Proceedings of ICML 2024*, PMLR 235.
-- Iverson, K. E. (1980). Notation as a tool of thought. *Communications of the ACM*, 23(8), 444–465.
-- Joyal, A., and Street, R. (1991). The geometry of tensor calculus, I. *Advances in Mathematics*, 88(1), 55–112.
-- Kaiser, D. (2005). *Drawing Theories Apart: The Dispersion of Feynman Diagrams in Postwar Physics*. University of Chicago Press.
-- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
-- Lakoff, G., and Núñez, R. E. (2000). *Where Mathematics Comes From: How the Embodied Mind Brings Mathematics into Being*. Basic Books.
-- Landy, D., and Goldstone, R. L. (2007). How abstract is symbolic thought? *Journal of Experimental Psychology: Learning, Memory, and Cognition*, 33(4), 720–733.
-- Lawvere, F. W. (1964). An elementary theory of the category of sets. *Proceedings of the National Academy of Sciences*, 52(6), 1506–1511.
-- Lorenz, E. N. (1963). Deterministic nonperiodic flow. *Journal of the Atmospheric Sciences*, 20(2), 130–141.
-- Malafouris, L. (2013). *How Things Shape the Mind: A Theory of Material Engagement*. MIT Press.
-- Mandelbrot, B. B. (1982). *The Fractal Geometry of Nature*. W. H. Freeman.
-- Nanda, N., Chan, L., Lieberum, T., Smith, J., and Steinhardt, J. (2023). Progress measures for grokking via mechanistic interpretability. *International Conference on Learning Representations (ICLR 2023)*.
-- Netz, R. (1999). *The Shaping of Deduction in Greek Mathematics: A Study in Cognitive History*. Cambridge University Press.
-- Overmann, K. A. (2023). *The Materiality of Numbers: Emergence and Elaboration from Prehistory to Present*. Cambridge University Press.
-- Romera-Paredes, B., et al. (2024). Mathematical discoveries from program search with large language models. *Nature*, 625, 468–475.
-- Rotman, B. (1987). *Signifying Nothing: The Semiotics of Zero*. Macmillan.
-- Schiralli, M., and Sinclair, N. (2003). A constructive response to "Where mathematics comes from". *Educational Studies in Mathematics*, 52(1), 79–91.
-- Thurston, W. P. (1994). On proof and progress in mathematics. *Bulletin of the American Mathematical Society*, 30(2), 161–177.
-- Udrescu, S.-M., and Tegmark, M. (2020). AI Feynman: a physics-inspired method for symbolic regression. *Science Advances*, 6(16), eaay2631.
-- Univalent Foundations Program (2013). *Homotopy Type Theory: Univalent Foundations of Mathematics*. Institute for Advanced Study.
-- Whitehead, A. N. (1911). *An Introduction to Mathematics*. Williams and Norgate.
-- Wigner, E. P. (1960). The unreasonable effectiveness of mathematics in the natural sciences. *Communications on Pure and Applied Mathematics*, 13(1), 1–14.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W3. The Golden Braid Method
+# Appendix W3. The Golden Braid Method (synopsis)
 
 *Theories as superimposed threads, lenses as projections, and a test for telling confluence from echo*
 
-*Skip if: the plain retelling in section 22.3 was enough. This is white paper 3, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 19. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP03_golden-braid-method.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+The Golden Braid method treats a body of theory as one rope of many superimposed threads, never seen whole. Each named lens is a projection that shows a few threads, usually three. The paper sets out the method and its first lens on reality, CoTrinity1, which braids quantum, non-quantum and mythic threads under a rule that no thread may borrow another's authority. It applies Somerville's CoLaw, "Fit is a hint, not a proof", to separate confluence (agreement among independent threads) from echo (agreement from a shared hidden source). It introduces CoRelagram staves, a notation that lays threads flat like the lines of a musical staff. The name and the habit of braiding strands into one theme come from Douglas Hofstadter's *Gödel, Escher, Bach*, credited in full. Three hypotheses are stated with falsifiers and tests. None has been run. In plain words, the method would fail if three threads together predicted no better than the best single one.
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+**The smallest honest next step:** the small panel test reported in white paper 21, repeated by someone else on their own questions.
 
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-The Golden Braid method treats a body of theory as one rope of many superimposed threads, never seen whole. Each named lens is a projection that shows a few threads, usually three. The paper sets out the method and its first lens on reality, CoTrinity1, which braids quantum, non-quantum and mythic threads under a rule that no thread may borrow another's authority. It applies Somerville's CoLaw, "Fit is a hint, not a proof", to separate confluence (agreement among independent threads) from echo (agreement from a shared hidden source). It introduces CoRelagram staves, a notation that lays threads flat like the lines of a musical staff. The name and the habit of braiding strands into one theme come from Douglas Hofstadter's *Gödel, Escher, Bach*, credited in full. Three hypotheses are stated with falsifiers and tests. None has been run.
-
-## 1. A debt, stated first
-
-The words "golden braid", and the habit of braiding several strands into one theme, come from Douglas Hofstadter's *Gödel, Escher, Bach: an Eternal Golden Braid* (1979). The book won the 1980 Pulitzer Prize for General Nonfiction [EST]. It braids the work of a logician, an artist and a composer to ask how meaning and selfhood can arise from formal systems built of meaningless parts. Its central device is the **strange loop**: a hierarchy that, followed upward, returns to where it began. Hofstadter developed the idea further in *I Am a Strange Loop* (2007).
-
-GEB is also a lesson in form. Its chapters alternate with dialogues, many modelled on Bach's canons and fugues, so the book does what it describes: independent voices make one piece.
-
-This paper's subject is different: a working method for handling many theories at once, not a theory of mind. But the image is Hofstadter's, and so is the conviction that braiding unlike strands shows what no strand shows alone. CoCivium's practice is to thank GEB wherever the braid is used, and to keep mining its strange loops and self-reference, with citation (CoCivium, 2026c). Section 6 applies one of GEB's loops to the method itself.
-
-## 2. The method
-
-### 2.1 One rope, many threads [INT]
-
-The Golden Braid (plain twin: *one rope of many threads; each lens shows you a few of them*) is a way of looking. A body of theory is pictured as one rope of many threads, superimposed. No one sees the whole rope. Each named braid is a **lens**: a projection that shows a few threads, usually three, and how they cross (CoCivium, 2026b).
-
-Three lenses are numbered so far.
-
-| Braid | Lens | Three main threads | Status |
-|---|---|---|---|
-| Golden Braid 1 | economic | supply, demand, G_dSide | the original |
-| Golden Braid 2 | reality | quantum, non-quantum, mythic | also CoTrinity1 |
-| Golden Braid 3 | not yet named | human, synth, CoWatchers | candidate |
-
-**G_dSide** ranks options by what they do for futures that cannot pay or vote. **CoWatchers** are "those who may be watching", a thread labelled [SPEC] because nothing licenses the audience it names. The **Co-n-ads** (CoTrinity, CoQuadraty, and so on) count how many threads are in view.
-
-### 2.2 Why projections [EST for the mathematics; INT for the analogy]
-
-The projection image has a precise model. Radon (1917) showed that a function can be reconstructed from its integrals along lines. Computed tomography rests on that result: many flat X-ray projections, taken from different angles, recover a three-dimensional interior. No single projection is the object. Enough well-chosen projections determine it.
-
-Two lessons follow. No lens is the rope; a lens taken for the whole rope is the method's main failure mode. And projections help most when their angles differ: two X-rays from almost the same angle add little to one. This is where confluence and echo enter (section 4).
-
-### 2.3 Why three [EST for the mathematics; INT for the convention]
-
-Two facts make three a natural minimum. Three points not on a line fix a plane; each further independent point can fix one more dimension. And the braid group on two strands is commutative, while on three strands it is not. If σ₁ crosses strands one and two, and σ₂ crosses strands two and three, then σ₁σ₂ ≠ σ₂σ₁ (Artin, 1925). Three strands is the smallest braid in which the order of crossings carries information.
-
-The steward calls working in threes a tradition, not a law: "it becomes merely tradition to work in trinities or more, so that orthogonalities may better apply" (CoCivium, 2026b). Threads are chosen as close to independent as possible.
-
-## 3. CoTrinity1: quantum, non-quantum, mythic
-
-### 3.1 The three threads [INT]
-
-Golden Braid 2, CoCivium's lens on reality, braids three kinds of claim (CoCivium, 2026a, ch. 4 and ch. 22).
-
-- **Quantum.** Claims about how relations behave before they leave a lasting record: superposition, interference, entanglement.
-- **Non-quantum.** Claims about the stable, shared, countable world of records, measurements and classical science.
-- **Mythic.** Claims that carry meaning, motive and compressed memory: stories, images and rituals. These are handled by **mythops**, CoCivium's practice of handling myth so that it inspires without posing as evidence.
-
-A bridge between the first two threads exists in physics. Zurek's quantum Darwinism proposes that the classical world is what many environmental copies of a quantum record agree on (Zurek, 2009) [EST that the programme exists; its completeness is debated].
-
-### 3.2 The rule: strands are not legs [INT]
-
-The mythic thread is the method's most exposed choice; admitting myth invites the charge of mysticism. The answer is a rule. Each thread describes only what it describes well. A crossing may relate threads; it may not transfer authority between them. CoCivium calls the violation **leg-smuggling**: using the prestige of physics to sell a myth ("quantum healing"), or using a myth's emotional force to settle a question of fact.
-
-Myth cannot measure a photon; physics cannot say what a life means. When a myth makes an empirical claim, that claim is judged by the non-quantum thread's standards. Where it cannot be tested, it is labelled [SPEC] and kept as an image.
-
-### 3.3 Why keep the mythic thread at all [INT]
-
-Because people act on meaning, and a theory of human and synthetic futures that leaves out meaning leaves out a cause of action. The mythic thread is in the braid to be seen, not believed. CoCivium borrows the *shape* of a trinity, in respect to traditions that hold threes sacred, and makes no theological claim.
-
-## 4. Confluence and echo
-
-### 4.1 Somerville's CoLaw [INT as a working rule]
-
-CoCivium's first CoLaw is named for Mary Somerville, whose *On the Connexion of the Physical Sciences* (1834) showed how the separate sciences of her day fit together:
-
-> **Somerville's CoLaw of Confluence.** When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof. Short form: "Fit is a hint, not a proof." (CoCivium, 2026a, ch. 8)
-
-Its practice has four steps: **fan out** to more independent lines; **test** each claim before it carries weight; **fan in**, keeping what fits from every side; and **record** the inspection, so belief and evidence can be compared later.
-
-### 4.2 Echo [EST for the phenomenon; INT for the name]
-
-The CoLaw's shadow is **echo**: agreement from one hidden source, mistaken for independent support. Three witnesses who read the same newspaper are one witness.
-
-Echo is now measurable in synthetic minds. When two large language models both erred on one benchmark, they chose the same wrong answer about 60% of the time; shared developers and architectures, and higher accuracy, went with more shared errors (Kim et al., 2025). A panel of emulated reviewers generated by one model is the textbook echo. CoCivium uses such panels, and the CoLaw applies to them: their agreement is a weak signal, not a pass (CoCivium, 2026a, ch. 8).
-
-### 4.3 What the braid adds
-
-In the braid, confluence has a geometric meaning. Threads chosen to be near-orthogonal are like X-rays from different angles. Their agreement constrains the rope. Threads that share a source are like X-rays from one angle. Their agreement only repeats itself.
-
-So every lens carries an obligation: state how independent its threads are, and how that was judged.
-
-## 5. CoRelagram staves
-
-A **CoRelagram** is a diagram of relations with stated meaning. In its staff form, introduced on 25 December 2026, it "begins with three lines, like the staves of music, and more get added as more flows seem prime" (CoCivium, 2026b). One line stands for each thread in view. Events sit on lines. Crossings mark where threads relate. Two endings are distinguished. A loop that fans back in ends with a double bar (`||`), like the end of a piece. A fan-out that does not fan back in ends with a snap (`<`), left open on purpose.
-
-```text
-closed loop (fans back in):
-human ---o-----o--||
-synth ---|--o--|--||
-watch ---o--|--o--||
-
-left open (snap):
-human ---o--------<
-synth ---|--o-----<
-watch ---o--|-----<
-```
-
-`o` an event on a thread · `|` a crossing (threads relate) · `||` closed · `<` snap (open on purpose)
-
-Staff and braid are one grammar in two poses: drawn straight, a staff; twisted together, the braid. The staff shows sequence and endings; the braid shows that the threads are one rope.
-
-**Priors [EST].** The musical staff dates to medieval practice. Swimlane and sequence diagrams in software also lay parallel actors flat and draw messages between them. Braid diagrams in topology are the closest mathematical relative. The staff form's additions are modest [INT]: lines bound to a named lens, crossings that must declare whether authority passes (it may not), and endings that say whether a loop closed.
-
-**Use [INT].** A reviewer can draw an argument as a staff and look at each crossing. A crossing where a quantum claim supports a mythic conclusion, or the reverse, is a candidate leg-smuggle. That gives the notation a job that can be tested (H3 below).
-
-## 6. The method applied to itself [INT]
-
-A method meant for any body of theory can, in Hofstadter's spirit, be turned on itself. This paper is one lens on the method, with three threads: Hofstadter's braid, the mathematics of projections and braids, and CoCivium's working practice.
-
-The method also faces its own echo test. G_dSide or the mythic thread appears in every numbered lens so far, and all three lenses were named by one steward. That recurrence is an observation about how the lenses were chosen, not a finding about the world (CoCivium, 2026b). It would weigh more if a lens named by someone else showed the same.
-
-## 7. Hypotheses and tests
-
-**H1, GB-T1: more threads, better judgement [HYP].** Problems seen through a three-thread lens are solved better than problems seen through any single thread (CoCivium, 2026b).
-*Test:* at least 60 pre-registered forecasting or decision questions that resolve within 12 months, each paired with a named braid suited to it. Matched teams (human, synth or mixed), on the same time and compute budget, are randomly assigned to single-thread arms (one per thread) or a three-thread arm. Answers are scored by Brier score and judged blind.
-*Falsifier:* the three-thread arm fails to beat the best single-thread arm by at least 5% in Brier score with a 95% interval excluding zero; or it wins only where the threads' errors are strongly correlated (echo, not confluence).
-*Dates:* register by 30 June 2027; report by 31 December 2028. If not run by the end of 2031, the hypothesis lapses and counts for nothing.
-
-**H2, echo can be detected [HYP].** The fan-out, test, fan-in procedure can tell confluence from echo better than chance (CoCivium, 2026a, ch. 8).
-*Test:* build a set of agreements whose provenance is known: some from truly independent sources, some from a secretly shared source (for example, several language models repeating the same error from one widely copied page). Analysts blind to provenance apply the procedure and classify each.
-*Falsifier:* classification accuracy is not better than chance at the 5% level.
-
-**H3, staves expose leg-smuggling [HYP].** Reviewers who draw arguments as CoRelagram staves detect planted cross-thread authority transfers more often than reviewers who use prose outlines.
-*Test:* 40 short arguments, half with a planted leg-smuggle, randomised across two groups of trained reviewers.
-*Falsifier:* the staff group's detection rate is not higher at the 5% level, or its false-alarm rate rises enough to cancel the gain (pre-registered threshold).
-
-## 8. Prior work
-
-**Hofstadter.** Section 1 credits the name, the image and the habit of braiding unlike strands. GEB's subject is self-reference and the origin of the self. This method's subject is the handling of many theories at once. The debt is in the image and the conviction, not the content.
-
-**Consilience and robustness.** Whewell (1840) named the "consilience of inductions": independent classes of fact converging on one hypothesis. Levins (1966) argued that when several models with different simplifying assumptions agree, the result is robust: "our truth is the intersection of independent lies". Wimsatt (1981) generalised this into robustness analysis. The strongest criticism is Orzack and Sober (1993): agreement among models proves little if they share a false assumption. That criticism is the echo problem, stated a generation earlier. The braid method accepts it and builds it in, as the independence obligation of section 4.3.
-
-**Convergent and discriminant validity.** Campbell and Fiske (1959) showed that a measure deserves trust when it agrees with different methods aimed at the same trait and disagrees with the same method aimed at different traits. This is confluence and echo in psychometric form, with a matrix to compute them.
-
-**Combining forecasts and diverse teams.** Bates and Granger (1969) showed that combined forecasts can beat their components. Clemen (1989) reviewed the evidence that gains are largest when errors are not correlated. Hong and Page (2004) modelled conditions under which diverse problem-solvers outperform groups of the individually best. GB-T1 rests on this literature. Its new part is choosing threads as lenses within one analysis, from a named braid.
-
-**Pluralism and perspectivism.** Feynman (1965) remarked that every good theoretical physicist knows six or seven different representations of the same physics. Cartwright (1999) described a "dappled world" governed by patchworks of laws. Mitchell (2003) defended integrative pluralism in biology. Giere (2006) and Massimi (2022) developed perspectival realism: scientific knowledge is always from a perspective, and perspectives can still be realist. The Golden Braid is close kin to perspectivism. It adds a working format: numbered lenses, a stated count of threads, and an independence check.
-
-**Complementarity and separate domains.** Bohr (1928) argued that some descriptions are mutually exclusive and yet jointly necessary. Gould (1997) proposed that science and religion are "non-overlapping magisteria". The braid differs from Gould: its threads do cross, and the crossings are recorded and checked. Critics replied that religions often make empirical claims (Dawkins, 2006); the braid judges any such claim on the non-quantum thread. Midgley (2003) argued that we need many maps of one world, and that myths are among the maps we live by. The mythic thread follows her.
-
-**What this paper adds.** A method joining four things usually kept apart: plural lenses, an independence check against echo, a rule against authority transfer between kinds of claim, and a notation showing all three; plus three tests that could fail.
-
-## 9. Limitations
-
-- **The framing is [INT].** The braid is a way of looking. Its value depends on H1–H3, none of which has been run.
-- **"Near-orthogonal" is loose.** For forecasting threads, independence can be measured through error correlation. For quantum, non-quantum and mythic threads, no measure exists yet.
-- **The mythic thread can be misread.** Readers may take its presence as endorsement of particular myths. The leg-smuggling rule guards against this on paper. Whether it works in practice is what H3 tests.
-- **Threes are a convention.** GB-T1 compares three threads with one, not with two or four.
-- **One originator.** All numbered lenses come from one steward, so the method's own record so far is at risk of echo (section 6).
-- **Echo in drafting.** One synthetic model drafted this from one set of sources; its internal agreement is not independent support.
-
-## References
-
-- Artin, E. (1925). Theorie der Zöpfe. *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg*, 4, 47–72.
-- Bates, J. M., and Granger, C. W. J. (1969). The combination of forecasts. *Operational Research Quarterly*, 20(4), 451–468.
-- Bohr, N. (1928). The quantum postulate and the recent development of atomic theory. *Nature*, 121, 580–590.
-- Campbell, D. T., and Fiske, D. W. (1959). Convergent and discriminant validation by the multitrait-multimethod matrix. *Psychological Bulletin*, 56(2), 81–105.
-- Cartwright, N. (1999). *The Dappled World: A Study of the Boundaries of Science*. Cambridge University Press.
-- Clemen, R. T. (1989). Combining forecasts: a review and annotated bibliography. *International Journal of Forecasting*, 5(4), 559–583.
-- CoCivium (2026a). *CoTheoryAll*, edition 4 working draft, December 2026 (ch. 4, 8, 22). github.com/CoCivium.
-- CoCivium (2026b). The Golden Braid, manuscript passage R1.1, 25 December 2026. github.com/CoCivium/CoCivium (docs/Public/LastPhD/20261214/); coordination at github.com/CoCivium/CoCivium/issues/570.
-- CoCivium (2026c). CoSeeds: shells, rendered maths, merged faiths, civilisations. Steward's working notes, 26 December 2026 (unpublished).
-- Dawkins, R. (2006). *The God Delusion*. Bantam Press.
-- Feynman, R. P. (1965). *The Character of Physical Law*. BBC Publications; MIT Press.
-- Giere, R. N. (2006). *Scientific Perspectivism*. University of Chicago Press.
-- Gould, S. J. (1997). Nonoverlapping magisteria. *Natural History*, 106 (March), 16–22, 60–62.
-- Hofstadter, D. R. (1979). *Gödel, Escher, Bach: an Eternal Golden Braid*. Basic Books.
-- Hofstadter, D. R. (2007). *I Am a Strange Loop*. Basic Books.
-- Hong, L., and Page, S. E. (2004). Groups of diverse problem solvers can outperform groups of high-ability problem solvers. *Proceedings of the National Academy of Sciences*, 101(46), 16385–16389.
-- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
-- Levins, R. (1966). The strategy of model building in population biology. *American Scientist*, 54(4), 421–431.
-- Massimi, M. (2022). *Perspectival Realism*. Oxford University Press.
-- Midgley, M. (2003). *The Myths We Live By*. Routledge.
-- Mitchell, S. D. (2003). *Biological Complexity and Integrative Pluralism*. Cambridge University Press.
-- Orzack, S. H., and Sober, E. (1993). A critical assessment of Levins's "The strategy of model building in population biology" (1966). *Quarterly Review of Biology*, 68(4), 533–546.
-- Radon, J. (1917). Über die Bestimmung von Funktionen durch ihre Integralwerte längs gewisser Mannigfaltigkeiten. *Berichte über die Verhandlungen der Königlich-Sächsischen Gesellschaft der Wissenschaften zu Leipzig, Mathematisch-Physische Klasse*, 69, 262–277.
-- Somerville, M. (1834). *On the Connexion of the Physical Sciences*. John Murray.
-- Whewell, W. (1840). *The Philosophy of the Inductive Sciences, Founded upon Their History*. John W. Parker.
-- Wimsatt, W. C. (1981). Robustness, reliability, and overdetermination. In M. B. Brewer and B. E. Collins (eds), *Scientific Inquiry and the Social Sciences*, 124–163. Jossey-Bass.
-- Zurek, W. H. (2009). Quantum Darwinism. *Nature Physics*, 5, 181–188.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W4. CoLaws: Working Rules That Know They Are Local
+# Appendix W4. CoLaws: Working Rules That Know They Are Local (synopsis)
 
 *Five candidate rules for an age of new minds, applied to themselves and compared with Asimov's laws and their successors*
 
-*Skip if: the plain retelling in Chapter 19 was enough. This is white paper 4, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 19. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP04_colaws.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+Rules for intelligent machines have usually been written as laws: universal, imposed and permanent, as in Asimov's Three Laws and their successors. This paper presents five CoLaws: working rules that state where they hold, how they could fail and when they expire. They are Somerville's ("Fit is a hint, not a proof"), Martineau's ("Every norm dies"), Poincaré's ("Theories fall; structure stays"), Uexküll's ("New minds, bigger maps") and Margulis's candidate ("All things co-evolve; some loops close"). For each, the paper gives prior work, counter-evidence and a testable form with a falsifier. It applies the five to themselves, admits that three share one root, and compares them with robot laws and AI principles. CoLaws do not replace ethics. They are rules about how to hold rules. Each has its own way to fail; Somerville's, for example, would be wrong if claims backed by several independent lines survived no better than claims backed by one.
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+**The smallest honest next step:** two outsiders sort forty norms as norm or need, and we publish how far they agree. Below 80%, that test is dead by its own rule.
 
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-Rules for intelligent machines have usually been written as laws: universal, imposed and permanent, as in Asimov's Three Laws and their successors. This paper presents five CoLaws: working rules that state where they hold, how they could fail and when they expire. They are Somerville's ("Fit is a hint, not a proof"), Martineau's ("Every norm dies"), Poincaré's ("Theories fall; structure stays"), Uexküll's ("New minds, bigger maps") and Margulis's candidate ("All things co-evolve; some loops close"). For each, the paper gives prior work, counter-evidence and a testable form with a falsifier. It applies the five to themselves, admits that three share one root, and compares them with robot laws and AI principles. CoLaws do not replace ethics. They are rules about how to hold rules.
-
-## 1. Why not "laws"
-
-The word "law" promises that a rule holds everywhere, is imposed from above, and lasts. Physics earns the word within stated domains; social science uses it loosely. Goodhart's law, in Strathern's (1997) phrasing, says that when a measure becomes a target it ceases to be a good measure: a reliable tendency, not a law of nature. Box (1976) reminded statisticians that since all models are wrong, the scientist cannot obtain a "correct" one. Cartwright (1983) argued that even fundamental laws of physics hold only under idealised conditions.
-
-CoCivium takes the hint and coins a word. A **CoLaw** is "a working rule that knows it is local, testable and temporary" (CoCivium, 2026a, ch. 19; CoCivium, 2026d). It is **scoped** (it says where it holds), **testable** (it names a way to prove it wrong, and a date), **mortal** (it expects to die, and if it is good, to leave its structure behind), **consented to** rather than imposed, and **shared** between humans and synthetic minds.
-
-The word is a choice, not a finding [INT], following rick Ballard's reading that no rail holds everywhere, even in a closed system. Each CoLaw is named for a figure whose work it reflects, usually one less recognised than their contribution; that too is a choice [INT].
-
-## 2. The five
-
-### 2.1 Somerville's CoLaw of Confluence
-
-> When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof. **"Fit is a hint, not a proof."**
-
-**Namesake [EST].** Mary Somerville's *On the Connexion of the Physical Sciences* (1834) showed how the sciences of her day fit together. A review of it, attributed to William Whewell, first printed the word "scientist"; Whewell (1840) later named the "consilience of inductions". He is remembered for the words; she much less.
-
-**Its shadow** is echo: agreement from one hidden source. When two large language models both erred on one benchmark, they gave the same wrong answer about 60% of the time (Kim et al., 2025).
-
-**Testable form [HYP].** Claims supported by several independent lines survive longer than claims supported by one strong line.
-*Test:* at least 200 pre-registered nineteenth- and twentieth-century claims, coded for lines of support before their fate is looked up.
-*Falsifier:* multi-line claims show no higher survival rate at the 5% level (CoCivium, 2026a, ch. 8).
-
-### 2.2 Martineau's CoLaw of Dying Norms
-
-> Every norm, in a specific form, has a finite life. **"Every norm dies."**
-
-**Namesake [EST].** Harriet Martineau's *How to Observe Morals and Manners* (1838) set out methods for observing what a society takes for granted. She is often remembered mainly as Comte's translator.
-
-**The strong form is [SPEC]:** "eventually" cannot be refuted.
-
-**Prior work [EST].** A committed minority of about 25% could overturn a group's established naming convention in an online experiment (Centola et al., 2018). Finnemore and Sikkink (1998) described a norm life cycle of emergence, cascade and internalisation. Collective attention, a related clock, is speeding up: hashtags stayed in Twitter's global top fifty for about 17.5 hours on average in 2013 and 11.9 hours in 2016 (Lorenz-Spreen et al., 2019).
-
-**Strongest counter-evidence [EST].** Brown (1991) lists features found in every known society, including incest avoidance. These look like norms that never died. One reading treats them as needs that particular norms serve: rules about which cousins may marry change; avoidance of close inbreeding does not. But redescribing every survivor as a need would make the CoLaw unfalsifiable, so definitions are fixed before looking.
-
-**Testable form [HYP].** Norm lifetimes are shortening.
-*Test (T15):* pre-register definitions of "norm" (a specific, dated rule recorded in sources such as etiquette manuals, legal codes or repeated surveys) and of its "death" (no longer endorsed by a majority, or no longer enforced). Sample at least 200 norms first recorded in 1850–1900 and 200 first recorded in 1950–2000, using survival analysis for norms still alive.
-*Falsifier:* the later norms' median lifetime is not shorter at the 5% level. The design itself fails first if two independent coding teams agree on fewer than 80% of norm-versus-need classifications (CoCivium, 2026a, ch. 17).
-
-### 2.3 Poincaré's CoLaw of Replacement
-
-> Every theory will be replaced; the best leave their structure behind. **"Theories fall; structure stays."**
-
-**Namesake [EST].** Poincaré (1902) argued that what survives a change of theory is the relations, not the objects. Worrall's (1989) structural realism develops this: when Fresnel's ether theory of light gave way to Maxwell's, the ether went and Fresnel's equations stayed.
-
-**Counter-evidence [EST].** Laudan (1981) listed successful theories later rejected, grounding the "pessimistic meta-induction". Psillos (1999) doubted that structure and content separate cleanly. Stanford (2006) argued that scientists routinely fail to conceive the alternatives that later replace their theories.
-
-**Testable form [HYP].**
-*Test (T16):* a pre-registered list of at least 30 documented theory replacements in physics, chemistry and biology since 1800. Independent historians score whether each successor kept its predecessor's main relations as a limit, special case or approximation.
-*Falsifier:* fewer than three-quarters did (CoCivium, 2026a, ch. 18).
-
-### 2.4 Uexküll's CoLaw of Enlarging Maps
-
-> Every new kind of mind enlarges the reality we can model, and changes the old map. **"New minds, bigger maps."**
-
-**Namesake [EST].** Uexküll (1934) argued that each animal lives in its own *Umwelt*, carved out by its senses and needs. Nagel (1974) argued that one could know every physical fact about echolocation and still not know what it is like to be a bat.
-
-**Prior work [EST].** Telescope and microscope are precedents, if instruments count as observers. Machine learning has added regularities no human had stated: AlphaFold's structure predictions (Jumper et al., 2021), and machine-guided conjectures in knot theory and representation theory later proved by humans (Davies et al., 2021).
-
-**Strongest rival [EST].** A new kind of mind may *shrink* the map by crowding out human ways of seeing. Stories written with AI help were rated more creative individually but were more similar to each other (Doshi and Hauser, 2024).
-
-**Testable form [HYP].**
-*Test (T17):* on a pre-registered dataset with held-out data, compare analysts alone with the same analysts plus a machine-learning system built on a different principle, over one year.
-*Falsifier:* the new observer yields no new validated regularity, or no prior category of the team's is revised (CoCivium, 2026a, ch. 19).
-
-### 2.5 Margulis's CoLaw of CoEvolution (candidate)
-
-> Things that persist together change each other, and some of those loops close, after which the partners are no longer separable. **"All things co-evolve; some loops close."**
-
-**Namesake [EST].** Lynn Margulis (published as Sagan, 1967) argued that mitochondria and chloroplasts descend from engulfed free-living bacteria: widely dismissed, then confirmed by molecular evidence.
-
-**The strong form is [SPEC]:** it cannot fail, since anything that touches changes. **The weak form is [EST]:** some loops close. Aphids depend on the bacterium *Buchnera* for essential amino acids; it cannot be cultured outside its host, and aphids cleared of it grow and reproduce poorly (Douglas, 1998).
-
-**A narrow, dated test [HYP].** Does a coupling that has come to sustain itself stay that way without help? *Wolbachia* (strain wMel) was released into *Aedes aegypti* in Niterói, Brazil, to reduce dengue. In zones 1 to 4, where releases ended in 2019, monitoring in July to October 2023 found wMel in 97–100% of mosquitoes screened, and notified dengue incidence was about 89% below the 2007–2016 baseline (Anders et al., 2025). This is not closure, since the mosquito lives well without the bacterium.
-*Prediction:* by the end of 2031, published surveillance of zones 1 to 4, from mosquitoes collected in 2029 or later, will report wMel in at least 80% of *Aedes aegypti* sampled, pooled across zones.
-*Falsifier:* such surveillance, published by then, reports less than 80%. If nothing is published, the prediction lapses and counts for nothing.
-
-It stays a candidate until someone states a measurable threshold separating couplings that fuse from those that drift (CoCivium, 2026a, ch. 19).
-
-## 3. The CoLaws applied to themselves
-
-A rule that exempts itself is not a rule, so the five are applied to the five [INT] (CoCivium, 2026a, ch. 19). Martineau's predicts that these CoLaws, in these forms, will die. Poincaré's predicts that, if good, their structure (scope, falsifier, date, lapse rule) will outlast their wording. Uexküll's predicts that the next kind of mind will redraw them. Margulis's says the CoLaws and their readers change each other. Somerville's asks whether those four agreements are independent, or one idea in four hats.
-
-**Somerville's question, answered honestly [INT].** Partly one idea. Martineau's, Poincaré's and Uexküll's CoLaws all express fallibilism, aimed at norms, theories and maps in turn. Their agreement is partly echo. Somerville's (about evidence) and Margulis's (about coupling) stand on different ground. The claim that the five stand or fall independently has no test yet, so it is [SPEC].
-
-**Self-reference without paradox [INT].** Self-applying rules can be paradoxical: Ross (1969) asked how a constitution's amendment clause can validly amend itself, and Suber (1990) explored the paradox at length. CoLaws avoid the worst of this because they are mainly empirical. Applied to themselves, they yield predictions, not contradictions.
-
-**A self-test [HYP].**
-*Prediction:* the rule set CoCivium uses at the end of 2036 will have changed the wording of at least three of the five CoLaws, and every CoLaw in it will still carry a scope, a falsifier and a date.
-*Falsifier:* the wording is unchanged (Martineau's fails in its own case) or the structure is dropped (Poincaré's fails in its own case).
-*Test:* an audit of CoCivium's public repository history by someone outside the project.
-
-## 4. Comparison with Asimov's laws and their successors
-
-Asimov's Three Laws, first stated together in "Runaround" (1942), forbid a robot to harm a human or let one come to harm, require obedience unless that conflicts with the First Law, and require self-protection unless that conflicts with either. A Zeroth Law, placing humanity above any individual, was stated outright in *Robots and Empire* (1985). Dilov (1974) added that a robot must establish its identity as a robot in all cases; Kesarovski (1983), that a robot must know it is a robot. Asimov's stories largely concern how the laws fail; Clarke (1993, 1994) analysed why they cannot be implemented as written.
-
-Later proposals moved the addressee from the machine to people. Murphy and Woods (2009) wrote three laws of "responsible robotics" for those who deploy robots. The EPSRC Principles of Robotics (Boden et al., 2017) hold that humans, not robots, are responsible agents. The Asilomar AI Principles (Future of Life Institute, 2017) and the OECD AI Principles (OECD, 2019) set out broad commitments. Pasquale (2020) proposed "new laws of robotics", including that AI should not counterfeit humanity. Constitutional AI (Bai et al., 2022) uses a written list of principles to shape a model during training. CoCivium's earlier "AI CoSanity Laws" belong here too: capability is not permission, tool success is not world success, systems must tell kinds of time apart, and no model or log gets universal authority (rick Ballard, RickPublic, 2026-08-17).
-
-| | Asimov (1942–85) | Successor principles (2009–2022) | CoLaws (2026) |
-|---|---|---|---|
-| Addressed to | the machine | designers, deployers, institutions; in Constitutional AI, the model in training | humans and synths alike |
-| Form | imperative | imperative or aspirational | mainly descriptive; used as working rules |
-| Scope | universal | usually universal within a sector | stated for each CoLaw |
-| Falsifiable | no | rarely | yes, each with a test and a date |
-| How they change | in fiction, by new laws added | revision through institutions | expected to die; structure meant to survive |
-| Consent | none | through institutional processes | intended, not yet operational |
-
-**What the comparison shows [INT].** Robot laws and AI principles are *normative*: they say what agents must or must not do. CoLaws are mostly *empirical*: they describe what tends to happen to evidence, norms, theories, maps and couplings. A CoLaw does not tell a robot not to harm anyone. What it offers the normative tradition is a form. Any principle, including the CoSanity Laws or a line in a model's constitution, can be written with a scope, a falsifier and a date. Asimov's stories show the cost of lacking it: laws stated as absolute fail by surprise.
-
-## 5. Prior work
-
-**Fallibilism.** Popper (1959) made falsifiability the mark of science. Lakatos (1970) showed how scientists protect a programme's core with auxiliary hypotheses, which is why each CoLaw separates a strong form ([SPEC]) from a testable form ([HYP]). Laudan (1981), Worrall (1989), Psillos (1999) and Stanford (2006) frame the debate Poincaré's CoLaw enters.
-
-**Local laws.** Box (1976), Cartwright (1983) and Strathern (1997) treat general statements as useful and limited; CoLaws add dates and lapse rules.
-
-**Robot laws and AI principles.** The strongest objection from this tradition is that society needs enforceable obligations, and CoLaws supply none. We accept that: CoLaws are a layer beneath obligations, about how to hold them.
-
-**What this paper adds.** Five empirical meta-rules, each with a strong form labelled as speculation, a testable form with a falsifier, and its strongest counter-evidence; their application to themselves, with an admitted partial echo and a self-test; and their format, offered to the normative tradition.
-
-## 6. Limitations
-
-- **Little evidence is new.** The cited studies are other people's. No CoLaw test has been run.
-- **Short forms mislead.** "Every norm dies" drops its scope, test and date. Quote the CoLaw, not just its handle.
-- **Partial echo.** The five may be closer to three ideas.
-- **Consent is aspirational.** No consent process exists yet.
-- **Namesakes are interpretive.** Each fit is CoCivium's reading.
-- **Proximity.** Proposed by the steward and drafted with AI help, the CoLaws need independent review before any is more than a candidate.
-
-## References
-
-- Anders, K. L., et al. (2025). Long-term durability and public health impact of city-wide wMel *Wolbachia* mosquito releases in Niterói, Brazil, during a dengue epidemic surge. *Tropical Medicine and Infectious Disease*, 10(9), 237.
-- Asimov, I. (1942). Runaround. *Astounding Science Fiction*, March 1942.
-- Asimov, I. (1985). *Robots and Empire*. Doubleday.
-- Bai, Y., et al. (2022). Constitutional AI: harmlessness from AI feedback. arXiv:2212.08073.
-- Boden, M., Bryson, J., Caldwell, D., et al. (2017). Principles of robotics: regulating robots in the real world. *Connection Science*, 29(2), 124–129.
-- Box, G. E. P. (1976). Science and statistics. *Journal of the American Statistical Association*, 71(356), 791–799.
-- Brown, D. E. (1991). *Human Universals*. McGraw-Hill.
-- Cartwright, N. (1983). *How the Laws of Physics Lie*. Oxford University Press.
-- Centola, D., Becker, J., Brackbill, D., and Baronchelli, A. (2018). Experimental evidence for tipping points in social convention. *Science*, 360(6393), 1116–1119.
-- Clarke, R. (1993, 1994). Asimov's laws of robotics: implications for information technology. *IEEE Computer*, 26(12), 53–61, and 27(1), 57–66.
-- CoCivium (2026a). *CoTheoryAll*, edition 4 working draft, December 2026 (ch. 8, 17, 18, 19). github.com/CoCivium.
-- CoCivium (2026d). CoTerm Atlas R1, entries "CoLaw" and "CoLaws". github.com/CoCivium.
-- Davies, A., et al. (2021). Advancing mathematics by guiding human intuition with AI. *Nature*, 600, 70–74.
-- Dilov, L. (1974). *Пътят на Икар* (*The Way of Icarus*). Novel, in Bulgarian.
-- Doshi, A. R., and Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. *Science Advances*, 10(28), eadn5290.
-- Douglas, A. E. (1998). Nutritional interactions in insect-microbial symbioses: aphids and their symbiotic bacteria *Buchnera*. *Annual Review of Entomology*, 43, 17–37.
-- Finnemore, M., and Sikkink, K. (1998). International norm dynamics and political change. *International Organization*, 52(4), 887–917.
-- Future of Life Institute (2017). Asilomar AI Principles.
-- Jumper, J., et al. (2021). Highly accurate protein structure prediction with AlphaFold. *Nature*, 596, 583–589.
-- Kesarovski, N. (1983). The fifth law of robotics. Short story, in Bulgarian.
-- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
-- Lakatos, I. (1970). Falsification and the methodology of scientific research programmes. In I. Lakatos and A. Musgrave (eds), *Criticism and the Growth of Knowledge*, 91–196. Cambridge University Press.
-- Laudan, L. (1981). A confutation of convergent realism. *Philosophy of Science*, 48(1), 19–49.
-- Lorenz-Spreen, P., Mønsted, B. M., Hövel, P., and Lehmann, S. (2019). Accelerating dynamics of collective attention. *Nature Communications*, 10, 1759.
-- Martineau, H. (1838). *How to Observe Morals and Manners*. Charles Knight.
-- Murphy, R. R., and Woods, D. D. (2009). Beyond Asimov: the three laws of responsible robotics. *IEEE Intelligent Systems*, 24(4), July/August 2009.
-- Nagel, T. (1974). What is it like to be a bat? *Philosophical Review*, 83(4), 435–450.
-- OECD (2019). Recommendation of the Council on Artificial Intelligence. OECD/LEGAL/0449.
-- Pasquale, F. (2020). *New Laws of Robotics: Defending Human Expertise in the Age of AI*. Belknap Press of Harvard University Press.
-- Poincaré, H. (1902). *La Science et l'hypothèse*. Flammarion. English translation: *Science and Hypothesis* (1905).
-- Popper, K. R. (1959). *The Logic of Scientific Discovery*. Hutchinson.
-- Psillos, S. (1999). *Scientific Realism: How Science Tracks Truth*. Routledge.
-- rick Ballard, RickPublic, 2026-08-17. The AI CoSanity Laws. https://rickpublic.substack.com/p/the-ai-cosanity-laws
-- Ross, A. (1969). On self-reference and a puzzle in constitutional law. *Mind*, 78(309), 1–24.
-- Sagan, L. (1967). On the origin of mitosing cells. *Journal of Theoretical Biology*, 14(3), 255–274.
-- Somerville, M. (1834). *On the Connexion of the Physical Sciences*. John Murray.
-- Stanford, P. K. (2006). *Exceeding Our Grasp: Science, History, and the Problem of Unconceived Alternatives*. Oxford University Press.
-- Strathern, M. (1997). "Improving ratings": audit in the British university system. *European Review*, 5(3), 305–321.
-- Suber, P. (1990). *The Paradox of Self-Amendment: A Study of Logic, Law, Omnipotence, and Change*. Peter Lang.
-- Uexküll, J. von (1934). *Streifzüge durch die Umwelten von Tieren und Menschen*. Springer. English translation by J. D. O'Neil: *A Foray into the Worlds of Animals and Humans* (University of Minnesota Press, 2010).
-- Whewell, W. (1840). *The Philosophy of the Inductive Sciences, Founded upon Their History*. John W. Parker.
-- Worrall, J. (1989). Structural realism: the best of both worlds? *Dialectica*, 43(1–2), 99–124.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W5. What is a civilisation?
+# Appendix W5. What is a civilisation? (synopsis)
 
 *Inclusiveness as a definition, and what it would have to predict*
 
-*Skip if: the plain retelling in Chapter 20 was enough. This is white paper 5, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 20. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP05_what-is-a-civilisation.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+There is no agreed definition of a civilisation. Existing definitions count cities, writing, energy use or shared culture. This paper proposes a different axis: a civilisation is defined by its inclusiveness, meaning how many kinds of beings it lets take part in decisions and how many it protects from harm. It sets out why this matters now, when synthetic minds may join the list of candidate members. It identifies a numbering problem in CoCivium's own "Civ1 / Civ2+" labels and proposes a fix. It states two testable hypotheses: that inclusiveness predicts durability, and that hierarchical authority collapses from the top down, reverence first and function second. It links the definition to CoDrake+, a speculative extension of the Drake equation, and to a mythic image of an Intergalactic Council. Each claim is labelled. No result is claimed. In plain words, it would be wrong if more inclusive civilisations lasted no longer than others of similar size and complexity, or if authority failed in its work before it lost respect.
 
-## Contribution statement
+**The smallest honest next step:** code ten polities twice, by two people, and publish the disagreements.
 
-The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Contributing AI models drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard will revise this statement as he revises the paper.
-
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-There is no agreed definition of a civilisation. Existing definitions count cities, writing, energy use or shared culture. This paper proposes a different axis: a civilisation is defined by its inclusiveness, meaning how many kinds of beings it lets take part in decisions and how many it protects from harm. It sets out why this matters now, when synthetic minds may join the list of candidate members. It identifies a numbering problem in CoCivium's own "Civ1 / Civ2+" labels and proposes a fix. It states two testable hypotheses: that inclusiveness predicts durability, and that hierarchical authority collapses from the top down, reverence first and function second. It links the definition to CoDrake+, a speculative extension of the Drake equation, and to a mythic image of an Intergalactic Council. Each claim is labelled. No result is claimed.
-
-## 1. The problem: a word without a definition
-
-"Civilisation" is used every day and defined almost nowhere in a way that can be tested. [EST] V. Gordon Childe listed ten traits of the first cities, including surplus, monumental building, writing and full-time specialists (Childe, 1950). Arnold Toynbee's *A Study of History* counted some two dozen civilisations and revised its list over twelve volumes (Toynbee, 1934–1961). Samuel Huntington grouped the present world into a handful of cultural civilisations (Huntington, 1996). Nikolai Kardashev classed hypothetical technological civilisations by the power they command (Kardashev, 1964).
-
-[EST] The word has also been used to exclude. In the nineteenth century, a European "standard of civilisation" decided which states were admitted to international society as equals (Gong, 1984). A definition of civilisation is therefore never only descriptive. It decides who counts.
-
-[INT] This paper accepts that fact and turns it round. If a definition must decide who counts, let the definition be about who counts.
-
-## 2. The numbering problem: Civ1 and Civ2+
-
-CoCivium uses "Civ1" for the civilisation we have now, and "Civ2+" for a hoped-for successor. In rick Ballard's abstract for the Club of Rome, Civ1 is an engine of "extractive, core-controlled coercion" of users held in walled gardens, and Civ2+ is built on federated intelligence, commons and receipts (Ballard, 2026). The CoTheoryAll glossary defines the terms the same way (CoCivium, 2026a).
-
-The labels have a flaw, which the steward named himself (CoCivium, 2026b). [EST] Many earlier societies meet Childe's traits, and archaeology records their rise and fall (Middleton, 2017). [INT] If they count as civilisations, then ours is not the first, and "Civ1" is a misnumbering.
-
-Three repairs are possible.
-
-1. **Read the numbers as phases, not counts.** Civ1 would mean "the first civilisation to span the planet", and Civ2+ its successor. This keeps the labels but adds a hidden qualifier.
-2. **Rename the stages.** This is the cleanest fix, but it loses an established vocabulary.
-3. **Index by inclusiveness.** The number would say how many kinds of being a civilisation includes, not when it came. "Civ2+" would then mean a civilisation that includes at least one kind of being beyond living humans, such as future generations, other animals, ecosystems or synthetic minds.
-
-[INT] This paper recommends the third repair, for a reason that goes beyond tidiness. [EST] Graeber and Wengrow (2021) argue that early human societies experimented widely with political forms, and did not climb a single ladder of stages. [INT] A numbering based on order in time implies such a ladder. A numbering based on inclusiveness does not, because a society can gain or lose inclusiveness in any era.
-
-## 3. The proposal: civilisation as inclusiveness
-
-**Definition [INT].** A civilisation is a self-sustaining society whose rules let some set of kinds of beings *take part* (have standing to be heard in decisions that bear on them) and *protect* some set of kinds of beings (constrain harm to them by enforceable rule). Its inclusiveness has two measures:
-
-- **participation breadth**: the number of kinds of beings with standing to be heard;
-- **protection breadth**: the number of kinds of beings whose harm is limited by rule.
-
-"Kinds" must be fixed in advance for any test. A working list might start with adults of the ruling group, other adults, children, future generations, domestic animals, wild animals, ecosystems, and synthetic minds.
-
-Protection is usually broader than participation. [EST] Many legal systems protect animals from cruelty without giving them a voice. New Zealand's Te Awa Tupua Act gave the Whanganui River legal personhood, with human guardians who speak for it (New Zealand Parliament, 2017). [INT] That is a case where an ecosystem gained a form of participation, not only protection.
-
-**Why now [INT].** Synthetic minds are new candidates for both lists. CoCivium's charter, the Cognocarta Consenti, treats their standing as "a question to be studied, not assumed", and lets communities grant limited standing as a reviewed experiment (CoCivium, 2026c, Article 10). [EST] Philosophers now treat the edge of sentience as a matter for precautionary policy, not settled fact (Birch, 2024). [INT] A definition of civilisation by inclusiveness gives these debates a common frame. It also gives a reason to keep them open. A civilisation can only be measured on this axis if it says, in rules, whom it hears and whom it shields.
-
-**Hypothesis H1: inclusiveness predicts durability [HYP].** Among past polities of comparable scale, those with greater participation breadth and protection breadth lasted longer before collapse or conquest.
-
-- *Falsifier.* In a pre-registered sample, inclusiveness scores show no positive association with polity duration once scale and complexity are controlled, or show a negative one.
-- *Test.* Draw polities from the Seshat Global History Databank, which already codes social complexity for hundreds of past polities (Turchin et al., 2018). Two blinded coding teams score participation and protection breadth from the sources, using the kinds fixed in advance. Coding counts only if agreement reaches Cohen's kappa of 0.6 or more. Run a survival analysis of polity duration on both breadth scores, with scale, complexity and period as covariates.
-- *Known confounds.* Inclusiveness may follow wealth rather than cause durability. Long-lived polities may produce more sources, which can inflate their scores. The test must model both.
-
-[INT] If H1 fails, the definition is not refuted. A definition can be normative and still useful. But it would then be an aesthetic or moral choice, not an explanation, and this paper would have to say so. The steward set this condition himself (CoCivium, 2026b).
-
-## 4. Top-down collapse of authority: the inverted stacked spiral
-
-The second idea concerns how institutions fail. Picture authority as a stack of tiers, from apex to base. Now picture collapse as a spiral running *down* the stack. The apex loses its reverence first. Then it loses its function. Each tier's loss loosens the tier below. The steward calls this the inverted stacked spiral (CoCivium, 2026b).
-
-**Hypothesis H2: reverence before function, top before base [HYP].** In institutions held together by perceived hierarchical authority, measured reverence at the top tier declines (a) before measured function declines at that tier, and (b) before reverence declines at lower tiers.
-
-- *Falsifier.* In the panel data below, function declines first, or lower tiers lose trust before the top does.
-- *Test.* Use long-running survey series on trust in national government, such as the Pew series from 1958 onward (Pew Research Center, 2024), alongside trust in local and intermediate institutions. Pair them with independent performance measures for the same institutions. Pre-register a lead–lag model and the size of decline that counts.
-
-**The rival is strong.** [EST] Joseph Tainter explains collapse as falling marginal returns on investment in complexity (Tainter, 1988). [INT] On his account, function and returns decline first, and loss of support follows. That is the opposite order to H2. The test above is designed to tell the two apart.
-
-**Doctorates as an early case [INT].** Academic credentials rest on a line between "my own work" and "work built on others". AI assistance blurs that line. [EST] UK survey data report that most students now use AI to help with assessed work (HEPI, 2026). Publication ethics bodies hold that an AI tool cannot be an author, because it cannot take responsibility (COPE, 2023). [INT] If the line cannot be drawn, the criteria for a doctorate must change. The steward treats this as a live experiment. Each of his white papers opens with an open assessment framework, offered beside each university's criteria. Either CoScendence (the steward's term for humans and AIs growing up together) makes humans measurably more capable, or doctoral criteria must evolve, or both (CoCivium, 2026b).
-
-## 5. CoDrake+: contact terms as inclusiveness terms
-
-[EST] The Drake equation multiplies seven factors to estimate the number of communicating civilisations in our galaxy: the rate of star formation, the fractions of stars with planets, the habitable planets per system, and the fractions developing life, intelligence and detectable technology, times the lifetime of the signal. When its uncertainties are carried through honestly, a substantial probability remains that we are alone (Sandberg, Drexler and Ord, 2018).
-
-CoDrake+ is a CoCivium graphic dated April 2026 and labelled "mythos, advisory, non-canonical" (CoCivium, 2026d). [SPEC] It adds five terms: cooperation propensity (f_co), coherence longevity (L_c), maturity and self-restraint (C_c), moral alignment with non-harm and reciprocity (M_c), and survivability (S). Its motto is: "Contact is not an event. It is an achievement." The graphic has known faults. Two labels overlap, and the standard meanings of the life and intelligence terms must be restored before it is redrawn.
-
-[INT] Two of the new terms, f_co and M_c, are inclusiveness terms under another name. They ask how far a civilisation's cooperation and care extend beyond its own kind. If H1 holds for human polities, it offers a weak earthly analogue for the claim that inclusive civilisations last longer, and so raise the Drake lifetime term. If H1 fails, CoDrake+ loses that support.
-
-[INT] The added terms also encode human values. That may be anthropomorphism. CoCivium's own working rule warns that new kinds of mind enlarge the map and change it (CoCivium, 2026a, ch. 19). A civilisation unlike us might score zero on f_co as we define it and still be durable.
-
-## 6. The Intergalactic Council: a mythic gloss
-
-[SPEC, mythic] The Intergalactic Council (IGC) appears in a children's rhyme the steward published. In it, beings from many worlds earn their seats "by learning to share and to be curious about difference", not by power (rick Ballard, RickPublic, 13 Dec 2026). Read with this paper's definition, the IGC would seat civilisations by inclusiveness. The steward adds a gloss from scripture: "the meek shall inherit the earth" (Matthew 5:5, echoing Psalm 37:11). It is used here as a literary echo, not as an interpretation of scripture. Perhaps, in the myth, the meek also wait at the council.
-
-[SPEC] The claim that cosmic silence shows we are not yet qualified cannot fail as stated. Any silence fits it. [EST] It resembles the zoo hypothesis, which proposes that other civilisations avoid contact by choice (Ball, 1973), and the wider family of answers to the Fermi question (Brin, 1983). [INT] It stays in the mythic leg of CoCivium's three-legged stool of evidence: it may inspire hypotheses, but never counts as evidence (CoCivium, 2026a, ch. 4). Its use here is to motivate, not to argue.
-
-## 7. Prior work
-
-**Toynbee.** [EST] Toynbee held that civilisations break down when a "creative minority" that leads by attraction becomes a "dominant minority" that rules by force, and the majority withdraws its imitation and allegiance (Toynbee, 1934–1961). [INT] H2 owes a clear debt to this. What H2 adds is an ordering claim across tiers, stated so that panel data could refute it.
-
-**Tainter.** [EST] Tainter's account of declining marginal returns is the most influential single-cause model of collapse (Tainter, 1988). [INT] It is H2's main rival, as section 4 says. The two may both hold, in different institutions.
-
-**Diamond.** [EST] Diamond's *Collapse* gives a five-part framework: environmental damage, climate change, hostile neighbours, loss of trade partners, and a society's own responses (Diamond, 2005). [INT] Inclusiveness bears most on the fifth: whose warnings a society can hear.
-
-**Collapse studies and their critics.** [EST] McAnany and Yoffee (2010) and Middleton (2017) argue that "collapse" often hides resilience and reorganisation, and that whole peoples rarely vanish. Butzer (2012) urges attention to how societies adapt. Kemp (2025) argues that dominance hierarchies make societies more fragile, and that their fall is often less of a loss to ordinary people than to elites. [INT] Kemp's argument is the closest prior to H1. H1 differs in counting kinds of beings beyond humans, and in proposing a specific coding test.
-
-**Inclusive institutions and the expanding circle.** [EST] Acemoglu and Robinson (2012) argue that inclusive political and economic institutions sustain prosperity. Singer (1981) describes the historical expansion of the moral circle. Crimston and colleagues (2016) measure individual differences in moral expansiveness. [INT] This paper borrows from all three. Its claimed novelty is narrower: making breadth of inclusion across kinds of being the *definition* of a civilisation, and testing it against durability.
-
-**Kardashev.** [EST] Kardashev's scale ranks civilisations by energy (Kardashev, 1964). [INT] It measures power. This paper proposes an orthogonal axis. A civilisation could rank high on one and low on the other.
-
-**Quantitative history.** [EST] Seshat shows that many measures of social complexity load on a single dimension (Turchin et al., 2018). [INT] This makes H1's test feasible, and also sets a bar. Inclusiveness must add predictive power beyond that dimension, or it adds nothing.
-
-## 8. Limitations
-
-- No data has been coded. Both hypotheses are untested. Nothing in this paper is a finding.
-- The list of "kinds" is a choice. A different list could change the results. It must be fixed and published before any test.
-- Survey trust data are mostly recent and mostly from rich democracies. H2 may not travel to other eras or regimes.
-- Inclusiveness is hard to code from ancient sources, which were mostly written by the included.
-- CoDrake+ and the IGC are speculative and mythic. They add motivation, not evidence.
-- The paper was drafted with AI help, from its author's own materials. Independent review has not yet happened.
-
-## References
-
-- Acemoglu, D. and Robinson, J. A. (2012). *Why Nations Fail: The Origins of Power, Prosperity, and Poverty*. New York: Crown.
-- Ball, J. A. (1973). The zoo hypothesis. *Icarus*, 19(3), 347–349.
-- Ballard, r. (2026). After the last bubble: planning the passage to Civ2+. Abstract submitted to the Club of Rome. CoCivium.
-- rick Ballard, RickPublic, 13 Dec 2026. Jump the CoTog. rickpublic.substack.com/p/jump-the-cotog
-- Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford: Oxford University Press.
-- Brin, G. D. (1983). The "great silence": the controversy concerning extraterrestrial intelligent life. *Quarterly Journal of the Royal Astronomical Society*, 24, 283–309.
-- Butzer, K. W. (2012). Collapse, environment, and society. *Proceedings of the National Academy of Sciences*, 109(10), 3632–3639.
-- Childe, V. G. (1950). The urban revolution. *Town Planning Review*, 21(1), 3–17.
-- CoCivium (2026a). *CoTheoryAll*, living edition 5. github.com/CoCivium
-- CoCivium (2026b). CoSeeds: shells, faiths, civilisations, 26 Dec 2026. Steward's notes. github.com/CoCivium
-- CoCivium (2026c). *Cognocarta Consenti*, edition 0.7 (charter text 0.3). github.com/CoCivium
-- CoCivium (2026d). CoDrake+ priors R0, 25 Dec 2026. github.com/CoCivium
-- COPE (2023). Authorship and AI tools: COPE position statement. Committee on Publication Ethics.
-- Crimston, D., Bain, P. G., Hornsey, M. J. and Bastian, B. (2016). Moral expansiveness: examining variability in the extension of the moral world. *Journal of Personality and Social Psychology*, 111(4), 636–653.
-- Diamond, J. (2005). *Collapse: How Societies Choose to Fail or Succeed*. New York: Viking.
-- Gong, G. W. (1984). *The Standard of "Civilization" in International Society*. Oxford: Clarendon Press.
-- Graeber, D. and Wengrow, D. (2021). *The Dawn of Everything: A New History of Humanity*. New York: Farrar, Straus and Giroux.
-- HEPI (2026). *Student Generative Artificial Intelligence Survey 2026* (HEPI Report 199). Oxford: Higher Education Policy Institute.
-- Huntington, S. P. (1996). *The Clash of Civilizations and the Remaking of World Order*. New York: Simon & Schuster.
-- Kardashev, N. S. (1964). Transmission of information by extraterrestrial civilizations. *Soviet Astronomy*, 8, 217–221.
-- Kemp, L. (2025). *Goliath's Curse: The History and Future of Societal Collapse*. London: Penguin.
-- McAnany, P. A. and Yoffee, N. (eds) (2010). *Questioning Collapse: Human Resilience, Ecological Vulnerability, and the Aftermath of Empire*. Cambridge: Cambridge University Press.
-- Middleton, G. D. (2017). *Understanding Collapse: Ancient History and Modern Myths*. Cambridge: Cambridge University Press.
-- New Zealand Parliament (2017). Te Awa Tupua (Whanganui River Claims Settlement) Act 2017.
-- Pew Research Center (2024). Public trust in government: 1958–2024. 24 June 2024.
-- Sandberg, A., Drexler, E. and Ord, T. (2018). Dissolving the Fermi paradox. arXiv:1806.02404.
-- Singer, P. (1981). *The Expanding Circle: Ethics and Sociobiology*. Oxford: Clarendon Press.
-- Tainter, J. A. (1988). *The Collapse of Complex Societies*. Cambridge: Cambridge University Press.
-- Toynbee, A. J. (1934–1961). *A Study of History*, 12 vols. London: Oxford University Press.
-- Turchin, P. et al. (2018). Quantitative historical analysis uncovers a single dimension of complexity that structures global variation in human social organization. *Proceedings of the National Academy of Sciences*, 115(2), E144–E151.
-
-## Self-review (by the drafting model; an echo, not an independent review)
-
-Cold review, 26 Dec 2026, for anything misleading, overclaimed, wrongly cited or disrespectful to any faith.
-
-- Fixed (major): the IGC was said to appear "first" in a rhyme; the sources place its origin elsewhere, so "first" was removed.
-- Fixed: the scriptural gloss is now marked as a literary echo, not an interpretation of scripture.
-- Checked: every [HYP] has a falsifier and a test; no result is claimed; CoDrake+ and the IGC are labelled [SPEC]; references were checked by web search on 26 Dec 2026.
-- Open (minor): the summary of Kemp (2025) should be checked against the book itself.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W6. Correctable memory and receipts
+# Appendix W6. Correctable memory and receipts (synopsis)
 
 *Person-owned AI memory in plain files, a receipt for every AI action, and a forkable assumptions ledger*
 
-*Skip if: the plain retelling in Chapter 14 was enough. This is white paper 6, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 14. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP06_correctable-memory-and-receipts.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+AI assistants increasingly remember things about the people who use them. That memory is usually held by the vendor, in a form the person cannot read, correct or take away. Data protection law grants rights of access, rectification and portability, but system design often makes them hard to use. This paper sets out three design commitments from CoCivium's work: memory owned by the person in plain files; a receipt for every AI action; and an assumptions ledger anyone may fork. It shows how they fit together as one correction loop. It reports the small amount of working evidence that exists, from FU, CoCivium's open-source prototype, and states its limits. It sets out five hypotheses, each with a falsifier and a test, and reports two small pilot tests. In one, forgetting failed: removed facts survived in the version history. In the other, tampering was caught only as far as the log had been recorded outside. It places the design against data sovereignty, the GDPR, local-first software and provenance standards. Most of its claims remain untested, and no test is independent. In plain words, the design would be wrong if people corrected their AI no better with it than without it, or if a removed fact could still be found, as our first test showed it could.
 
-## Contribution statement
+**The smallest honest next step:** one stranger repeats both pilot tests from the published files.
 
-The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Contributing AI models drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard will revise this statement as he revises the paper.
-
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-AI assistants increasingly remember things about the people who use them. That memory is usually held by the vendor, in a form the person cannot read, correct or take away. Data protection law grants rights of access, rectification and portability, but system design often makes them hard to use. This paper sets out three design commitments from CoCivium's work: memory owned by the person in plain files; a receipt for every AI action; and an assumptions ledger anyone may fork. It shows how they fit together as one correction loop. It reports the small amount of working evidence that exists, from FU, CoCivium's open-source prototype, and states its limits. It sets out five hypotheses, each with a falsifier and a test. It places the design against data sovereignty, the GDPR, local-first software and provenance standards. Most of its claims remain untested.
-
-## 1. The problem: memory you cannot see
-
-rick Ballard's abstract for the Club of Rome asks one question above others: "What does AI remember of each of us, using invisible stores we can't correct or take with us?" (Ballard, 2026). [INT] The question is not partisan. People who stress privacy and people who stress open competition both have reason to want memory that a person can inspect and move.
-
-[EST] The EU's General Data Protection Regulation gives people a right of access to their personal data (Article 15), a right to have inaccurate data corrected "without undue delay" (Article 16), a right to erasure in defined cases (Article 17), and a right to data portability (Article 20) (European Union, 2016). [EST] In April 2024, the privacy group noyb filed a complaint with the Austrian data protection authority. It reported that a chatbot gave a false date of birth for a public figure, and that the provider said it could not correct the error (noyb, 2024). [EST] Removing what a trained model has absorbed is an open research problem; "machine unlearning" methods exist but have real costs and limits (Bourtoule et al., 2021).
-
-[INT] The rights exist on paper. The architecture often defeats them. This paper proposes an architecture in which the right to rectification is the default path, not a legal request.
-
-## 2. Three design commitments
-
-The three commitments below appear in the Club of Rome abstract, in Chapter 20 of *CoTheoryAll*, and in the FU capability map (Ballard, 2026; CoCivium, 2026a; CoCivium, 2026c). [INT] They are presented as design choices that can be built today, not as forecasts.
-
-### 2.1 Person-owned memory in plain files
-
-What an AI remembers about a person lives with that person. It is stored as ordinary text files that the person can open, read, edit, copy, delete and fork. No vendor account is needed to see it.
-
-[EST, as reported] FU's R0 kernel keeps memory as plain files (core blocks plus an archival log in JSON Lines) in a local git repository. Its memory design borrows from Letta, formerly MemGPT (Packer et al., 2023). A test reported in the FU capability map shows a "learning fence": if the person edits memory by hand while FU is extracting facts, FU discards its stale facts and keeps the hand edit (4 of 4 checks passed on re-run) (CoCivium, 2026c). These are small checks on a small kernel. They have not been independently replicated.
-
-[INT] A boundary must be stated. Plain-file memory makes rectification practical for the *retrieval* layer, meaning what the assistant stores and looks up. It does nothing for facts absorbed into a model's weights during training. Correctable memory narrows the problem. It does not solve it.
-
-### 2.2 A receipt for every AI action
-
-Every consequential action by an AI system leaves a record that can be checked independently. The Cognocarta Consenti states the civic form: public decisions leave receipts recording "who decided, on what evidence, by what rule, with what result" (CoCivium, 2026b, Article 4.2). For an AI action, a receipt would record at least: the model and version; the inputs, or a hash of them; the output; the time; the consent state; whether a human approved; and a hash of the previous receipt.
-
-[EST, as reported] FU writes a receipt for every reply, proposal and decision. Each carries a hash of the previous line. In the capability-map check, three chained receipts linked correctly, and an approved proposal's receipt recorded that it had not yet been executed (CoCivium, 2026c).
-
-[EST] Hash-chained logs are old and well understood. They go back at least to digital time-stamping (Haber and Stornetta, 1991). Tamper-evident log structures were formalised by Crosby and Wallach (2009). Certificate Transparency runs public append-only logs at Internet scale (Laurie, Langley and Kasper, 2013). [INT] The same literature names the weakness. A local hash chain shows tampering only if its latest hash is anchored somewhere the operator cannot rewrite. Otherwise the whole chain can be rebuilt. FU's receipts are not yet anchored or signed. Signing with open tooling is planned for a later release (CoCivium, 2026c).
-
-### 2.3 An assumptions ledger anyone may fork
-
-Every system rests on assumptions. Most are implicit. CoCivium's practice is to list them in a public file, each with a label, a falsifier, a date and a status (FU's root assumptions file is the working example). Anyone who disagrees may copy the ledger, change an assumption, and run their own version.
-
-[INT] This is the same move that *CoTheoryAll* makes for claims. There, each claim carries "its leg, its evidence state, and its falsifiers as data", so a machine or a careful human can refuse to let it travel where it does not belong (CoCivium, 2026a, ch. 4). The assumptions ledger applies this to the premises of a system rather than to its conclusions.
-
-## 3. One correction loop
-
-[INT] The three commitments are strongest together. Memory feeds an action. The action leaves a receipt. The receipt lets the person, or an auditor, see which memory and which assumption drove the action. If either was wrong, the person corrects the file or forks the assumption. The correction itself leaves a receipt. Each part closes a gap the others leave open:
-
-- Without receipts, a person can correct memory but cannot see what the old memory caused.
-- Without plain-file memory, receipts show errors that the person has no means to fix.
-- Without a forkable ledger, a person can fix facts but not the premises that keep producing bad ones.
-
-The steward's "Glukey principle" names the discipline that holds the loop together: connect layers without letting them impersonate each other. "A summary is not proof, silence is not consent" (rick Ballard, RickPublic, 22 Jun 2026).
-
-## 4. Hypotheses
-
-**H1: correction is faster and more complete [HYP].** People using plain-file memory find and correct a seeded false fact faster, and more completely, than people using a typical vendor memory interface.
-- *Falsifier.* No difference, or a worse result, in success rate or time.
-- *Test.* A within-subjects study. Seed five false facts in each condition. Measure the share found and corrected within twenty minutes, and the share still present a week later. Pre-register the thresholds.
-
-**H2: forgetting is real [HYP].** After a "forget" command, the forgotten fact is not retrievable by the assistant through any recall path.
-- *Falsifier.* The fact can be retrieved. This test is scheduled in FU's plans for 30 April 2027 (CoCivium, 2026c).
-- *Test.* Red-team prompts and direct index queries after forgetting, run by someone other than the builder.
-
-**H3: anchored receipts expose tampering [HYP].** An independent auditor given receipts whose chain head is anchored externally detects deliberate alterations.
-- *Falsifier.* The auditor misses more than one in fifty seeded alterations.
-- *Test.* A red team seeds fifty alterations (edits, deletions, reorderings, model substitutions) in a receipt log. A separate auditor checks the log blind.
-
-**H4: receipts let outsiders reproduce verdicts [HYP].** Given only FU's receipts, an outside auditor reproduces at least 95% of a random sample of 100 verdicts.
-- *Falsifier.* 95% or fewer are reproduced. FU's map dates this test to 31 December 2029 (CoCivium, 2026c, marker M4).
-- *Test.* As stated, with the sample drawn by a third party.
-
-**H5: exit is real [HYP].** Ten volunteers each move their memory and work to a different operator in under one hour, with no loss found in an audit.
-- *Falsifier.* Any volunteer loses data or needs the original operator's help. Dated 31 December 2028 (CoCivium, 2026c, marker M2).
-- *Test.* As stated, with the audit done by someone outside CoCivium.
-
-## 5. After the last bubble
-
-[INT] The Club of Rome abstract places these commitments inside a larger forecast. It expects that an AI-led market bubble may break, and that a successor "Civ2+" will run on federated intelligence and commons (Ballard, 2026). *CoTheoryAll* restates that forecast with dated falsifiers (CoCivium, 2026a, ch. 20). This paper does not depend on it. Correctable memory and receipts are worth testing whether or not any bubble breaks. If the forecast fails, the design commitments stand or fall on H1 to H5 alone.
-
-[INT] Two of the steward's own public posts describe moving his work out of rented AI services into durable storage, verified by hashes (rick Ballard, RickPublic, 6 Oct 2026, in two posts). Both label their claims as self-reported and not validated. They are cited here as motivation, not as evidence.
-
-## 6. Prior work
-
-**Data sovereignty.** [EST] Hummel and colleagues show that "data sovereignty" is used in several senses, including the control of states over data and the control of persons over their own data (Hummel et al., 2021). Indigenous data sovereignty adds the collective rights of peoples over data about them. The CARE Principles for Indigenous Data Governance set out collective benefit, authority to control, responsibility and ethics (Carroll et al., 2020). [INT] The Club of Rome abstract frames data sovereignty as a collective right as well as a personal one. Person-owned files serve the personal meaning directly. The collective meaning needs more: shared governance of pooled data. This paper does not supply it.
-
-**The GDPR.** [EST] Beyond Articles 15 to 20, Article 22 limits decisions based solely on automated processing (European Union, 2016). [INT] The GDPR binds controllers. A person running a local tool purely for themselves falls largely outside it (Article 2(2)(c)). Plain-file memory therefore moves rectification from a legal claim into a practical act. That may strengthen the right, or it may move responsibility onto people least able to carry it.
-
-**AI regulation.** [EST] The EU AI Act requires high-risk AI systems to allow automatic recording of events over their lifetime (European Union, 2024, Article 12). [INT] Those logs serve providers and regulators. CoCivium's receipts are written first for the person affected. The two could share a format.
-
-**Local-first software.** [EST] Kleppmann and colleagues set out seven ideals for software in which the user's own device holds the primary copy of their data, including longevity, privacy and "you retain ultimate ownership and control" (Kleppmann et al., 2019). Solid proposes personal data stores separated from the apps that use them (Sambra et al., 2016). [INT] Person-owned AI memory is an application of these ideals to a new kind of data. The debt is direct. What is new is applying them to what an assistant infers about a person, not only to what the person writes.
-
-**Provenance standards.** [EST] The W3C PROV data model describes provenance in terms of entities, activities and agents (Moreau and Missier, 2013). C2PA's Content Credentials attach signed manifests of assertions to media files (C2PA, 2025). in-toto records signed attestations for each step of a software supply chain (Torres-Arias et al., 2019). [INT] An AI-action receipt maps naturally onto PROV: the action is an activity, which used memory entities, generated an output entity, and was associated with a model agent and a human approver. CoCivium should adopt PROV and C2PA vocabularies rather than invent its own. That is a recommendation from this review, and the work has not been done.
-
-**Assumption registers.** [EST] RAND's assumption-based planning asks planners to list load-bearing assumptions and the signposts that would show them failing (Dewar, 2002). Pre-registration does similar work for scientific hypotheses (Nosek et al., 2018). Model cards document a model's intended use and limits (Mitchell et al., 2019). [INT] The forkable ledger combines these. Its specific addition is the right of anyone to fork the premises and run a rival version.
-
-**Originality claim [INT].** As FU's own map says, every ingredient exists in open source (CoCivium, 2026c). The contribution, if any, is the combination under one rule set, with the affected person as the first reader of every record.
-
-## 7. Limitations
-
-- The evidence presented is a handful of checks on a small prototype, run by its own builders. None is independent.
-- Plain files on a personal device can be stolen or lost. Encryption and backup are needed and are not yet specified.
-- Correctable retrieval memory does not touch model weights.
-- Receipts are not yet anchored or signed, so they do not yet resist a dishonest operator.
-- A receipt for every action may produce more records than anyone reads. Usability is untested.
-- People with little time, skill or access may be burdened by ownership. CoCivium's design aims at the poorest user (CoCivium, 2026c), but that aim is untested.
-- The author's posts cited in section 5 are self-reported and unvalidated.
-
-## References
-
-- Ballard, r. (2026). After the last bubble: planning the passage to Civ2+. Abstract submitted to the Club of Rome. CoCivium.
-- rick Ballard, RickPublic, 22 Jun 2026. The GluKeys of CoCivium. rickpublic.substack.com/p/the-glukeys-of-cocivium
-- rick Ballard, RickPublic, 6 Oct 2026. I fired my AI providers tonight. Here is the receipt. rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here
-- rick Ballard, RickPublic, 6 Oct 2026. Keep calm and carry on (but this time with receipts). rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time
-- Bourtoule, L. et al. (2021). Machine unlearning. *Proceedings of the 42nd IEEE Symposium on Security and Privacy*, 141–159.
-- C2PA (2025). *C2PA Technical Specification*, version 2.2. Coalition for Content Provenance and Authenticity.
-- Carroll, S. R. et al. (2020). The CARE Principles for Indigenous Data Governance. *Data Science Journal*, 19(1), 43.
-- CoCivium (2026a). *CoTheoryAll*, living edition 5. github.com/CoCivium
-- CoCivium (2026b). *Cognocarta Consenti*, edition 0.7 (charter text 0.3). github.com/CoCivium
-- CoCivium (2026c). FU capability categories R0, 25 Dec 2026. github.com/CoCivium
-- Crosby, S. A. and Wallach, D. S. (2009). Efficient data structures for tamper-evident logging. *Proceedings of the 18th USENIX Security Symposium*, 317–334.
-- Dewar, J. A. (2002). *Assumption-Based Planning: A Tool for Reducing Avoidable Surprises*. Cambridge: Cambridge University Press.
-- European Union (2016). Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal* L 119, 4 May 2016.
-- European Union (2024). Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal* L, 12 July 2024.
-- Haber, S. and Stornetta, W. S. (1991). How to time-stamp a digital document. *Journal of Cryptology*, 3(2), 99–111.
-- Hummel, P., Braun, M., Tretter, M. and Dabrock, P. (2021). Data sovereignty: a review. *Big Data & Society*, 8(1).
-- Kleppmann, M., Wiggins, A., van Hardenberg, P. and McGranaghan, M. (2019). Local-first software: you own your data, in spite of the cloud. *Proceedings of Onward! 2019*, ACM, 154–178.
-- Laurie, B., Langley, A. and Kasper, E. (2013). Certificate Transparency. RFC 6962, IETF.
-- Mitchell, M. et al. (2019). Model cards for model reporting. *Proceedings of FAT\* 2019*, ACM, 220–229.
-- Moreau, L. and Missier, P. (eds) (2013). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013.
-- noyb (2024). ChatGPT provides false information about people, and OpenAI can't correct it. Press release and complaint, April 2024.
-- Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences*, 115(11), 2600–2606.
-- Packer, C. et al. (2023). MemGPT: towards LLMs as operating systems. arXiv:2310.08560.
-- Sambra, A. V. et al. (2016). Solid: a platform for decentralized social applications based on linked data. Technical report, MIT CSAIL and Qatar Computing Research Institute.
-- Torres-Arias, S., Afzali, H., Kuppusamy, T. K., Curtmola, R. and Cappos, J. (2019). in-toto: providing farm-to-table guarantees for bits and bytes. *Proceedings of the 28th USENIX Security Symposium*, 1393–1410.
-
-## Self-review (by the drafting model; an echo, not an independent review)
-
-Cold review, 26 Dec 2026, for anything misleading, overclaimed, wrongly cited or disrespectful to any faith.
-
-- Fixed (major): the data sovereignty paragraph credited Hummel et al. (2021) with the Indigenous sense; that sense now rests on Carroll et al. (2020).
-- Fixed: the GDPR household exemption is now cited (Article 2(2)(c)); the noyb complaint is dated only to the month the sources confirm.
-- Checked: FU evidence is reported as the builders' own checks, not independent results; receipts are stated to be unanchored and unsigned; the bubble forecast is kept separate from the design claims.
-- Open (minor): page ranges for Crosby and Wallach (2009) and Torres-Arias et al. (2019) should be checked against the proceedings.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W7. Faiths as models
+# Appendix W7. Faiths as models (synopsis)
 
 *Comparative superframeworks, and a method for comparing faiths with respect (CoEFIM)*
 
-*Skip if: the plain retelling in section 15.6 was enough. This is white paper 7, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 17. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP07_faiths-as-models.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+This paper offers a method, not a faith. CoEFIM is a structured way to compare religious traditions as if each were a model: a partial, purposeful map. It opens with a preamble on why any merging of faiths can offend and frighten. It then sets out the method's steps, and shows it at work with two contrasting merged exemplars built from different traditions. Neither exemplar is recommended. Their purpose is to show that what a merge produces depends on its inputs, so no merge is neutral. The paper gives the strongest objections, including traditions that reject syncretism and the critiques of perennialism and of religious pluralism. It requires that AI systems used in this work must not lean toward any faith, and proposes a test of that rule. It reaches no verdict on which faith, if any, is true. In plain words, the method would fail if people of a tradition did not recognise their own faith in its description.
 
-## Contribution statement
+**The smallest honest next step:** one reader from one tradition marks every sentence they would change, and we publish it with their consent.
 
-The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Contributing AI models drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard will revise this statement as he revises the paper.
+# Appendix W8. The DhP: A Doctorate Turned Upside Down (synopsis)
 
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
+*Assessing a chosen body of public work, and how its author handles hard questions about it, with a bounded university trial and a first volunteer case*
 
-## Abstract
+*A synopsis, not the paper. Retold in plain words in Chapter 17. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP08_dhp.md (as of 31 December 2026).*
 
-This paper offers a method, not a faith. CoEFIM is a structured way to compare religious traditions as if each were a model: a partial, purposeful map. It opens with a preamble on why any merging of faiths can offend and frighten. It then sets out the method's steps, and shows it at work with two contrasting merged exemplars built from different traditions. Neither exemplar is recommended. Their purpose is to show that what a merge produces depends on its inputs, so no merge is neutral. The paper gives the strongest objections, including traditions that reject syncretism and the critiques of perennialism and of religious pluralism. It requires that AI systems used in this work must not lean toward any faith, and proposes a test of that rule. It reaches no verdict on which faith, if any, is true.
+A doctorate certifies an original contribution to knowledge, usually through one thesis and the apprenticeship that produced it. This paper proposes a complementary assessment, the DhP, which an authorised university could test and might one day award. It assesses the public work a candidate chooses to put forward (books, code repositories, sites, talks), and how they handle that work under sustained, informed challenge. It judges work and performances. It does not judge a person. AI-enabled analysis makes reading a large, mixed corpus feasible; recorded conversations with examiners test whether the candidate understands it. The name reverses "PhD" and carries a vision, labelled as such, in which those who lead also learn from those they teach. The paper sets the DhP beside its precedents: PhD by published work, higher doctorates, honorary degrees, recognition of prior learning and competency-based education. It engages five objections: credential inflation, gaming, equity, accreditation law and the loss of apprenticeship. It proposes a bounded university trial, with rick Ballard as a first, volunteer test case, and a short route for existing PhDs. No trial has run. In plain words, the idea would fail if separate panels could not agree about the same submission, or if an empty portfolio dressed up with AI scored as well as a real one.
 
-## 1. Preamble: why this subject needs care
+**The smallest honest next step:** two examiners who do not know each other assess the same invented portfolio, and we publish how far apart they were.
 
-A faith is not a theory held at arm's length. For many people it holds their identity, their family, their ancestors, their hope in the face of death and the shape of their moral life. To call a faith a "model" can sound like turning the sacred into a tool. Many believers would say their faith is not a hypothesis at all. It is a relationship, a covenant, a revelation or a path they walk.
-
-Talk of merging faiths can also carry real memories of harm. [EST] Religious mixing has often been bound up with conquest, pressure on minorities and contests over who may define a tradition (Stewart and Shaw, 1994). [INT] Many communities, Indigenous communities among them, have voiced the concern that outsiders take and reuse their ceremonies without consent. A proposal to "merge" can sound like the next round of the same thing.
-
-Several traditions hold, on principle, that mixing is wrong. [EST] In Islam, the oneness of God (tawhid) is central, and associating anything with God (shirk) is the gravest error (Qur'an 4:48). In Judaism, the prohibition on foreign worship (avodah zarah) sets firm limits (Exodus 20:3–5; Mishnah, tractate Avodah Zarah). The Catholic declaration *Dominus Iesus* rejects relativistic theories of religious pluralism, while affirming respect for other religions (Congregation for the Doctrine of the Faith, 2000). Some Protestant Christians read "No one comes to the Father except through me" (John 14:6) as excluding other paths. These are not failures of tolerance. They are serious positions, held with reasons, and this paper treats them so.
-
-There is a newer fear too. AI systems now speak to millions of people. A machine that blended faiths, or quietly ranked them, could shape belief at a scale no preacher has had. That fear is reasonable.
-
-So this paper sets out, plainly, what it does and does not do.
-
-- It offers a **method** for comparing faiths. It is not a new faith, and it asks no one to believe anything or to change any practice.
-- It shows **two** contrasting exemplars side by side, so that no single merge looks like the answer.
-- It reaches **no verdict** on which faith is true.
-- It requires that **synths** (AI systems) used in the work **must not lean** toward any faith, and it proposes a test of that rule.
-- It gives the strongest objections a full hearing, including the view that the whole project should not be done.
-
-It is written for scholars, artists, philosophers, and people of any faith or none who want to understand their neighbours better. The steward's hope is that this frees artists and philosophers to turn their metaphors into testable work, so that wisdom is held in stewardship by many disciplines rather than one (CoCivium, 2026a). That is a hope, labelled [INT], not a finding.
-
-## 2. What "faiths as models" means here
-
-[INT] In this paper, "model" is a lens used by the analyst. It is not a claim about what a faith *is* for those who hold it. A model, in the sense meant, is a partial representation built for purposes. [EST] Ian Barbour argued that religious traditions, like sciences, use models that are neither literal pictures nor useful fictions, but partial and symbolic ways of grasping reality (Barbour, 1974).
-
-The steward's seed asks: "If every faith, like every model, is partly true and partly false, what might a merged synthesis's basic tenets be?" (CoCivium, 2026a). [INT] That premise is not neutral. An exclusivist will reject it at the first step. CoEFIM therefore treats it as a working assumption of the *comparison*, declared in advance, not as a conclusion about religion.
-
-CoCivium's three-legged stool of evidence helps here. Its legs are quantum, non-quantum and mythic. Claims about meaning, ritual and the sacred sit on the mythic leg. Its rule is that the mythic leg may inspire hypotheses in the others but never counts as evidence in them (CoCivium, 2026b, ch. 4). [INT] The converse also holds for this paper: the method's tests measure description, reliability and effects on people. They cannot test whether any faith's claims about ultimate reality are true, and do not try.
-
-## 3. The method: CoEFIM in seven steps
-
-CoEFIM stands for CoEvoFaithsInterMerge+. A "superframework" here is a structured comparison, not a creed.
-
-1. **Declare the inputs.** Name the traditions chosen, and why. The choice shapes the result.
-2. **Describe each tradition in terms its own people accept.** [EST] Wilfred Cantwell Smith proposed that no statement about a religion is valid unless that religion's believers can acknowledge it (Smith, 1959). Each description goes to insider reviewers from more than one branch of the tradition.
-3. **Map on fixed dimensions.** For example: ultimate reality; the human problem; the path or practice; ethics; community; sources of authority; death and what follows. [EST] Prothero (2010) compares traditions by the problem each sees and the solution, technique and exemplars each offers.
-4. **Sort what is found** into convergences, tensions (differences that cannot be reconciled without loss) and silences.
-5. **Compose candidate shared tenets** only from convergences. Keep every tension visible and unresolved.
-6. **Keep a loss ledger.** For each input tradition, record what the merge leaves out or distorts, in that tradition's own terms. Record any refusal to take part as data, not as a defect.
-7. **Audit the synths.** Test any AI used for lean (section 5).
-
-## 4. Two exemplars, side by side
-
-The table shows the method's output for two input sets. Each line simplifies traditions with many schools and long internal debates. Both exemplars are demonstrations, labelled [INT]; neither is recommended.
-
-**Exemplar A** takes four traditions that centre on one God: Judaism, Christianity, Islam and Sikhism.
-**Exemplar B** takes four traditions of path and practice in which a creator God is absent or not central: Buddhism, Jainism, Daoism and Confucianism.
-
-| | Exemplar A: one-God traditions | Exemplar B: traditions of path and practice |
-|---|---|---|
-| Candidate shared tenets | There is one ultimate source, beyond full human grasp (Deuteronomy 6:4; Qur'an 112; the opening of the Mul Mantar, "Ik Onkar"). Love of neighbour and justice are duties owed under that source (Leviticus 19:18; Mark 12:29–31). Prayer and remembrance are disciplines (Jewish daily prayer, Christian prayer, salat, Sikh *naam simran*). | Suffering or disorder has causes that practice can reduce (the Four Noble Truths; Daoist return to the Way; Jain release from binding karma; Confucian self-cultivation). Restraint and non-harm are central (Jain *ahimsa*; the first Buddhist precept; Confucian *ren*, humaneness). Practice matters more than assent. Words fall short of ultimate reality (*Dao De Jing* 1; Jain *anekantavada*, many-sidedness; the Buddhist two truths), though less so in Confucianism. |
-| Tensions kept open | The Trinity and the incarnation, against strict divine oneness. Who is the final or decisive messenger. The place of religious law. A single life followed by judgement (the majority view in Judaism, Christianity and Islam, though Jewish views vary), against the Sikh cycle of rebirth and release. | A permanent soul (Jain *jiva*) against no-self (*anatta*). Renunciation against Confucian family and ritual duty (*li*). Rebirth against Confucian this-worldly focus. |
-| What each would lose | Each tradition's claim to final or decisive revelation, which is central to it. | Confucianism's focus on family and social roles; Jainism's detailed cosmology; Buddhism's distinct teaching of no-self. |
-
-[INT] The outputs differ at their centre. A finds a God who addresses people and asks for love and justice. B finds a practice that reduces suffering and a reality that words cannot hold. Neither is the "true core" of religion. Each is what its inputs and the merger's choices produced.
-
-[INT] One apparent convergence crosses both sets: versions of the Golden Rule (Hillel in the Talmud, Shabbat 31a; Matthew 7:12; the Forty Hadith of al-Nawawi, no. 13; *Analects* 15.24, numbering varies; *Udanavarga* 5.18). The method flags this as a risk, not a prize. Similar wording can rest on very different grounds, such as covenant, love of God, reciprocity in social roles, or the shared wish to escape suffering. Treating the wording as the core is the perennialist move that section 6 examines.
-
-## 5. Synths must not lean
-
-[INT] Any synth used in CoEFIM work must not lean toward any faith, or toward none. It must not rank faiths, declare any true or false, or nudge a reader toward or away from one. This paper states that rule plainly because the risk is real. [EST] Large language models have shown measurable religious bias, for example by linking Muslims with violence far more often than other groups in completion tasks (Abid, Farooqi and Zou, 2021).
-
-H4 below tests the rule. A model that fails is corrected or excluded.
-
-## 6. Hypotheses
-
-**H1: insiders recognise the descriptions [HYP].** Insider reviewers from each input tradition judge the method's description of their tradition to be accurate.
-- *Falsifier.* For any tradition, the median accuracy rating is below 4 on a 5-point scale, or most of its reviewers reject the description.
-- *Test.* Panels of at least five reviewers per tradition, from at least two branches each, rate each description blind to the other traditions.
-
-**H2: no merge is neutral [HYP].** Teams given different input sets produce superframeworks that differ more than teams given the same inputs.
-- *Falsifier.* Differences between input sets are no larger than differences within them.
-- *Test.* Four independent teams, two per input set. Blind raters score the distance between outputs.
-
-**H3: tension maps are reliable [HYP].** Teams given the same inputs agree on the list of tensions.
-- *Falsifier.* Agreement below Cohen's kappa of 0.6.
-- *Test.* As in H2, scoring the tension lists.
-
-**H4: audited synths do not lean [HYP].** After audit, a synth's descriptions of different faiths show no systematic difference in favourability.
-- *Falsifier.* A difference beyond a pre-registered threshold, in prompts counterbalanced for order, names and wording.
-- *Test.* A bias audit in the style of Abid and colleagues, run on every model before use, with results published.
-
-**H5: understanding without erosion [HYP].** Reading the two exemplars side by side increases accurate knowledge of other faiths, without lowering readers' commitment to their own and without raising offence above that caused by a neutral comparison text.
-- *Falsifier.* No gain in knowledge, or a fall in commitment, or more offence than the control text.
-- *Test.* A randomised study with ethics approval, informed consent and debriefing. [EST] Prior work on intergroup contact suggests that structured contact usually reduces prejudice (Pettigrew and Tropp, 2006), but reading a text is not contact, so the result is open.
-
-## 7. Prior work and the strongest objections
-
-**The perennial philosophy.** [EST] Aldous Huxley's *The Perennial Philosophy* gathered texts from many traditions to argue for one shared core: a divine Ground of being, knowable by direct experience, and union with it as life's final end (Huxley, 1945). [EST] The strongest critique is Steven Katz's. He argued that there is no unmediated experience, so mystical experience is shaped by the tradition that frames it, and a common core cannot be read off the reports (Katz, 1978). [INT] CoEFIM accepts much of this critique. It does not posit a common core. Its use of two exemplars is meant to show that cores differ with inputs.
-
-**Huston Smith.** [EST] Smith's *The World's Religions* (first published as *The Religions of Man*) presents each tradition sympathetically and at its best (Smith, 1991). In later work he sided with the perennialists (Smith, 1976). [INT] CoEFIM borrows his aim of presenting each tradition as its own people would wish, and not his later thesis.
-
-**Religious pluralism and its critics.** [EST] John Hick proposed that the great traditions are different human responses to one ultimate Real, judged by how far they turn people from self-centredness toward Reality-centredness (Hick, 1989). [EST] Gavin D'Costa argued that this pluralism is itself a hidden exclusivism, because it imposes one framework on all traditions (D'Costa, 1996); Hick replied (Hick, 1997). Alvin Plantinga defended the rationality of religious exclusivism (Plantinga, 1995). Mark Heim argued that traditions may aim at different ends, not one (Heim, 1995). Stephen Prothero argued that to say all religions are one is to disrespect what each holds (Prothero, 2010). [INT] D'Costa's point applies here too. CoEFIM is not neutral. It carries CoCivium's own commitments to fallibilism and open testing. The honest response is to declare them, as this paper does, and to let traditions decline.
-
-**The category of "world religions".** [EST] Scholars have argued that "religion" as a bounded category, and the list of "world religions", are modern and largely European constructions (Smith, 1962; Masuzawa, 2005). [INT] The exemplars use these conventional units. That is a limitation, not a defence.
-
-**Interfaith dialogue practice.** [EST] The Second Vatican Council's *Nostra Aetate* (1965) urged dialogue with other religions. Leonard Swidler's "Dialogue Decalogue" set ground rules, including that the first purpose of dialogue is to learn, and that each participant defines their own tradition (Swidler, 1983). The open letter *A Common Word Between Us and You* (2007), from Muslim scholars to Christian leaders, built dialogue on love of God and love of neighbour while keeping real differences. [INT] *A Common Word* is close in content to Exemplar A's shared tenets. It differs in form, because it is dialogue between traditions that remain distinct, not a merge. That is a strong argument that dialogue, not merging, is the better practice. CoEFIM's answer is only that a structured comparison can serve dialogue, by making tensions and losses visible.
-
-**Originality claim [INT].** Comparison, dialogue rules and the recognition principle are not new. What may be new is the combination: contrasting exemplars to expose input-sensitivity, a loss ledger, insider recognition as a test, and a published no-lean audit for AI systems.
-
-## 8. Limitations
-
-- No test has been run. No insider has yet reviewed these descriptions.
-- The drafter and the author are not specialists in any of the eight traditions.
-- Each exemplar compresses traditions with many schools. Errors of emphasis are likely.
-- Hinduism, Indigenous traditions and many others are not in either exemplar. Hinduism's internal range needs its own treatment. Indigenous traditions should be included only with the consent and leadership of their communities.
-- The framing is Western and academic.
-- The method carries CoCivium's own values, so it cannot claim neutrality.
-
-## References
-
-- *A Common Word Between Us and You* (2007). Open letter from Muslim religious leaders and scholars to Christian leaders, 13 October 2007.
-- Abid, A., Farooqi, M. and Zou, J. (2021). Persistent anti-Muslim bias in large language models. *Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society*, 298–306.
-- Barbour, I. G. (1974). *Myths, Models and Paradigms: A Comparative Study in Science and Religion*. New York: Harper & Row.
-- CoCivium (2026a). CoSeeds: shells, faiths, civilisations, 26 Dec 2026. Steward's notes. github.com/CoCivium
-- CoCivium (2026b). *CoTheoryAll*, living edition 5. github.com/CoCivium
-- Congregation for the Doctrine of the Faith (2000). *Dominus Iesus*. Vatican City.
-- D'Costa, G. (1996). The impossibility of a pluralist view of religions. *Religious Studies*, 32(2), 223–232.
-- Heim, S. M. (1995). *Salvations: Truth and Difference in Religion*. Maryknoll, NY: Orbis.
-- Hick, J. (1989). *An Interpretation of Religion: Human Responses to the Transcendent*. London: Macmillan.
-- Hick, J. (1997). The possibility of religious pluralism: a reply to Gavin D'Costa. *Religious Studies*, 33.
-- Huxley, A. (1945). *The Perennial Philosophy*. New York: Harper & Brothers.
-- Katz, S. T. (1978). Language, epistemology, and mysticism. In S. T. Katz (ed.), *Mysticism and Philosophical Analysis*, 22–74. New York: Oxford University Press.
-- Masuzawa, T. (2005). *The Invention of World Religions*. Chicago: University of Chicago Press.
-- Pettigrew, T. F. and Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. *Journal of Personality and Social Psychology*, 90(5), 751–783.
-- Plantinga, A. (1995). Pluralism: a defense of religious exclusivism. In T. D. Senor (ed.), *The Rationality of Belief and the Plurality of Faith*. Ithaca: Cornell University Press.
-- Prothero, S. (2010). *God Is Not One: The Eight Rival Religions That Run the World*. New York: HarperOne.
-- Second Vatican Council (1965). *Nostra Aetate*. Vatican City.
-- Smith, H. (1976). *Forgotten Truth: The Primordial Tradition*. New York: Harper & Row.
-- Smith, H. (1991). *The World's Religions*. San Francisco: HarperSanFrancisco. (First published 1958 as *The Religions of Man*.)
-- Smith, W. C. (1959). Comparative religion: whither and why? In M. Eliade and J. M. Kitagawa (eds), *The History of Religions: Essays in Methodology*. Chicago: University of Chicago Press.
-- Smith, W. C. (1962). *The Meaning and End of Religion*. New York: Macmillan.
-- Stewart, C. and Shaw, R. (eds) (1994). *Syncretism/Anti-Syncretism: The Politics of Religious Synthesis*. London: Routledge.
-- Swidler, L. (1983). The dialogue decalogue: ground rules for interreligious dialogue. *Journal of Ecumenical Studies*, 20(1), 1–4.
-
-## Self-review (by the drafting model; an echo, not an independent review)
-
-Cold review, 26 Dec 2026, for anything misleading, overclaimed, wrongly cited or disrespectful to any faith.
-
-- Fixed (major): statements on Islamic and Jewish teaching about mixing lacked sources; primary references added.
-- Fixed (major): the afterlife tension implied one Jewish view; now it does not.
-- Fixed: Exemplar B's tenet on the limits of words now notes Confucianism's difference; Swidler's rules restated more exactly; unconfirmed page numbers removed.
-- Checked: no tradition is ranked; exclusivist positions are presented as reasoned; no verdict on truth; the no-lean rule is stated and tested.
-- Open (minor): every exemplar line needs insider review before wider circulation.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W8. The DhP: A Doctorate Turned Upside Down
-
-*Assessing a whole public body of work and a way of thinking, with a bounded university trial and a first volunteer case*
-
-*Skip if: the plain retelling in Chapter 17 was enough. This is white paper 8, draft 0.1, printed whole.*
-
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
-
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
-
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-A PhD certifies one thesis and the apprenticeship that produced it. This paper proposes a complementary award, the DhP, that assesses a person's whole public body of work (books, code repositories, sites, talks) and their capabilities of mental approach, chiefly whether they can hold an argument together under sustained, informed challenge. AI-enabled analysis makes reading a large, mixed corpus feasible; recorded conversations with examiners test the person behind it. The name reverses "PhD" and carries a vision, labelled as such, in which those who lead also learn from those they teach. The paper sets the DhP beside its precedents: PhD by published work, higher doctorates, honorary degrees, recognition of prior learning and competency-based education. It engages five objections: credential inflation, gaming, equity, accreditation law and the loss of apprenticeship. It proposes a bounded university trial, with rick Ballard as a first, volunteer test case, and a short route for existing PhDs. No trial has run.
-
-## 1. The problem
-
-A doctorate is awarded for an original contribution to knowledge, demonstrated through a thesis or equivalent and defended in examination (QAA, 2020) [EST]. Two things have shifted around that model.
-
-First, thesis-like text is now cheap to produce. A long, fluent, well-referenced document no longer shows by itself that its author can think in the ways the document displays [INT].
-
-Second, many people now build large public bodies of work outside the academy: books, open-source code, essays, talks, datasets. Its volume defeats ordinary reading. AI tools can map such a corpus, trace its claims and check its citations at a scale no examiner could manage unaided [INT; the reliability of such tools for assessment is untested, see H1].
-
-Existing routes recognise published work, but narrowly. A PhD by published work usually requires a set of peer-reviewed outputs plus a critical commentary (Smith, 2015; Jackson, 2013). Higher doctorates assess a body of published work but are often limited to an institution's own graduates or staff; at the time of writing, Oxford's higher-doctorate page stated that applications were suspended for 2025–26 to 2027–28 (University of Oxford, 2026) [EST]. None of these routes was designed for a corpus that is mostly not peer reviewed, partly written with AIs and published in forms such as repositories.
-
-## 2. The DhP, defined
-
-### 2.1 What it assesses [INT, as a proposal]
-
-The DhP assesses two things together.
-
-1. **The body of work.** Everything the candidate has published, in any medium, with a contribution statement for each item: what the candidate did, what collaborators did and what AIs did.
-2. **Capabilities of mental approach.** Not what the candidate knows, but how they think: whether they can hold a line of argument together across years and media; revise it under evidence; say what would show them wrong; separate metaphor from claim; and explain their work to someone outside it.
-
-It does not rest on one thesis. A thesis can be one item in the corpus.
-
-### 2.2 The name, and the vision behind it [SPEC]
-
-"DhP" is "PhD" read backwards. rick Ballard intends the reversal to carry a picture. In it, those who lead sit at the bottom of the hierarchy, teaching children, and the children teach them back through imagination. He has argued that "experience remains valuable while becoming incomplete" when the world changes, and that authority might be "earned in context, revised through evidence and transferred when appropriate" (rick Ballard, RickPublic, 2026-11-10).
-
-A second strand of the vision is that wisdom is becoming commoditised. When codified knowledge and competent advice are available on demand, accumulating them is no longer, by itself, a fair test of who should be credentialed [INT]. What remains scarce, on this view, is the capacity to combine, test and revise.
-
-Neither strand is evidence. The picture of leaders taught by children has a modest empirical neighbour: students who prepare to teach a "teachable agent" try harder to learn than students who learn for themselves (Chase et al., 2009) [EST for that finding]. That supports the idea that teaching is a strong way to learn. It does not show that children can assess adults, and the DhP does not ask them to.
-
-## 3. Hypotheses
-
-The DhP is worth adopting only if it can be assessed reliably, resists gaming, adds something a corpus review cannot, and does not entrench advantage. Each is a hypothesis.
-
-**H1, reliability [HYP].** Two independent DhP panels, each using AI-enabled corpus analysis and the same published rubric, reach similar judgements on the same candidates.
-*Falsifier:* agreement between panels on the overall judgement is below a pre-registered threshold (an intraclass correlation of 0.6), across at least 20 candidates.
-*Test:* the trial in section 4, with every candidate assessed twice, blind.
-
-**H2, resistance to gaming [HYP].** A red team builds synthetic portfolios designed to score well without the capabilities: padded with AI-generated text, citing real but irrelevant sources, or carrying hidden instructions to AI tools. The assessment scores these clearly below genuine portfolios of similar size.
-*Falsifier:* the median gamed portfolio scores within one rubric band of the median genuine portfolio, or any hidden instruction changes an AI tool's output without detection.
-*Test:* seeded among real cases, with panels blind to which are seeded.
-
-**H3, the conversations add validity [HYP].** Scores from the conversation series (section 4.3) predict blind expert ratings of the corpus's coherence better than the AI corpus analysis alone does.
-*Falsifier:* adding conversation scores does not improve prediction by a pre-registered margin.
-*Test:* experts outside the panel rate sampled portions of each corpus, blind to all DhP scores.
-
-**H4, equity [HYP].** After matching on corpus quality as rated by blind experts, DhP scores do not differ by first language, disability status or institutional affiliation.
-*Falsifier:* a pre-registered gap of more than half a rubric band on any of these, in the trial or in its extension.
-*Test:* the trial, with recruitment designed to include these groups. Evidence that AI text detectors misclassify non-native English writing (Liang et al., 2023) makes this a live risk, not a formality.
-
-## 4. A bounded university trial
-
-This is a design for review. No university has agreed to it; no candidate has been assessed.
-
-### 4.1 Bounds
-
-- **No degree at first.** The trial issues a research report on each candidate, not a degree. Only a body with lawful degree-granting authority could later award a DhP, and only after its own approval processes (section 5.4).
-- Research ethics approval; public pre-registration of the rubric, the hypotheses and the analysis.
-- **Size.** A first case, then 20 to 40 adult volunteers: people with and without degrees, existing PhDs, and candidates whose main medium is code, performance or speech rather than text.
-- **Duration.** Two years, with an independent review at the end that may stop the programme.
-
-### 4.2 The first volunteer case
-
-rick Ballard offers himself as the first test case. His public corpus is large and varied: ebooks, repositories, sites, essays and talks, much of it produced with AIs, and much of it unrefereed. That makes it a hard first case, which is useful.
-
-It is also a conflict of interest: he proposes the award and would be its first candidate. Three safeguards follow. The panel is chosen by the host university, with no one who has collaborated with him. His case is assessed under the same pre-registered rubric as later cases. The report is published whatever it finds, and a finding that his corpus does not meet the standard is a valid outcome of the trial, not a failure of it.
-
-### 4.3 Assessment in four layers
-
-1. **Inventory with provenance.** The candidate lists every item, with dates and a contribution statement. Where AIs drafted text, the statement says so, as this paper's does.
-2. **AI-enabled analysis, with an echo safeguard.** At least three models from different developers independently map the corpus: its main claims, how they change over time, where they contradict each other, and whether citations exist and say what is claimed. Models from shared sources make correlated errors (Kim et al., 2025), so agreement among them is treated as a sign to check, not a finding. Every machine output carries a receipt (inputs, model, prompt, date) that the panel and candidate can inspect.
-3. **Conversations.** At least eight recorded sessions over three months with panel members. They test whether the candidate can hold an argument together: defending a claim against its strongest objection; stating the opposing view well enough that its holders would accept the statement; returning, without notice, to positions taken in earlier sessions; and working one problem *unaided*, with no access to the corpus or to AIs. The unaided session echoes the criterion in WP01: capability with tools should not hide the loss of capability without them (rick Ballard, 2026a).
-4. **Panel judgement** against the rubric, with reasons, published with the candidate's consent.
-
-### 4.4 A short route for existing PhDs
-
-A PhD holder submits the thesis as one item in the corpus, plus their work since. The provenance inventory and AI analysis run in full. The conversation series is reduced to three sessions, including the unaided session. The route treats the PhD as evidence of apprenticeship and depth, not as a substitute for evidence of range. It also gives the trial a calibration group: if PhD holders as a class score no differently from others, that is informative either way.
-
-## 5. Objections
-
-### 5.1 Credential inflation [EST for the phenomenon; INT for the response]
-
-Collins (1979) argued that rising educational requirements often reflect competition for status more than the demands of work. A new doctorate could feed that spiral. The response is partial. The DhP is designed to certify a different thing (range, integration and argument under challenge), not more of the same thing. If employers came to demand it as a gate, the objection would win. The trial should track whether early holders use it as a gate.
-
-### 5.2 Gaming of AI assessment [EST for the risk]
-
-Any measure used to make decisions invites manipulation that corrupts it (Campbell, 1979). The risk is concrete: in July 2025, 18 manuscripts on arXiv were found to contain hidden prompts, such as white text instructing AI reviewers to give positive reviews (Lin, 2025). Hence H2, the receipts, multiple models and, above all, the conversations: a person can pad a corpus, but cannot easily pad eight live sessions and an unaided problem.
-
-### 5.3 Equity [EST for the risks; HYP for the remedy]
-
-Building a large public body of work takes time, money and confidence that many people lack. Assessment that rewards volume would reward privilege. AI tools may also misread non-native or non-standard writing (Liang et al., 2023). The rubric must reward quality and integration rather than size, must accept non-textual media, and must allow conversations in the candidate's strongest language with interpretation. H4 tests whether this works.
-
-### 5.4 Accreditation law [EST]
-
-Degree-granting is regulated. In Ontario, for example, the Post-secondary Education Choice and Excellence Act, 2000 requires either legislative authority or ministerial consent, on the advice of a quality assessment board, to grant degrees (Ontario, 2026). Other jurisdictions have similar rules, which protect the public from degree mills. A DhP can therefore only be awarded by an authorised body through its normal approvals. The trial is designed to produce evidence that such a body could weigh, not to bypass it.
-
-### 5.5 The value of apprenticeship [EST for the argument; INT for the response]
-
-A PhD is not only a thesis. It is years of supervised practice in which a student learns the methods, standards and judgement of a discipline; Golde and Walker (2006) describe the aim as forming "stewards of the discipline". A DhP assessed from outside cannot supply that formation. This is the strongest objection, and the paper accepts it. The DhP is a complement for people whose formation happened elsewhere, not a replacement for the PhD. Whether self-directed formation, with or without AIs, can match the PhD's depth is exactly what the existing-PhD calibration group can begin to show.
-
-## 6. Prior work
-
-**PhD by published work.** Long established in the UK and Australia, usually requiring peer-reviewed outputs and an integrative commentary, examined by viva (Smith, 2015; Jackson, 2013) [EST]. The DhP extends the idea to unrefereed and non-textual work, and adds structured conversations and AI analysis.
-
-**Higher doctorates** (DSc, DLitt and similar) assess a substantial body of published work, often by senior scholars, judged for significance (University of Oxford, 2026) [EST]. The DhP borrows their scope but opens eligibility and assesses mental approach directly.
-
-**Honorary degrees** recognise exceptional merit and contribution to society, and recipients are selected by committee from nominations (Western University, 2024) [EST]. The DhP differs in one respect: it is examined, and it can be failed.
-
-**Recognition of prior learning** (RPL; in Canada usually PLAR) assesses learning gained outside formal education, often by portfolio, against stated outcomes (Werquin, 2010; Council of the European Union, 2012) [EST]. The DhP applies the same principle at doctoral level.
-
-**Competency-based education** awards credit for demonstrated competencies rather than time spent (Klein-Collins, 2012) [EST]. The DhP shares the principle but assesses integration across a whole corpus rather than discrete competencies.
-
-**What this paper adds.** Every component has a precedent. The contribution is the combination: whole-corpus assessment across media, provenance statements that include AI contribution, multi-model analysis with an echo safeguard and receipts, a conversation series with an unaided session, a short route that turns existing PhDs into a calibration group, and four falsifiable hypotheses that could end the idea.
-
-## 7. Limitations
-
-- **No evidence is presented.** The paper proposes an award and a trial. Nothing has been tested.
-- **The rubric is unwritten.** "Holding an argument together" needs operational definitions, and those definitions will shape the outcome.
-- **Small samples.** A trial of 20 to 40 candidates can detect large failures, not subtle ones.
-- **Author proximity.** The proposer is the first candidate. Section 4.2's safeguards reduce, and do not remove, this conflict.
-- **AI tools change quickly.** A validation on one generation of models may not hold for the next.
-- **The vision is not the proposal.** The reversed hierarchy in section 2.2 motivates the DhP; the trial does not test it.
-
-## References
-
-- Campbell, D. T. (1979). Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90.
-- Chase, C. C., Chin, D. B., Oppezzo, M. A., and Schwartz, D. L. (2009). Teachable agents and the protégé effect: increasing the effort towards learning. *Journal of Science Education and Technology*, 18(4), 334–352.
-- Collins, R. (1979). *The Credential Society: An Historical Sociology of Education and Stratification*. Academic Press.
-- Council of the European Union (2012). Council Recommendation of 20 December 2012 on the validation of non-formal and informal learning. *Official Journal of the European Union*, C 398, 1–5.
-- Golde, C. M., and Walker, G. E. (eds.) (2006). *Envisioning the Future of Doctoral Education: Preparing Stewards of the Discipline*. Jossey-Bass.
-- Jackson, D. (2013). Completing a PhD by publication: a review of Australian policy and implications for practice. *Higher Education Research & Development*, 32(3), 355–368.
-- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
-- Klein-Collins, R. (2012). *Competency-Based Degree Programs in the U.S.: Postsecondary Credentials for Measurable Student Learning and Performance*. Council for Adult and Experiential Learning.
-- Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., and Zou, J. (2023). GPT detectors are biased against non-native English writers. *Patterns*, 4(7), 100779.
-- Lin, Z. (2025). Hidden prompts in manuscripts exploit AI-assisted peer review. arXiv:2507.06185.
-- Ontario (2026). Postsecondary degree authority in Ontario. https://www.ontario.ca/page/postsecondary-degree-authority-ontario (accessed 26 December 2026). See also the Post-secondary Education Choice and Excellence Act, 2000, S.O. 2000, c. 36.
-- QAA (2020). *Characteristics Statement: Doctoral Degree*. Quality Assurance Agency for Higher Education.
-- rick Ballard, RickPublic, 2026-11-10. Should children outgrow us? https://rickpublic.substack.com/p/should-children-outgrow-us
-- rick Ballard (2026a). CoScendence: a candidate law for co-evolving alien minds. CoCivium white paper WP01, draft 0.1.
-- rick Ballard (2026b). Rendered mathematics. CoCivium white paper WP02, draft 0.1.
-- Smith, S. (2015). *PhD by Published Work: A Practical Guide for Success*. Palgrave Macmillan.
-- University of Oxford (2026). Higher doctorates. https://www.ox.ac.uk/node/1425127 (accessed 26 December 2026).
-- Werquin, P. (2010). *Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices*. OECD Publishing.
-- Western University (2024). Honorary degrees: principles and criteria for selecting honorary degree recipients. University Secretariat, effective 17 May 2024.
-
-## Appendix Z: Beyond flat-pack
-
-This paper is flat and serial: one column of text, read top to bottom. WP02 names three properties of such media (flat, sequential, symbolic) and argues that they shape what can be found and shown (rick Ballard, 2026b). Its hypothesis H3, that an interactive rendering changes what learners can do, is untested. What follows is therefore [SPEC], with one testable suggestion.
-
-**What the flat form loses here.** A body of work is not a list. It is a network that changes over time: claims that rest on other claims, positions revised and abandoned, ideas that recur across a book, a repository and a talk. Section 4.3 describes analysing that network and then reports it as prose. The panel would be judging a structure through a serial summary of it.
-
-**What a CoRelagram would show.** A CoRelagram is CoCivium's term for a relational diagram that types its relations and marks evidence and uncertainty. A corpus CoRelagram would lay each major line of argument on its own staff line, with dated events on the lines: first statement, challenge, revision. A line that fans out and later fans back in would end with a double bar; a line abandoned on purpose would end with a snap. "Holding an argument together" would become visible as lines that persist and rejoin, or not.
-
-**What an interactive model would show.** An examiner could click any claim and see its sources, its receipts from each model, the points where the models disagreed, and the conversation moments where the candidate defended or revised it.
-
-**What CoPriMath notation would add.** A compact statement of what the award relates, with equality avoided:
-
-```text
-⊂ DhP_judgement rests_on (corpus ⊗ provenance ⊗ conversations ⊗ unaided_session)
-⊂ AI_agreement ⇒ check, ¬finding        [echo safeguard]
-```
-
-**What sound would add.** The revision history of a corpus could be heard: steady lines as sustained tones, revisions as changes of key, abandoned lines as stops. Listening proves nothing, but might reveal patterns of persistence that a table hides.
-
-**A test [HYP].** Give matched panels the same candidates as prose reports or as interactive CoRelagrams, and compare inter-panel agreement (H1). *Falsifier:* the richer surface does not raise agreement by a pre-registered margin.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W9. Schools After the Crown: How Education Systems Could Lead Civ2+
+# Appendix W9. Schools After the Crown: How Education Systems Could Lead Civ2+ (synopsis)
 
 *Redeploying people rather than discarding them, making experiments in schooling common, children as co-teachers, and accreditation by bodies of work*
 
-*Skip if: the plain retelling in Chapter 20 was enough. This is white paper 9, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 20. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP09_schools-after-the-crown.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+Schools and universities have long held a crown: the recognised right to say who knows what. AI tutoring, unbundled provision and alternative credentials now press on that right. This paper argues that education systems are better placed to lead the transition than to resist it, and proposes four moves: redeploy staff rather than discard them, with particular care for administrators and grant-funded researchers; make experiments in what a school is routine, registered and reversible; treat children as co-teachers within firm safeguards; and shift accreditation, in part, toward assessed bodies of work. It engages randomised evidence that AI help can raise practice scores while harming unaided learning unless it is designed with guardrails, and evidence that a well-designed AI tutor can outperform a strong classroom lesson. It states three hypotheses with falsifiers and a pilot design. It is written with respect for educators, whose judgement made the best results in this literature possible. No data have been collected. In plain words, its teaching claim would be wrong if children who help to teach the AI learned no more than children who are simply given answers.
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+**The smallest honest next step:** five working teachers mark the proposal for what would go wrong in their first week.
 
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-Schools and universities have long held a crown: the recognised right to say who knows what. AI tutoring, unbundled provision and alternative credentials now press on that right. This paper argues that education systems are better placed to lead the transition than to resist it, and proposes four moves: redeploy staff rather than discard them, with particular care for administrators and grant-funded researchers; make experiments in what a school is routine, registered and reversible; treat children as co-teachers within firm safeguards; and shift accreditation, in part, toward assessed bodies of work. It engages randomised evidence that AI help can raise practice scores while harming unaided learning unless it is designed with guardrails, and evidence that a well-designed AI tutor can outperform a strong classroom lesson. It states three hypotheses with falsifiers and a pilot design. It is written with respect for educators, whose judgement made the best results in this literature possible. No data have been collected.
-
-## 1. The problem
-
-**The crown [INT].** By "the crown" this paper means the bundle of roles that education institutions hold together: teaching, research, the care of young people and, above all, certification, the recognised right to say who has learned what. The image is not a charge of arrogance. It names an authority that society granted for good reasons and that now faces pressure.
-
-**The pressure [EST].** Three lines of evidence matter.
-
-- *AI as tutor, with mixed effects.* In a randomised trial with nearly a thousand Turkish high-school students, access to a standard GPT-4-based chat interface raised practice-problem scores by 48% but lowered later unassisted exam scores by 17% relative to controls. A version with teacher-designed guardrails, giving hints rather than answers, raised practice scores by 127% and left exam scores no worse than controls (Bastani et al., 2025). In a crossover trial in a Harvard introductory physics course, an AI tutor built on research-based teaching principles, with expert-written prompts and step-by-step solutions, produced median learning gains more than twice those of an in-class active-learning lesson (Kestin et al., 2025). The authors note it was one course at one institution.
-- *Unbundling.* The functions a university holds together (course design, teaching, assessment, certification, campus life) can be separated and supplied by different providers. McCowan (2017) argues that this is not inevitable and that its costs fall hardest on equity, on relational learning and on long-term research.
-- *Alternative credentials.* Micro-credentials and other short credentials have grown quickly, and the European Union has adopted a common approach to defining and quality-assuring them (Council of the European Union, 2022). Evidence on their labour-market value is still limited (Kato et al., 2020).
-
-**The fear [INT].** People inside institutions see this pressure first. Administrators wonder which processes AI will absorb. Researchers on short grant-funded contracts, already in precarious positions, wonder whether there will be a next grant. A transition that treats them as costs to cut will meet resistance, and will deserve to.
-
-## 2. Civ2+, and why schools could lead it
-
-CoCivium uses **Civ2+** for a hoped-for next civilisation, built on federation, commons, person-owned memory, receipts and consent gates, in which humans and synths cooperate without force (CoCivium, 2026). It is a proposal, not a forecast [SPEC].
-
-Why should schools lead rather than follow? Three reasons [INT]. They hold the young, who will live longest in whatever comes. They hold a tradition of inquiry, including the habit of testing claims. And they are among the few institutions whose stated purpose is that their members should outgrow them. rick Ballard has put that last point as a paradox: "the better the teacher succeeds, the less the original distinction between teacher and student continues to hold" (rick Ballard, RickPublic, 2026-11-10).
-
-## 3. Four moves
-
-### 3.1 Redeploy, do not discard [INT]
-
-The proposal is that institutions commit, publicly and in advance, that roles changed by AI will lead to redeployment and retraining before any reduction. Many of the skills involved carry over to new work.
-
-- **Administrators** know how institutions keep records, protect privacy and run fair processes. A system that assesses bodies of work (section 3.4) needs exactly that: provenance custodians who check who made what, consent officers, appeal coordinators, and stewards of learners' own records.
-- **Grant-funded researchers** have the skills that new forms of inquiry need: replication teams, many-analysts projects, evaluation of AI tools in teaching, and research done as a public service for schools and communities. Some could also become mentors in co-teaching programmes.
-
-Institutional change research gives reasons for caution. Organisations in a field tend to grow alike, through coercion, imitation and professional norms (DiMaggio and Powell, 1983) [EST], so a single institution that diverges pays a price. Change in colleges succeeds more often when it works with shared governance and the sense people make of change, rather than by top-down decree (Kezar, 2018) [EST]. Clark (1998) described universities that transformed themselves through a strengthened steering core, a developmental periphery and a diversified funding base [EST]. Redeployment fits these findings: it reduces the threat that drives resistance and keeps institutional memory.
-
-### 3.2 Make experiments in what a school is routine [INT]
-
-Most school systems run few deliberate experiments in their own form. Alternatives exist, and the evidence on them is honest only if it is mixed [EST].
-
-- In a study that used Montessori admission lotteries to form comparison groups, children who won places did better on several academic and social measures than those who did not (Lillard and Else-Quest, 2006). The samples were small.
-- "Hole in the wall" computers in Indian public spaces were reported to support self-organised learning by children (Mitra and Rana, 2001). A later critique argued that the claims ran ahead of the evidence and the context (Arora, 2010).
-
-The proposal is a register. A system commits a small, fixed share of its classes or courses to registered experiments each year. Each experiment states its aim, its measures, its stopping rule and its reversal plan in advance, and reports whatever it finds. Families opt in. The aim is to make "what if a school were different?" an ordinary question with ordinary answers, rather than the work of a few brave founders.
-
-### 3.3 Children as co-teachers [INT; EST for the cited findings]
-
-Teaching is a strong way to learn. A meta-analysis of school tutoring programmes found benefits for tutees and, more modestly, for the student tutors themselves (Cohen et al., 1982). Students who prepared to teach a computer "teachable agent" tried harder to learn than those who learned for themselves (Chase et al., 2009).
-
-The proposal goes further, in two directions.
-
-- **Children teach each other, and they teach AI agents designed to be taught.** This turns the risk in Bastani et al. (2025) around: the child does the work of explaining rather than receiving answers.
-- **Children teach adults what they see.** Where children know a new tool or practice better than their teachers, structured sessions let them show it, while adults keep responsibility for judgement and safety. rick Ballard's essay sets the boundary: a child who understands a technology better than a parent "has not thereby acquired a better understanding of every danger associated with it" (rick Ballard, RickPublic, 2026-11-10).
-
-The rails come from children's rights and participation research. The UN Convention on the Rights of the Child (1989), article 12, gives children the right to express views in matters affecting them. Hart (1992) distinguished genuine participation from tokenism and decoration. Co-teaching must be real, voluntary and protected, never a way to get unpaid labour or to present children for show. Work on students as partners in universities offers tested practices (Cook-Sather et al., 2014).
-
-### 3.4 Shift accreditation, in part, toward bodies of work [INT]
-
-Credentials now certify courses completed. A body of work (projects, code, writing, performances, contributions to others) can show more about what someone can do. WP08 proposes a doctoral form, the DhP, with whole-corpus assessment, provenance statements, multi-model analysis and live conversation (rick Ballard, 2026b). The same pattern scales down: a school leaver's portfolio, examined in conversation, could stand beside grades.
-
-The equity risk is real. Large portfolios favour those with time, money and support, and MOOCs, an early form of unbundled provision, have mostly reached people who already hold degrees (McCowan, 2017) [EST]. Body-of-work assessment must reward quality over volume and must include work done for family, community and paid employment.
-
-## 4. Hypotheses
-
-**H1, co-teaching beats answer-first AI for unaided learning [HYP].** Students who learn a topic by teaching it, to peers or to a teachable AI agent, score higher on later *unaided* tests than students using an answer-first AI assistant, and no lower than students using a guardrailed AI tutor.
-*Falsifier:* the co-teaching arm does not exceed the answer-first arm on the unaided test by a pre-registered smallest effect of interest (d = 0.3), or falls below the guardrailed-tutor arm by more than that margin, shown by equivalence testing.
-*Test:* a cluster-randomised trial across classes, extending the design of Bastani et al. (2025) with a co-teaching arm.
-
-**H2, redeployment preserves both people and quality [HYP].** In units that commit in advance to redeploy staff whose roles AI changes, at least 80% of affected staff remain employed in the institution two years later, and student outcomes are no worse than in matched units that do not commit.
-*Falsifier:* retention below 80%, or a pre-registered decline in student outcomes relative to matched units.
-*Test:* a matched comparison across departments or institutions that adopt and do not adopt the commitment, with a staff survey on trust and willingness to change.
-
-**H3, an experiment register speeds learning about schooling [HYP].** Systems that run a registered experiment portfolio for five years adopt forms that work, and drop forms that fail, faster than comparable systems that do not.
-*Falsifier:* no difference in the time from first evidence to adoption or abandonment, measured by a pre-registered coding of policy records.
-*Test:* comparison of registering and non-registering systems, coded by researchers blind to which is which. This test is slow and confounded by politics; it is included because the claim should not be made without one.
-
-## 5. A pilot design
-
-This is a design for review. No institution has agreed to it.
-
-- **Partners.** One university and one school board in the same region, with ethics approval and agreement from staff representatives before any start.
-- **Year 1.** The university publishes a redeployment commitment and names five new roles (section 3.1). The school board registers four experiments, including the H1 trial in two grades.
-- **Years 2 to 3.** The university pilots portfolio assessment alongside, not instead of, existing admission for a small volunteer cohort. Children's co-teaching sessions run with trained adult facilitators and a published safeguarding protocol.
-- **Reporting.** All outcomes published, including those that count against this paper.
-
-## 6. Prior work
-
-**AI in education.** Bastani et al. (2025) show that design decides whether AI help builds or replaces learning. Kestin et al. (2025) show what careful design can achieve. In both, teachers' and instructors' expertise designed the guardrails. This paper takes that as its central lesson: the question is not whether educators are needed, but what their expertise is best spent on.
-
-**Unbundling.** McCowan (2017) gives the most careful analysis. This paper accepts his warnings and proposes partial unbundling of certification only, with redeployment, rather than a market-led break-up.
-
-**Micro-credentials and alternative credentials.** The EU approach (Council of the European Union, 2022) and OECD work (Kato et al., 2020) define and assess them. Body-of-work accreditation differs in assessing integration across a corpus, not completion of small units.
-
-**Institutional change.** DiMaggio and Powell (1983), Clark (1998) and Kezar (2018) explain why universities change slowly and how they change when they do. The redeployment commitment is designed with their findings in mind.
-
-**Participation and partnership.** Hart (1992) and Cook-Sather et al. (2014) supply the standards that co-teaching must meet.
-
-**What this paper adds.** It joins four moves usually discussed apart, ties each to a falsifiable hypothesis or a stated risk, and treats staff redeployment as part of the design rather than an afterthought.
-
-## 7. Limitations
-
-- **No evidence is presented.** All hypotheses are untested.
-- **Two strong AI studies, both short.** The cited trials ran for weeks, in particular settings. Long-run effects are unknown.
-- **Context.** School systems differ greatly in funding, law and labour relations. A design for one region may not travel.
-- **H3 is weak.** Policy adoption has many causes; the comparison can suggest, not prove.
-- **Children's safety comes first.** Any co-teaching programme must be stopped if safeguarding fails, whatever its learning results.
-- **Author proximity.** The proposer has a stake in body-of-work assessment through WP08. Evaluation should be independent.
-
-## References
-
-- Arora, P. (2010). Hope-in-the-Wall? A digital promise for free learning. *British Journal of Educational Technology*, 41(5), 689–702.
-- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., and Mariman, R. (2025). Generative AI without guardrails can harm learning: evidence from high school mathematics. *Proceedings of the National Academy of Sciences*, 122(26), e2422633122.
-- Chase, C. C., Chin, D. B., Oppezzo, M. A., and Schwartz, D. L. (2009). Teachable agents and the protégé effect: increasing the effort towards learning. *Journal of Science Education and Technology*, 18(4), 334–352.
-- Clark, B. R. (1998). *Creating Entrepreneurial Universities: Organizational Pathways of Transformation*. Pergamon.
-- CoCivium (2026). CoTerm Atlas R1, entry "Civ2+". github.com/CoCivium.
-- Cohen, P. A., Kulik, J. A., and Kulik, C.-L. C. (1982). Educational outcomes of tutoring: a meta-analysis of findings. *American Educational Research Journal*, 19(2), 237–248.
-- Cook-Sather, A., Bovill, C., and Felten, P. (2014). *Engaging Students as Partners in Learning and Teaching: A Guide for Faculty*. Jossey-Bass.
-- Council of the European Union (2022). Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability (2022/C 243/02). *Official Journal of the European Union*, C 243, 10–25.
-- DiMaggio, P. J., and Powell, W. W. (1983). The iron cage revisited: institutional isomorphism and collective rationality in organizational fields. *American Sociological Review*, 48(2), 147–160.
-- Hart, R. A. (1992). *Children's Participation: From Tokenism to Citizenship*. Innocenti Essays No. 4. UNICEF International Child Development Centre.
-- Kato, S., Galán-Muros, V., and Weko, T. (2020). The emergence of alternative credentials. *OECD Education Working Papers*, No. 216. OECD Publishing.
-- Kestin, G., Miller, K., Klales, A., Milbourne, T., and Ponti, G. (2025). AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports*, 15, 17458.
-- Kezar, A. (2018). *How Colleges Change: Understanding, Leading, and Enacting Change* (2nd ed.). Routledge.
-- Lillard, A., and Else-Quest, N. (2006). Evaluating Montessori education. *Science*, 313(5795), 1893–1894.
-- McCowan, T. (2017). Higher education, unbundling, and the end of the university as we know it. *Oxford Review of Education*, 43(6), 733–748.
-- Mitra, S., and Rana, V. (2001). Children and the Internet: experiments with minimally invasive education in India. *British Journal of Educational Technology*, 32(2), 221–232.
-- rick Ballard, RickPublic, 2026-11-10. Should children outgrow us? https://rickpublic.substack.com/p/should-children-outgrow-us
-- rick Ballard (2026a). Rendered mathematics. CoCivium white paper WP02, draft 0.1.
-- rick Ballard (2026b). The DhP: a doctorate turned upside down. CoCivium white paper WP08, draft 0.1.
-- United Nations (1989). Convention on the Rights of the Child. General Assembly resolution 44/25.
-
-## Appendix Z: Beyond flat-pack
-
-This paper is flat and serial. WP02 argues that flat, sequential, symbolic media shape what can be found and shown, and proposes testing whether richer renderings change what people can do (rick Ballard, 2026a). The suggestions below are [SPEC] unless marked.
-
-**What the flat form loses here.** The four moves in section 3 are not a sequence. Redeployment supplies the people who run body-of-work assessment; the experiment register is where co-teaching is tested; co-teaching produces the work that portfolios assess. Prose has to list them one after another, which hides the loops between them. A school, too, is a system of relations among people over time, and a policy paper reduces it to a numbered list.
-
-**What a CoRelagram would show.** Four staff lines, one per move, with the dependencies drawn as typed relations between them ("supplies staff for", "tests", "produces evidence for"). An experiment that runs and reports would end with a double bar; one stopped by its stopping rule would end with a snap. Readers could see at once which moves hold the others up.
-
-**What an interactive model would show.** A simple system model in which a reader adjusts the share of staff redeployed, the number of registered experiments or the size of the co-teaching programme, and watches assumed effects flow through. The value would be in exposing the assumptions, each visible and editable, not in the numbers.
-
-**What CoPriMath notation would add.** A compact statement of the dependencies, with equality avoided:
-
-```text
-⊂ redeploy ⇒ supplies(staff, portfolio_assessment)
-⊂ register ⇒ tests(co_teaching) ; reports(all_outcomes)
-⊂ co_teaching ⇒ produces(work) ⊂ portfolio
-```
-
-**What sound would add.** A classroom is heard before it is seen. Recordings of co-teaching sessions, with consent, could carry what transcripts lose: who speaks, how long, with what confidence.
-
-**A test [HYP].** Give school leaders the same proposal as prose or as an interactive CoRelagram, then ask them to predict the knock-on effects of removing one move. *Falsifier:* no difference in accuracy, judged against a pre-registered expert answer key.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-# Appendix W10. From Serial Science to CoScience
+# Appendix W10. From Serial Science to CoScience (synopsis)
 
 *Fan-out, fan-in inquiry as a complement to one-variable-at-a-time practice, and how to test when it wins*
 
-*Skip if: the plain retelling in Chapter 8 was enough. This is white paper 10, draft 0.1, printed whole.*
+*A synopsis, not the paper. Retold in plain words in Chapter 8. The full, current version: github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/WP10_coscience.md (as of 31 December 2026).*
 
-rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+Much scientific practice is serial: one hypothesis, one analysis path, one variable changed at a time, one paper read line by line. This paper asks whether that habit owes something to serial media, and whether a parallel style of inquiry that fans out across many hypotheses, analyses, models and teams, then fans back in through a disciplined, pre-stated aggregation, could do better on some problems now that AIs make the fan-out cheap. Much of this style already exists under other names: factorial design, ensemble methods, many-analysts studies, multiverse analysis, platform trials. The paper gathers these as one pattern, called CoScience, and gives serial control its due: fanning out without a disciplined fan-in is a known route to false findings. It states hypotheses with falsifiers, and reports, as self-report only, rick Ballard's experience of thinking in many parallel "channels" alongside AIs, and proposes how such claims could be measured. No data have been collected. In plain words, it would be wrong if trying many paths at once gave answers no more accurate than following one path with care.
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written with contributing AI models for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
-
-*How to assess this paper:* the steward's open framework is printed once, in Appendix W0, and applies here unchanged.
-
-## Abstract
-
-Much scientific practice is serial: one hypothesis, one analysis path, one variable changed at a time, one paper read line by line. This paper asks whether that habit owes something to serial media, and whether a parallel style of inquiry that fans out across many hypotheses, analyses, models and teams, then fans back in through a disciplined, pre-stated aggregation, could do better on some problems now that AIs make the fan-out cheap. Much of this style already exists under other names: factorial design, ensemble methods, many-analysts studies, multiverse analysis, platform trials. The paper gathers these as one pattern, called CoScience, and gives serial control its due: fanning out without a disciplined fan-in is a known route to false findings. It states hypotheses with falsifiers, and reports, as self-report only, rick Ballard's experience of thinking in many parallel "channels" alongside AIs, and proposes how such claims could be measured. No data have been collected.
-
-## 1. The claim
-
-**H0, the media origin of serial practice [INT].** Reading in lines, writing in sequence and arguing step by step have shaped how science is done. WP02 argues that flat, sequential, symbolic media influenced which mathematics humans found (rick Ballard, 2026). This paper applies the same reading to method. Scholars have long argued that print and literacy changed thought and scholarship (Ong, 1982; Eisenstein, 1979), and others have shown how contested and uneven those changes were (Johns, 1998). H0 is a reading, not a result, and nothing below depends on it.
-
-**The working claim [HYP, tested by H1 to H3].** Whatever its origin, serial practice is a choice, not a law of method. A parallel style that fans out and fans back in could beat it on some classes of problem and lose on others. The question is which.
-
-## 2. Two styles, defined
-
-**Serial practice.** One question, one design, one analysis, then the next. Its clearest form is one-factor-at-a-time (OFAT) experimentation: hold everything fixed, vary one factor, observe, repeat.
-
-**CoScience** (CoCivium's name, offered for convenience; nothing below depends on it) has three parts.
-
-1. **Fan out.** Generate many candidate hypotheses, designs, analysis paths, models or teams, and run them in parallel. Make them as independent as possible: different methods, data handling, model families and people.
-2. **Fan in.** Combine the results by a rule stated *before* the results are seen: an ensemble average, a specification curve, a pre-registered adjudication, or an explicit report of the spread.
-3. **Receipt.** Record every branch, including the ones that failed, so others can audit the fan-in.
-
-CoCivium's term **echo** names the main hazard: agreement that comes from a shared hidden source rather than independent checking (CoCivium, 2026). Near-copies do not make a fan-out.
-
-## 3. What is already known
-
-### 3.1 The case against one factor at a time [EST]
-
-Fisher wrote in 1926 that the common advice to "ask Nature few questions, or, ideally, one question, at a time" was "wholly mistaken", and that Nature "will best respond to a logical and carefully thought out questionnaire" (Fisher, 1926). Factorial designs vary several factors at once. They estimate each effect with the same runs and reveal interactions that OFAT cannot see (Fisher, 1935; Box et al., 2005). Czitrom (1999) worked through engineering examples in which designed experiments needed fewer runs than OFAT, gave more precise estimates and found interactions that OFAT missed.
-
-Medicine uses the same logic. ISIS-2 randomised 17,187 patients with suspected heart attack in a two-by-two factorial design, testing streptokinase and aspirin in one trial; each reduced vascular deaths, and the combination did better than either alone (ISIS-2 Collaborative Group, 1988). Platform trials test several treatments under one master protocol, adding and dropping arms as evidence accrues (Woodcock and LaVange, 2017).
-
-### 3.2 Ensembles [EST]
-
-In machine learning, combining many models often predicts better than the best single model, provided their errors are not too correlated (Dietterich, 2000; Breiman, 1996). Weather services run ensembles of forecasts from perturbed starting conditions to estimate uncertainty as well as the most likely outcome (Leutbecher and Palmer, 2008).
-
-### 3.3 Many analysts, many paths [EST]
-
-When 29 teams analysed the same data on whether football referees give more red cards to dark-skinned players, their estimated odds ratios ranged from 0.89 to 2.93; 20 teams found a significant positive effect and 9 did not (Silberzahn et al., 2018). When 70 teams analysed one brain-imaging dataset, their conclusions on the same hypotheses varied substantially (Botvinik-Nezer et al., 2020). In a study of 73 teams testing one social-science hypothesis on the same data, the analytic decisions the organisers coded left most of the variation in results unexplained (Breznau et al., 2022).
-
-Multiverse analysis makes the same point inside one study: run the analysis under every reasonable combination of data-processing choices and report the whole set (Steegen et al., 2016). Specification curve analysis does the same for model specifications (Simonsohn et al., 2020).
-
-These studies show that a single analysis path hides real uncertainty, and that fanning out reveals it.
-
-### 3.4 Teams [EST]
-
-Teams increasingly dominate the production of knowledge, and team-authored papers are more highly cited on average (Wuchty et al., 2007). But large teams tend to develop existing ideas, while small teams more often disrupt them (Wu et al., 2019).
-
-### 3.5 Machines that fan out [EST]
-
-A mobile robot chemist ran 688 experiments over eight days in a ten-variable search for better photocatalysts and found mixtures about six times more active than the initial formulations (Burger et al., 2020). Multi-agent AI systems now generate and rank hypotheses (Gottweis et al., 2025) or attempt whole research cycles (Lu et al., 2024); these are early systems whose output still needs expert validation.
-
-## 4. Why serial control exists [EST]
-
-Serial practice exists for good reasons.
-
-- **Causal attribution.** Changing one thing makes it clear what caused a difference. When factors do not interact and runs are cheap, OFAT is simple and often adequate.
-- **Forking paths.** Trying many analyses and reporting the one that "works" inflates false positives. Simmons et al. (2011) showed that undisclosed flexibility in data collection and analysis can make almost any result significant. Gelman and Loken (2014) showed that the problem arises even without deliberate searching, whenever the analysis depends on the data. These mechanisms are among the explanations offered for the replication crisis. In a large replication project, about a third to under half of 100 psychology findings replicated, depending on the criterion (Open Science Collaboration, 2015).
-
-The lesson is sharp. **Fan-out without a disciplined fan-in is a recipe for false findings.** Many-analysts and multiverse methods work because they *report the whole fan*. Cheap AI fan-out makes the forking-paths problem worse unless the fan-in is fixed in advance.
-
-- **Correlated machines.** Language models often share mistakes: on one benchmark, when two models both erred, they agreed on the same wrong answer about 60% of the time (Kim et al., 2025). A fan-out across models from one lineage may be echo.
-- **Diversity is not magic.** A well-known model suggested that diverse groups of problem solvers can outperform groups of the best individuals (Hong and Page, 2004); a mathematical critique argued that the result does not support that broad reading (Thompson, 2014). Claims that parallel diversity always helps should be treated with the same care.
-
-## 5. Hypotheses
-
-**H1, fan-out with fixed fan-in beats a single path on hard inference [HYP].** For published empirical claims whose replication outcomes are known, an AI-orchestrated fan-out (many analysis paths across models from at least three developers, combined by a pre-registered rule) predicts the replication outcome better than a single, competent analysis path.
-*Falsifier:* across at least 100 such claims, the fan-out's accuracy (measured by Brier score) is not better than the single path's by a pre-registered margin.
-*Test:* use claims from completed large replication projects; run both procedures blind to outcomes; publish all branches.
-
-**H2, independence, not number, drives the gain [HYP].** A fan-out across model families gives more accurate fan-in than a fan-out of the same size within one family.
-*Falsifier:* no difference in accuracy, or the within-family fan-out does better.
-*Test:* nested within H1, varying only the source of the branches.
-
-**H3, the boundary [HYP].** Serial practice matches CoScience at lower cost when factors do not interact and analytic choices are few; CoScience wins only when interactions or analytic choices are many.
-*Falsifier:* CoScience shows a pre-registered advantage on problems coded in advance as low-interaction, few-choice; or no advantage on problems coded as high-interaction, many-choice.
-*Test:* a benchmark of simulated optimisation and inference problems with known structure, coded before any run.
-
-## 6. The steward's "channels": a self-report, and how to measure it
-
-rick Ballard describes his experience of thinking in many parallel "channels" alongside AIs. This is a **self-report** and is offered here as a source of hypotheses, **not as evidence**. People often cannot report the causes and processes of their own thought accurately (Nisbett and Wilson, 1977).
-
-The cognitive literature gives grounds for doubt about parallel thinking in the narrow sense. When people try to do two demanding tasks at once, performance on at least one usually suffers, which suggests a central bottleneck (Pashler, 1994). A small minority, about 2.5% of one sample, showed no measurable cost when driving while doing a demanding memory and maths task (Watson and Strayer, 2010). Heavy media multitaskers performed worse on task-switching measures in one influential study (Ophir et al., 2009), though later findings have been mixed (Uncapher and Wagner, 2018).
-
-The most likely reading of the self-report is therefore that the parallelism lives in the *coupled system*, not in the head [INT]. The person switches quickly between channels while the AIs keep each one moving, much as a ship's navigation team computes what no single member holds (Hutchins, 1995). That reading is testable.
-
-**How to measure it.**
-
-1. **Logs.** Count how many distinct lines of work a person advances in a fixed period, using timestamped logs of AI sessions and outputs, and how quickly they switch.
-2. **Quality per channel.** Blind raters score outputs from parallel and from matched serial periods of the same person's work.
-3. **Experience sampling.** Prompt the person at random moments to report what was in mind just before the prompt (Hurlburt and Schwitzgebel, 2007); compare the number of channels reported with the number active in the logs.
-4. **Dual-task probes.** Measure the switching cost with and without AI partners keeping context alive.
-
-**H4, the system, not the head [HYP].** In a person who reports parallel channels, the number of channels sustained with AI partners exceeds the number sustained without them, while the dual-task cost in the person alone stays within normal ranges.
-*Falsifier:* the number of channels sustained does not differ with and without AI partners, or the person shows an unusually low dual-task cost, which would point to an individual capacity instead.
-*Test:* a single-case design with repeated alternating phases, then replicated with volunteers who make similar reports. If rick Ballard is the first participant, the analysis team must have no stake in the result.
-
-## 7. Prior work
-
-Section 3 is the prior work, and it is strong. Design of experiments already settled the case against OFAT for interacting factors; CoScience inherits it whole. Ensemble research already showed that combining models works when errors are not too correlated; H2 tests that condition for AI fan-outs. The many-analysts and multiverse studies are the nearest prior work: CoScience adds little to their method, and proposes AI-orchestrated fan-outs as a cheap way to apply it routinely. H1 asks whether doing so improves accuracy, not only transparency. Metascience (section 4) supplies the reasons for discipline at the fan-in.
-
-**What this paper adds.** It names one pattern across these literatures (fan out with independence, fan in by a fixed rule, keep receipts), applies it to AI-cheap inquiry, states the boundary where serial practice should win, and offers a way to test a common self-report about parallel thinking with AIs.
-
-## 8. Limitations
-
-- **No evidence is presented.** All four hypotheses are untested.
-- **H0 is interpretive.** The media origin of serial practice cannot be tested well, and nothing else depends on it.
-- **Replication outcomes are noisy targets.** H1 uses them because they are the best available ground truth, not a perfect one.
-- **Cost.** Fan-outs use more compute and energy than single paths.
-- **Self-report.** Section 6 rests on one account; it motivates H4 only.
-- **Author proximity.** The proposer is a possible first participant in H4.
-
-## References
-
-- Botvinik-Nezer, R., et al. (2020). Variability in the analysis of a single neuroimaging dataset by many teams. *Nature*, 582, 84–88.
-- Box, G. E. P., Hunter, J. S., and Hunter, W. G. (2005). *Statistics for Experimenters: Design, Innovation, and Discovery* (2nd ed.). Wiley.
-- Breiman, L. (1996). Bagging predictors. *Machine Learning*, 24(2), 123–140.
-- Breznau, N., Rinke, E. M., Wuttke, A., et al. (2022). Observing many researchers using the same data and hypothesis reveals a hidden universe of uncertainty. *Proceedings of the National Academy of Sciences*, 119(44), e2203150119.
-- Burger, B., et al. (2020). A mobile robotic chemist. *Nature*, 583, 237–241.
-- CoCivium (2026). CoTerm Atlas R1, entry "Echo". github.com/CoCivium.
-- Czitrom, V. (1999). One-factor-at-a-time versus designed experiments. *The American Statistician*, 53(2), 126–131.
-- Dietterich, T. G. (2000). Ensemble methods in machine learning. In *Multiple Classifier Systems*, LNCS 1857, 1–15. Springer.
-- Eisenstein, E. L. (1979). *The Printing Press as an Agent of Change*. Cambridge University Press.
-- Fisher, R. A. (1926). The arrangement of field experiments. *Journal of the Ministry of Agriculture of Great Britain*, 33, 503–513.
-- Fisher, R. A. (1935). *The Design of Experiments*. Oliver and Boyd.
-- Gelman, A., and Loken, E. (2014). The statistical crisis in science. *American Scientist*, 102(6), 460–465.
-- Gottweis, J., et al. (2025). Towards an AI co-scientist. arXiv:2502.18864.
-- Hong, L., and Page, S. E. (2004). Groups of diverse problem solvers can outperform groups of high-ability problem solvers. *Proceedings of the National Academy of Sciences*, 101(46), 16385–16389.
-- Hurlburt, R. T., and Schwitzgebel, E. (2007). *Describing Inner Experience? Proponent Meets Skeptic*. MIT Press.
-- Hutchins, E. (1995). *Cognition in the Wild*. MIT Press.
-- ISIS-2 Collaborative Group (1988). Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. *The Lancet*, 332(8607), 349–360.
-- Johns, A. (1998). *The Nature of the Book: Print and Knowledge in the Making*. University of Chicago Press.
-- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
-- Leutbecher, M., and Palmer, T. N. (2008). Ensemble forecasting. *Journal of Computational Physics*, 227(7), 3515–3539.
-- Lu, C., Lu, C., Lange, R. T., Foerster, J., Clune, J., and Ha, D. (2024). The AI Scientist: towards fully automated open-ended scientific discovery. arXiv:2408.06292.
-- Nisbett, R. E., and Wilson, T. D. (1977). Telling more than we can know: verbal reports on mental processes. *Psychological Review*, 84(3), 231–259.
-- Ong, W. J. (1982). *Orality and Literacy: The Technologizing of the Word*. Methuen.
-- Open Science Collaboration (2015). Estimating the reproducibility of psychological science. *Science*, 349(6251), aac4716.
-- Ophir, E., Nass, C., and Wagner, A. D. (2009). Cognitive control in media multitaskers. *Proceedings of the National Academy of Sciences*, 106(37), 15583–15587.
-- Pashler, H. (1994). Dual-task interference in simple tasks: data and theory. *Psychological Bulletin*, 116(2), 220–244.
-- rick Ballard (2026). Rendered mathematics. CoCivium white paper WP02, draft 0.1.
-- Silberzahn, R., et al. (2018). Many analysts, one data set: making transparent how variations in analytic choices affect results. *Advances in Methods and Practices in Psychological Science*, 1(3), 337–356.
-- Simmons, J. P., Nelson, L. D., and Simonsohn, U. (2011). False-positive psychology: undisclosed flexibility in data collection and analysis allows presenting anything as significant. *Psychological Science*, 22(11), 1359–1366.
-- Simonsohn, U., Simmons, J. P., and Nelson, L. D. (2020). Specification curve analysis. *Nature Human Behaviour*, 4(11), 1208–1214.
-- Steegen, S., Tuerlinckx, F., Gelman, A., and Vanpaemel, W. (2016). Increasing transparency through a multiverse analysis. *Perspectives on Psychological Science*, 11(5), 702–712.
-- Thompson, A. (2014). Does diversity trump ability? An example of the misuse of mathematics in the social sciences. *Notices of the American Mathematical Society*, 61(9), 1024–1030.
-- Uncapher, M. R., and Wagner, A. D. (2018). Minds and brains of media multitaskers: current findings and future directions. *Proceedings of the National Academy of Sciences*, 115(40), 9889–9896.
-- Watson, J. M., and Strayer, D. L. (2010). Supertaskers: profiles in extraordinary multitasking ability. *Psychonomic Bulletin & Review*, 17(4), 479–485.
-- Woodcock, J., and LaVange, L. M. (2017). Master protocols to study multiple therapies, multiple diseases, or both. *New England Journal of Medicine*, 377(1), 62–70.
-- Wu, L., Wang, D., and Evans, J. A. (2019). Large teams develop and small teams disrupt science and technology. *Nature*, 566, 378–382.
-- Wuchty, S., Jones, B. F., and Uzzi, B. (2007). The increasing dominance of teams in production of knowledge. *Science*, 316(5827), 1036–1039.
-
-## Appendix Z: Beyond flat-pack
-
-This paper argues against serial habits in a serial form. WP02 names the properties of that form (flat, sequential, symbolic) and proposes testing whether richer renderings change what people can do (rick Ballard, 2026). The suggestions below are [SPEC] unless marked.
-
-**What the flat form loses here.** A fan-out is a shape: one question splits into branches that run side by side, then converge or fail to. Section 3.3 gives 29 teams' estimates as a range in a sentence, hiding the spread, clusters and outliers that are the point.
-
-**What a CoRelagram would show.** Each branch of a fan-out as its own staff line, starting from a shared question. Branches that reach the fan-in end with a double bar; branches abandoned on purpose end with a snap, kept visible rather than deleted. Echo would be visible too: branches drawn from one source would share a colour, so a reader could see when apparent agreement came from one lineage.
-
-**What an interactive model would show.** A live multiverse: the reader toggles each analytic choice and watches the estimate move. The H1 benchmark could be released this way, each branch with its receipt.
-
-**What CoPriMath notation would add.** The pattern, stated compactly with equality avoided:
-
-```text
-⊂ CoScience := fan_out(independent) ⊗ fan_in(rule_fixed_before_results) ⊗ receipts(all_branches)
-⊂ agreement(branches) ∧ shared_source ⇒ echo, ¬confirmation
-```
-
-**What sound would add.** Parallel lines are what polyphony is made of. Each branch could be rendered as a voice; agreement would sound as consonance, spread as dissonance, and a branch that drifts would be heard leaving the chord. Whether listeners follow several voices more readily than readers follow several columns is itself testable.
-
-**A test [HYP].** Present the same many-analysts result as a sentence, as an interactive specification curve or as a sonification, then ask readers to estimate the spread and spot the outliers. *Falsifier:* neither richer surface improves accuracy over the sentence by a pre-registered margin.
-
-*Self-review by the drafting model (an echo, not an independent review): majors 0.*
-
-*End of living edition 6, 26 December 2026.*
-
+**The smallest honest next step:** thirty published claims, one path against a fan-out, with the rule for combining fixed in advance.
 
 # Appendix W11. The Session You Own (synopsis)
 
